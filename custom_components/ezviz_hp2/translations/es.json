@@ -1,0 +1,60 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vincular cuenta EZVIZ",
+        "description": "Usa la sesión de la cuenta en la nube ya configurada en la integración oficial EZVIZ. No pide ni guarda otra contraseña.",
+        "data": {
+          "ezviz_entry_id": "Cuenta EZVIZ"
+        }
+      }
+    },
+    "abort": {
+      "ezviz_missing": "Configura primero la integración oficial EZVIZ con tu cuenta en la nube.",
+      "already_configured": "Esta cuenta ya está vinculada."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Vista en directo",
+        "data": {
+          "stream_type": "Calidad de imagen",
+          "allow_webrtc": "Permitir WebRTC (go2rtc)"
+        },
+        "data_description": {
+          "allow_webrtc": "Muchas cámaras EZVIZ envían H.265. Desactivado, se usa HLS. Activado, go2rtc puede probar WebRTC; el navegador debe admitir H.265. El directo se limita a 30 segundos."
+        }
+      }
+    }
+  },
+  "selector": {
+    "stream_type": {
+      "options": {
+        "1": "Flujo principal (resolución más alta)",
+        "2": "Flujo secundario (menos consumo)"
+      }
+    }
+  },
+  "entity": {
+    "camera": {
+      "live": {
+        "name": "En directo"
+      },
+      "live_channel": {
+        "name": "En directo {channel}"
+      }
+    }
+  },
+  "issues": {
+    "verification_code": {
+      "title": "Falta el código de verificación de {name}",
+      "description": "La cámara {name} ({serial}) cifra la imagen. Añádela a la integración oficial EZVIZ con el código de verificación de la etiqueta del dispositivo para que la integración pueda descifrar el vídeo."
+    }
+  },
+  "exceptions": {
+    "ezviz_missing": {
+      "message": "Se ha eliminado la cuenta EZVIZ vinculada."
+    }
+  }
+}
