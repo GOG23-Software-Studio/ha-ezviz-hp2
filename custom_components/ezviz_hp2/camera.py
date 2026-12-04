@@ -1,246 +1,79 @@
-"""Live camera entities: stream_source points at the local relay and Home Assistant's stream builds the HLS."""
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ“]™HØ[Y\˜H[]Y\Îˆİ™X[WÜÛİ\˜ÙHÚ[È]HØØ[™[^H[™ÛYH\ÜÚ\İ[	ÜÈİ™X[HZ[ÈHËˆˆˆ‚‚™œ›ÛH×Ù]\™W×È[\Ü[››İ][ÛœÂ‚š[\Ü\Ş[˜Ú[Âš[\ÜÙÙÚ[™Âš[\Ü[YB™œ›ÛH\[™È[\Ü[B‚™œ›ÛHÛYX\ÜÚ\İ[˜ÛÛ\Û™[Ë˜Ø[Y\˜H[\ÜØ[Y\˜KØ[Y\˜Q[]Q™X]\™B™œ›ÛHÛYX\ÜÚ\İ[˜ÛÛ\Û™[Ëš[XYÙK˜ÛÛœİ[\ÜUWĞÓÓTÓ‘S•\ÈSPQÑWĞÓÓTÓ‘S•™œ›ÛHÛYX\ÜÚ\İ[˜ÛÜ™H[\ÜÛYP\ÜÚ\İ[™œ›ÛHÛYX\ÜÚ\İ[š[\œÈ[\Ü]šXÙWÜ™YÚ\İH\È‹[]WÜ™YÚ\İH\È\‹\ÜİYWÜ™YÚ\İH\È\‚™œ›ÛHÛYX\ÜÚ\İ[š[\œË™]šXÙWÜ™YÚ\İH[\Ü]šXÙR[™›Â™œ›ÛHÛYX\ÜÚ\İ[š[\œË™[]WÜ]›Ü›H[\ÜYÛÛ™šYÑ[Q[]Y\ĞØ[˜XÚÂ‚™œ›ÛHˆ[\Ü^š^“]™PÛÛ™šYÑ[K^š^“]™Q]B™œ›ÛH˜\H[\Ü]™PÚ[›™[™œ›ÛH˜ÛÛœİ[\Ü
+ÓÓ‘—ĞSÕ×ÕÑP”•ËÓÓ‘—ĞT‘PWÔÖSÑQÓÓ‘—ÔÕ‘PSWÕTKÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑKˆQUSĞSÕ×ÕÑP”•ËQUSÔÕ‘PSWÕTKÓPRS‹V•’V—ÑÓPRS‹PVÓU‘WÔÑPÓÓ‘ÊB™œ›ÛHšXˆ[\Ü]™RX‹Ü[™Y™œ›ÛHš[XYÙWØÜ\È[\ÜÕšY[ÑXÜ\Ü‚™œ›ÛH\Ü›İÈ[\Üİ™X[Q\œ›Ü‹Ü[—Û]™B‚—ÓÑÑÑTˆHÙÙÚ[™Ë™Ù]ÙÙÙ\Š×Û˜[YW×ÊB‚”ÓTÒÕÑ’T”ÕHÈÙXÛÛ™ÈY\ˆÜ[š[™Îˆ\İHš\œİÙ^Yœ˜[YB”ÓTÒÕÑU‘T–HHŒ‚‚˜Û\ÜÈZ\ÜÚ[™Õ™\šYšXØ][ÛÛÙJ^Ù\[ÛŠN‚ˆˆˆ’[XYÙH[˜Ü\[Ûˆ\ÈÛˆ[™V•’Vˆˆ\È›ÈØØ[™\šYšXØ][ÛˆÛÙHÛÛ™šYİ\™Yˆˆˆ‚‚‚˜\Ş[˜ÈYˆ\Ş[˜×ÜÙ]\Ù[J\ÜÎˆÛYP\ÜÚ\İ[[Nˆ^š^“]™PÛÛ™šYÑ[Kˆ\Ş[˜×ØYÙ[]Y\ÎˆYÛÛ™šYÑ[Q[]Y\ĞØ[˜XÚÊHOˆ›Û™N‚ˆ]HH[Kœ[[YWÙ]Bˆİ™X[Wİ\HH[
+[K›Ü[ÛœË™Ù]
+ÓÓ‘—ÔÕ‘PSWÕTKQUSÔÕ‘PSWÕTJJBˆ[İ×İÙXœÈH[K›Ü[ÛœË™Ù]
+ÓÓ‘—ĞSÕ×ÕÑP”•ËQUSĞSÕ×ÕÑP”•ÊBˆ™\šYšXØ][Û—ØÛÙHH[K›Ü[ÛœË™Ù]
+ÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑKˆŠKœİš\
 
-from __future__ import annotations
+Bˆ\Ş[˜×ØYÙ[]Y\Ê^š^“]™PØ[Y\˜J]KÚİ™X[Wİ\K[İ×İÙXœË™\šYšXØ][Û—ØÛÙJBˆ›ÜˆÚ[ˆ]K˜Ú[›™[Ë˜[Y\Ê
+JB‚‚™YˆØÛÜWØ\™XWÛÛ˜ÙJ\ÜÎˆÛYP\ÜÚ\İ[[Nˆ^š^“]™PÛÛ™šYÑ[KÙ\šX[ˆİŠHOˆ›Û™N‚ˆˆˆ”]H™]È[šÙY]šXÙH[ˆH\™XHÙˆHÛÜ™H^š^ˆ]šXÙKÛ˜ÙNÈ]\ˆÚ[™Ù\È\™HH\Ù\‰ÜËˆˆˆ‚ˆÛ™HH[K™]K™Ù]
+ÓÓ‘—ĞT‘PWÔÖSÑQ×JBˆYˆÙ\šX[[ˆÛ™N‚ˆ™]\›‚ˆ™YÈH‹˜\Ş[˜×ÙÙ]
+\ÜÊBˆİ\œÈH™YË˜\Ş[˜×ÙÙ]Ù]šXÙWØWÚY[YšY\Š
+V•’V—ÑÓPRS‹Ù\šX[
+K[K™[WÚY
+BˆYˆİ\œÈ\È›Û™N‚ˆ™]\›‚ˆÛÜ™HH™YË˜\Ş[˜×ÙÙ]Ù]šXÙWØWÚY[YšY\Š
+V•’V—ÑÓPRS‹Ù\šX[
+K[Kœ[[YWÙ]K™^š^—Ù[WÚY
+BˆYˆÛÜ™H[™ÛÜ™K˜\™XWÚY[™›İİ\œË˜\™XWÚY‚ˆ™YË˜\Ş[˜×İ\]WÙ]šXÙJİ\œËšY\™XWÚYXÛÜ™K˜\™XWÚY
+Bˆ\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Ş[˜×İ\]WÙ[J[K]O^ÊŠ™[K™]KÓÓ‘—ĞT‘PWÔÖSÑQˆÛÜY
+Ê™Û™KÙ\šX[J_JB‚‚˜Û\ÜÈ^š^“]™PØ[Y\˜JØ[Y\˜JN‚ˆØ]—Ú\×Ù[]WÛ˜[YHHYBˆØ]—Üİ\ÜYÙ™X]\™\ÈHØ[Y\˜Q[]Q™X]\™K”Õ‘PSB‚ˆYˆ×Ú[š]×ÊÙ[‹]Nˆ^š^“]™Q]KÚˆ]™PÚ[›™[İ™X[Wİ\Nˆ[[İ×İÙXœÎˆ›ÛÛˆ™\šYšXØ][Û—ØÛÙNˆİŠHOˆ›Û™N‚ˆİ\\Š
+K—×Ú[š]×Ê
+BˆÙ[‹—Ù]HH]BˆÙ[‹—ØÚHÚˆÙ[‹—Üİ™X[Wİ\HHİ™X[Wİ\BˆÙ[‹—Ø[İ×İÙXœÈH[İ×İÙXœÂˆÙ[‹—İ™\šYšXØ][Û—ØÛÙHH™\šYšXØ][Û—ØÛÙBˆÙ[‹—Û\İÚ[XYÙNˆ]\È›Û™HH›Û™BˆÙ[‹—Û\İÙXÛÙWÙ\œ›Üˆİˆ›Û™HH›Û™BˆÙ[‹—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—Ùš\œİÙœ˜[YWÜÙXÛÛ™Îˆ›Ø]›Û™HH›Û™BˆÙ[‹—Û\İİ˜[œÜÜÜİ]HHšYH‚ˆÙ[‹—ÜÛ˜\\ˆ\Ş[˜Ú[Ë•\ÚÈ›Û™HH›Û™BˆÙ[‹—Ø]—İ[š\]YWÚYHÚšÙ^BˆYˆÚ˜Ú[›™[×ÛÛ—Ù]šXÙHˆN‚ˆÙ[‹—Ø]—İ˜[œÛ][Û—ÚÙ^HH›]™WØÚ[›™[‚ˆÙ[‹—Ø]—İ˜[œÛ][Û—ÜXÙZÛ\œÈHÈ˜Ú[›™[ˆÚ˜Ú[›™[Û˜[Y_Bˆ[ÙN‚ˆÙ[‹—Ø]—İ˜[œÛ][Û—ÚÙ^HH›]™H‚ˆÈÚ[˜ÙHHŒ‹]™\HÛÛ™šYÈ[HİÛœÈ]ÈİÛˆ]šXÙKˆÚ\š[™ÈHÛÜ™H^š^ˆY[YšY\ˆ
+[™HPPÊBˆÈXZÙ\Èİ\œÈH
+›[šÙY]šXÙJˆÙˆHÛ™HHÛÜ™H[YÜ˜][ÛˆÜ™X]\Ë‚ˆÙ[‹—Ø]—Ù]šXÙWÚ[™›ÈH]šXÙR[™›ÊˆY[YšY\œÏ^ÊV•’V—ÑÓPRS‹ÚœÙ\šX[
+_KˆÛÛ›™Xİ[ÛœÏ^Ê‹ÓÓ“‘PÕSÓ—Ó‘UÓÔ’×ÓPPË‹™›Ü›X]ÛXXÊÚ›XXÊJ_HYˆÚ›XXÈ[ÙHÙ]
 
-import asyncio
-import logging
-import time
-from typing import Any
+Kˆ˜[YOXÚ™]šXÙWÛ˜[YKˆX[Y˜Xİ\™\H‘V•’Vˆ‹ˆ[Ù[XÚ›[Ù[ˆ[Ù[ÚYXÚ›[Ù[ÚYˆİ×İ™\œÚ[ÛXÚ™š\›]Ø\™HÜˆ›Û™Kˆ
+BˆÙ[‹—ÚXˆH]™RXŠÚšÙ^KÙ[‹—ÛÜ[‹]K˜ÛY[ÚÙ^KX^ÜÙXÛÛ™ÏSPVÓU‘WÔÑPÓÓ‘ËˆÛ—ØÚ[™ÙO\Ù[‹—ÚX—ØÚ[™ÙY
+Bˆ]Kœ™[^K˜Y
+Ù[‹—ÚXŠB‚ˆÈKKHÜ[š[™ÈKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆ\Ş[˜ÈYˆÛÜ[ŠÙ[ŠHOˆÜ[™Y‚ˆˆˆ‘œ™\Ú•H]Hœ›ÛHHYÙ[\İ[™Hœ™\ÚÚÙ[ÈÛ™H™]HÚ]™]ÈÚÙ[œËˆˆˆ‚ˆÛİYHÙ[‹—Ù]K˜ÛİYˆ›Üˆ][\[ˆ
+KŠN‚ˆÚH
+]ØZ]ÛİY˜Ú[›™[Ê
+JVÜÙ[‹—ØÚšÙ^WBˆ˜[œÙ›Ü›HHÙ[‹—Ú[XYÙWÙXÜ\ÜŠÚ
+BˆN‚ˆİ™X[HH]ØZ]Ü[—Û]™JˆWÚÜİXÚWÚÜİWÜÜXÚWÜÜÙ\™\—ÚÙ^OXÚWÚÙ^KˆÙ^Wİ™\œÚ[ÛXÚWÚÙ^Wİ™\œÚ[Û‹ÛY[ÚÙ^O\Ù[‹—Ù]K˜ÛY[ÚÙ^KÙ\šX[XÚœÙ\šX[ˆÚ[›™[XÚ˜Ú[›™[İ™X[O\Ù[‹—Üİ™X[Wİ\KÚÙ[X]ØZ]ÛİYœİ™X[WİÚÙ[Š
+Kˆš^XÚœİ™X[WØš^ŠBˆ™]\›ˆÜ[™Y
+İ™X[K˜[œÙ›Ü›JBˆ^Ù\İ™X[Q\œ›Üˆ\È\œ‚ˆYˆ][\OH‚ˆ˜Z\ÙBˆÈÙY\™\]Y\İ]Z[ËT“Ë[™Ù\ÜÚ[Ûˆ]Hİ]ÙˆÙÜË‚ˆÓÑÑÑT‹™XYÊ‰\Îˆ	\ÎÈ™]Z[™ÈÚ]œ™\ÚÚÙ[œÈ‹Ù[‹—ØÚšÙ^K\J\œŠK—×Û˜[YW×ÊBˆÛİY™›ÜİÚÙ[œÊ
+Bˆ˜Z\ÙH\ÜÙ\[Û‘\œ›ÜŠ[œ™XXÚX›HŠB‚ˆYˆÚ[XYÙWÙXÜ\ÜŠÙ[‹Úˆ]™PÚ[›™[
+N‚ˆ\ÜİYWÚYHˆ™\šYšXØ][Û—ØÛÙWŞØÚœÙ\šX[H‚ˆYˆ›İÚš[XYÙWÙ[˜Ü\Y‚ˆ\‹˜\Ş[˜×Ù[]WÚ\ÜİYJÙ[‹š\ÜËÓPRS‹\ÜİYWÚY
+Bˆ™]\›ˆ›Û™BˆÛÙHHÙ[‹—İ™\šYšXØ][Û—ØÛÙBˆYˆ›İÛÙN‚ˆ\‹˜\Ş[˜×ØÜ™X]WÚ\ÜİYJÙ[‹š\ÜËÓPRS‹\ÜİYWÚY\×Ùš^X›OQ˜[ÙKˆÙ]™\š]OZ\‹’\ÜİYTÙ]™\š]K•ĞT“’S‘Ë˜[œÛ][Û—ÚÙ^OH™\šYšXØ][Û—ØÛÙH‹ˆ˜[œÛ][Û—ÜXÙZÛ\œÏ^È›˜[YHˆÚ™]šXÙWÛ˜[YKœÙ\šX[ˆÚœÙ\šX[JBˆ˜Z\ÙHZ\ÜÚ[™Õ™\šYšXØ][ÛÛÙJˆØÚœÙ\šX[H\È[XYÙH[˜Ü\[ÛˆÛˆ[™›È™\šYšXØ][ÛˆÛÙHŠBˆ\‹˜\Ş[˜×Ù[]WÚ\ÜİYJÙ[‹š\ÜËÓPRS‹\ÜİYWÚY
+Bˆ™]\›ˆÕšY[ÑXÜ\ÜŠÛÙJK™™YY‚ˆÈKKHİ]HKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆYˆÚX—ØÚ[™ÙY
+Ù[ŠHOˆ›Û™N‚ˆYˆ›İÙ[‹š\ÜÎ‚ˆ™]\›‚ˆİ]HHÙ[‹—ÚX‹œİ]\Ëœİ]BˆYˆİ]HOH›Ü[š[™Èˆ[™Ù[‹—Û\İİ˜[œÜÜÜİ]HOH›Ü[š[™È‚ˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—Ùš\œİÙœ˜[YWÜÙXÛÛ™ÈH›Û™BˆÙ[‹—Û\İÙXÛÙWÙ\œ›ÜˆH›Û™BˆÙ[‹—Û\İİ˜[œÜÜÜİ]HHİ]BˆYˆİ]HOHœİ™X[Z[™Èˆ[™
+Ù[‹—ÜÛ˜\\ˆ\È›Û™HÜˆÙ[‹—ÜÛ˜\\‹™Û™J
+JN‚ˆÙ[‹—ÜÛ˜\\ˆHÙ[‹š\ÜË˜\Ş[˜×ØÜ™X]WØ˜XÚÙÜ›İ[™İ\ÚÊˆÙ[‹—ÜÛ˜\İÚ[WÜİ™X[Z[™Ê
+Kˆ™^š^—ÚˆÛ˜\ÚİÜÙ[‹—ØÚšÙ^_HŠBˆÙ[‹˜\Ş[˜×İÜš]WÚWÜİ]J
+B‚ˆYˆÜİ™X[WÛ]™JÙ[ŠHOˆ›ÛÛ‚ˆÈIÜÈİ™X[H]\İ™H™XY[™Èœ›ÛHH™[^NÈİ\Ú\ÙH\Ş[˜×ÙÙ]Ú[XYÙHÛİ[™\İ\][™ØZÙHH]šXÙBˆ™]\›ˆ›ÛÛ
+Ù[‹œİ™X[JH[™Ù[‹—ÚX‹œİ]\Ëœİ]HOHœİ™X[Z[™Èˆ[™Ù[‹—ÚX‹šY]Ù\œÈˆ‚ˆ\Ş[˜ÈYˆÜÛ˜\İÚ[WÜİ™X[Z[™ÊÙ[ŠHOˆ›Û™N‚ˆˆˆ’ÙY\H™XÙ[œ˜[YHÛÈH[X›˜Z[İ^\È\ÙY[Y\ˆH]šXÙHÛÙ\È˜XÚÈÈÛY\ˆˆˆ‚ˆ]ØZ]\Ş[˜Ú[ËœÛY\
+ÓTÒÕÑ’T”Õ
+BˆÚ[HÙ[‹—Üİ™X[WÛ]™J
+N‚ˆ]ØZ]Ù[‹—Ü™XYÛ]™WÚ[XYÙJ
+Bˆ]ØZ]\Ş[˜Ú[ËœÛY\
+ÓTÒÕÑU‘T–JB‚ˆ\Ş[˜ÈYˆÜ™XYÛ]™WÚ[XYÙJÙ[‹ÚYˆ[›Û™HH›Û™KZYÚˆ[›Û™HH›Û™JHOˆ]\È›Û™N‚ˆˆˆ”™XÛÜ™Û›H[XYÙ\ÈXÛÙYHNÈ[ˆÜ[ˆÛİY˜[œÜÜ[Û™H\È›İ›ÛÙˆÙˆ\ØX›HšY[Ëˆˆˆ‚ˆN‚ˆ[XYÙHH]ØZ]Ù[‹œİ™X[K˜\Ş[˜×ÙÙ]Ú[XYÙJÚYZYÚ
+Bˆ^Ù\\Ş[˜Ú[ËØ[˜Ù[Y\œ›Ü‚ˆ˜Z\ÙBˆ^Ù\^Ù\[Ûˆ\È\œˆÈ›ÜXNˆ“LHH\È\ÈXYÛ›ÜİXÈİ]K›İH™X\ÛÛˆÈÚ[H]™Hİ™X[BˆÙ[‹—Û\İÙXÛÙWÙ\œ›ÜˆH\J\œŠK—×Û˜[YW×Âˆ™]\›ˆ›Û™BˆYˆ›İ[XYÙHÜˆ›İ[XYÙKœİ\İÚ]
+ˆ—™—ŠN‚ˆÙ[‹—Û\İÙXÛÙWÙ\œ›ÜˆH“›Õ˜[YœYÑœ˜[YH‚ˆ™]\›ˆ›Û™BˆYˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈOH[™Ù[‹—ÚX‹œİ]\ËœÙ\ÜÚ[Û—Üİ\Y\È›İ›Û™N‚ˆÙ[‹—Ùš\œİÙœ˜[YWÜÙXÛÛ™ÈH›İ[™
+[YK[YJ
+HHÙ[‹—ÚX‹œİ]\ËœÙ\ÜÚ[Û—Üİ\YJBˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\È
+ÏHBˆÙ[‹—ÙXÛÙYÙœ˜[Y\È
+ÏHBˆÙ[‹—Û\İÚ[XYÙHH[XYÙBˆÙ[‹—Û\İÙXÛÙWÙ\œ›ÜˆH›Û™Bˆ™]\›ˆ[XYÙB‚ˆ\Ş[˜ÈYˆÛ[İ[Û—Ú[XYÙJÙ[ŠHOˆ]\È›Û™N‚ˆˆˆ™Y›Ü™HHš\œİÙ\ÜÚ[ÛˆH\İ[İ[ÛˆXİ\™HHÛÜ™H^š^ˆ[YÜ˜][Ûˆ^ÜÙ\È›ÜˆH]šXÙKˆˆˆ‚ˆ]šXÙHH‹˜\Ş[˜×ÙÙ]
+Ù[‹š\ÜÊK˜\Ş[˜×ÙÙ]Ù]šXÙWØWÚY[YšY\Šˆ
+V•’V—ÑÓPRS‹Ù[‹—ØÚœÙ\šX[
+KÙ[‹—Ù]K™^š^—Ù[WÚY
+BˆÛÛ\Û™[HÙ[‹š\ÜË™]K™Ù]
+SPQÑWĞÓÓTÓ‘S•
+BˆYˆ›İ]šXÙHÜˆ›İÛÛ\Û™[‚ˆ™]\›ˆ›Û™Bˆ›Üˆ[H[ˆ\‹˜\Ş[˜×Ù[šY\×Ù›Ü—Ù]šXÙJ\‹˜\Ş[˜×ÙÙ]
+Ù[‹š\ÜÊK]šXÙKšY
+N‚ˆYˆ[K™ÛXZ[ˆOHš[XYÙHˆ[™[Kœ]›Ü›HOHV•’V—ÑÓPRSˆ[™
+ˆ[HÛÛ\Û™[™Ù]Ù[]J[K™[]WÚY
+JN‚ˆ™]\›ˆ]ØZ][˜\Ş[˜×Ú[XYÙJ
+Bˆ™]\›ˆ›Û™B‚ˆÈKKHØ[Y\˜HTHKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆ\Ş[˜ÈYˆİ™X[WÜÛİ\˜ÙJÙ[ŠHOˆİˆ›Û™N‚ˆ™]\›ˆÙ[‹—Ù]Kœ™[^K\›
+Ù[‹—ØÚšÙ^JB‚ˆ\Ş[˜ÈYˆØ\Ş[˜×ÙÙ]Üİ\ÜYİÙXœ×Ü›İšY\ŠÙ[‹›ŠN‚ˆÈHİ™X[\È\™HÙ[ˆUÎˆÈÛ›H[›\ÜÈH\Ù\ˆÜÈ[‹ÛÈÛÌœÈÙ\È›İZÙHHØ[Y\˜BˆYˆ›İÙ[‹—Ø[İ×İÙXœÎ‚ˆ™]\›ˆ›Û™Bˆ™]\›ˆ]ØZ]İ\\Š
+K—Ø\Ş[˜×ÙÙ]Üİ\ÜYİÙXœ×Ü›İšY\Š›ŠB‚ˆ\Ş[˜ÈYˆ\Ş[˜×ØØ[Y\˜WÚ[XYÙJÙ[‹ÚYˆ[›Û™HH›Û™KZYÚˆ[›Û™HH›Û™JHOˆ]\È›Û™N‚ˆÈ™]™\ˆØZÙHH]šXÙH›ÜˆH[X›˜Z[ˆ\ÙHHİ™X[HÛ›HÚ[HHÙ\ÜÚ[Ûˆ\È[™XYHÜ[‚ˆYˆÙ[‹—Üİ™X[WÛ]™J
+N‚ˆ]ØZ]Ù[‹—Ü™XYÛ]™WÚ[XYÙJÚYZYÚ
+Bˆ™]\›ˆÙ[‹—Û\İÚ[XYÙHÜˆ]ØZ]Ù[‹—Û[İ[Û—Ú[XYÙJ
+B‚ˆ\Ş[˜ÈYˆ\Ş[˜×ØYYİ×Ú\ÜÊÙ[ŠHOˆ›Û™N‚ˆ]ØZ]İ\\Š
+K˜\Ş[˜×ØYYİ×Ú\ÜÊ
+BˆÈH]šXÙH\È™YÚ\İ\™YH›İÂˆØÛÜWØ\™XWÛÛ˜ÙJÙ[‹š\ÜËÙ[‹œ]›Ü›K˜ÛÛ™šY×Ù[KÙ[‹—ØÚœÙ\šX[
+B‚ˆ\Ş[˜ÈYˆ\Ş[˜×İÚ[Ü™[[İ™WÙœ›ÛWÚ\ÜÊÙ[ŠHOˆ›Û™N‚ˆ]ØZ]Ù[‹—ÚX‹œİÜ
 
-from homeassistant.components.camera import Camera, CameraEntityFeature
-from homeassistant.components.image.const import DATA_COMPONENT as IMAGE_COMPONENT
-from homeassistant.core import HomeAssistant
-from homeassistant.helpers import device_registry as dr, entity_registry as er, issue_registry as ir
-from homeassistant.helpers.device_registry import DeviceInfo
-from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
-
-from . import EzvizLiveConfigEntry, EzvizLiveData
-from .api import LiveChannel
-from .auth import camera_verification_code
-from .const import (CONF_ALLOW_WEBRTC, CONF_AREA_SYNCED, CONF_STREAM_TYPE, DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN,
-                    EZVIZ_DOMAIN, MAX_LIVE_SECONDS)
-from .hub import LiveHub, Opened
-from .image_crypto import PsVideoDecryptor
-from .ysproto import StreamError, open_live
-
-_LOGGER = logging.getLogger(__name__)
-
-SNAPSHOT_FIRST = 8  # seconds after opening: past the first keyframe
-SNAPSHOT_EVERY = 20
-
-
-class MissingVerificationCode(Exception):
-    """Image encryption is on and the core ezviz integration has no verification code for the device."""
-
-
-async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry,
-                            async_add_entities: AddConfigEntryEntitiesCallback) -> None:
-    data = entry.runtime_data
-    stream_type = int(entry.options.get(CONF_STREAM_TYPE, DEFAULT_STREAM_TYPE))
-    allow_webrtc = entry.options.get(CONF_ALLOW_WEBRTC, DEFAULT_ALLOW_WEBRTC)
-    async_add_entities(EzvizLiveCamera(data, ch, stream_type, allow_webrtc) for ch in data.channels.values())
-
-
-def _copy_area_once(hass: HomeAssistant, entry: EzvizLiveConfigEntry, serial: str) -> None:
-    """Put a new linked device in the area of the core ezviz device, once; later changes are the user's."""
-    done = entry.data.get(CONF_AREA_SYNCED, [])
-    if serial in done:
-        return
-    reg = dr.async_get(hass)
-    ours = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.entry_id)
-    if ours is None:
-        return
-    core = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.runtime_data.ezviz_entry_id)
-    if core and core.area_id and not ours.area_id:
-        reg.async_update_device(ours.id, area_id=core.area_id)
-    hass.config_entries.async_update_entry(entry, data={**entry.data, CONF_AREA_SYNCED: sorted({*done, serial})})
-
-
-class EzvizLiveCamera(Camera):
-    _attr_has_entity_name = True
-    _attr_supported_features = CameraEntityFeature.STREAM
-
-    def __init__(self, data: EzvizLiveData, ch: LiveChannel, stream_type: int, allow_webrtc: bool) -> None:
-        super().__init__()
-        self._data = data
-        self._ch = ch
-        self._stream_type = stream_type
-        self._allow_webrtc = allow_webrtc
-        self._last_image: bytes | None = None
-        self._last_decode_error: str | None = None
-        self._decoded_frames = 0
-        self._session_decoded_frames = 0
-        self._first_frame_seconds: float | None = None
-        self._last_transport_state = "idle"
-        self._snapper: asyncio.Task | None = None
-        self._attr_unique_id = ch.key
-        if ch.channels_on_device > 1:
-            self._attr_translation_key = "live_channel"
-            self._attr_translation_placeholders = {"channel": ch.channel_name}
-        else:
-            self._attr_translation_key = "live"
-        # Since HA 2026.8 every config entry owns its own device. Sharing the core ezviz identifier (and the MAC)
-        # makes ours a *linked device* of the one the core integration creates.
-        self._attr_device_info = DeviceInfo(
-            identifiers={(EZVIZ_DOMAIN, ch.serial)},
-            connections={(dr.CONNECTION_NETWORK_MAC, dr.format_mac(ch.mac))} if ch.mac else set(),
-            name=ch.device_name,
-            manufacturer="EZVIZ",
-            model=ch.model,
-            model_id=ch.model_id,
-            sw_version=ch.firmware or None,
-        )
-        self._hub = LiveHub(ch.key, self._open, data.client_key, max_seconds=MAX_LIVE_SECONDS,
-                            on_change=self._hub_changed)
-        data.relay.add(self._hub)
-
-    # --- opening -------------------------------------------------------------------
-
-    async def _open(self) -> Opened:
-        """Fresh VTM data from the pagelist and a fresh token; one retry with new tokens."""
-        cloud = self._data.cloud
-        for attempt in (1, 2):
-            ch = (await cloud.channels())[self._ch.key]
-            transform = self._image_decryptor(ch)
-            try:
-                stream = await open_live(
-                    vtm_host=ch.vtm_host, vtm_port=ch.vtm_port, server_key=ch.vtm_key,
-                    key_version=ch.vtm_key_version, client_key=self._data.client_key, serial=ch.serial,
-                    channel=ch.channel, stream=self._stream_type, token=await cloud.stream_token(),
-                    biz=ch.stream_biz)
-                return Opened(stream, transform)
-            except StreamError as err:
-                if attempt == 2:
-                    raise
-                # Keep request details, URLs, and session data out of logs.
-                _LOGGER.debug("%s: %s; retrying with fresh tokens", self._ch.key, type(err).__name__)
-                cloud.drop_tokens()
-        raise AssertionError("unreachable")
-
-    def _image_decryptor(self, ch: LiveChannel):
-        issue_id = f"verification_code_{ch.serial}"
-        if not ch.image_encrypted:
-            ir.async_delete_issue(self.hass, DOMAIN, issue_id)
-            return None
-        code = camera_verification_code(self.hass, ch.serial)
-        if not code:
-            ir.async_create_issue(self.hass, DOMAIN, issue_id, is_fixable=False,
-                                  severity=ir.IssueSeverity.WARNING, translation_key="verification_code",
-                                  translation_placeholders={"name": ch.device_name, "serial": ch.serial})
-            raise MissingVerificationCode(f"{ch.serial} has image encryption on and no verification code")
-        ir.async_delete_issue(self.hass, DOMAIN, issue_id)
-        return PsVideoDecryptor(code).feed
-
-    # --- state ---------------------------------------------------------------------
-
-    def _hub_changed(self) -> None:
-        if not self.hass:
-            return
-        state = self._hub.status.state
-        if state == "opening" and self._last_transport_state != "opening":
-            self._session_decoded_frames = 0
-            self._first_frame_seconds = None
-            self._last_decode_error = None
-        self._last_transport_state = state
-        if state == "streaming" and (self._snapper is None or self._snapper.done()):
-            self._snapper = self.hass.async_create_background_task(
-                self._snap_while_streaming(), f"ezviz_hp2 snapshot {self._ch.key}")
-        self.async_write_ha_state()
-
-    def _stream_live(self) -> bool:
-        # HA's stream must be reading from the relay; otherwise async_get_image would restart it and wake the device
-        return bool(self.stream) and self._hub.status.state == "streaming" and self._hub.viewers > 0
-
-    async def _snap_while_streaming(self) -> None:
-        """Keep a recent frame so the thumbnail stays useful after the device goes back to sleep."""
-        await asyncio.sleep(SNAPSHOT_FIRST)
-        while self._stream_live():
-            await self._read_live_image()
-            await asyncio.sleep(SNAPSHOT_EVERY)
-
-    async def _read_live_image(self, width: int | None = None, height: int | None = None) -> bytes | None:
-        """Record only images decoded by HA; an open cloud transport alone is not proof of usable video."""
-        try:
-            image = await self.stream.async_get_image(width, height)
-        except asyncio.CancelledError:
-            raise
-        except Exception as err:  # noqa: BLE001 - this is diagnostic state, not a reason to kill the live stream
-            self._last_decode_error = type(err).__name__
-            return None
-        if not image or not image.startswith(b"\xff\xd8"):
-            self._last_decode_error = "NoValidJpegFrame"
-            return None
-        if self._session_decoded_frames == 0 and self._hub.status.session_started is not None:
-            self._first_frame_seconds = round(time.time() - self._hub.status.session_started, 1)
-        self._session_decoded_frames += 1
-        self._decoded_frames += 1
-        self._last_image = image
-        self._last_decode_error = None
-        return image
-
-    async def _motion_image(self) -> bytes | None:
-        """Before the first session: the last motion picture the core ezviz integration exposes for the device."""
-        device = dr.async_get(self.hass).async_get_device_by_identifier(
-            (EZVIZ_DOMAIN, self._ch.serial), self._data.ezviz_entry_id)
-        component = self.hass.data.get(IMAGE_COMPONENT)
-        if not device or not component:
-            return None
-        for entry in er.async_entries_for_device(er.async_get(self.hass), device.id):
-            if entry.domain == "image" and entry.platform == EZVIZ_DOMAIN and (
-                    ent := component.get_entity(entry.entity_id)):
-                return await ent.async_image()
-        return None
-
-    # --- Camera API ----------------------------------------------------------------
-
-    async def stream_source(self) -> str | None:
-        return self._data.relay.url(self._ch.key)
-
-    async def _async_get_supported_webrtc_provider(self, fn):
-        # the streams are often HEVC: HLS only unless the user opts in, so go2rtc does not take the camera
-        if not self._allow_webrtc:
-            return None
-        return await super()._async_get_supported_webrtc_provider(fn)
-
-    async def async_camera_image(self, width: int | None = None, height: int | None = None) -> bytes | None:
-        # never wake the device for a thumbnail: use the stream only while a session is already open
-        if self._stream_live():
-            await self._read_live_image(width, height)
-        return self._last_image or await self._motion_image()
-
-    async def async_added_to_hass(self) -> None:
-        await super().async_added_to_hass()
-        # the device is registered by now
-        _copy_area_once(self.hass, self.platform.config_entry, self._ch.serial)
-
-    async def async_will_remove_from_hass(self) -> None:
-        await self._hub.stop()
-        await super().async_will_remove_from_hass()
-
-    @property
-    def is_streaming(self) -> bool:
-        return self._hub.status.state == "streaming"
-
-    @property
-    def extra_state_attributes(self) -> dict[str, Any]:
-        s = self._hub.status
-        if s.state in {"opening", "streaming"}:
-            frame_status = "decoded" if self._session_decoded_frames else "waiting_for_decoded_frame"
-        elif self._last_image:
-            frame_status = "last_valid_frame_available"
-        else:
-            frame_status = "no_valid_frame"
-        return {
-            # `live_state=streaming` means the cloud transport is open. `frame_status` reports actual HA decoding.
-            "live_state": s.state,
-            "frame_status": frame_status,
-            "decoded_frames_total": self._decoded_frames,
-            "decoded_frames_this_session": self._session_decoded_frames,
-            "first_frame_seconds": self._first_frame_seconds,
-            "last_frame_error": self._last_decode_error,
-            "viewers": self._hub.viewers,
-            "last_open_seconds": s.last_open_seconds,
-            "last_error": s.last_error,
-            "stream_type": "main" if self._stream_type == 1 else "sub",
-            "max_session_seconds": MAX_LIVE_SECONDS,
-        }
+Bˆ]ØZ]İ\\Š
+K˜\Ş[˜×İÚ[Ü™[[İ™WÙœ›ÛWÚ\ÜÊ
+B‚ˆ›Ü\BˆYˆ\×Üİ™X[Z[™ÊÙ[ŠHOˆ›ÛÛ‚ˆ™]\›ˆÙ[‹—ÚX‹œİ]\Ëœİ]HOHœİ™X[Z[™È‚‚ˆ›Ü\BˆYˆ^˜WÜİ]WØ]šX]\ÊÙ[ŠHOˆXİÜİ‹[WN‚ˆÈHÙ[‹—ÚX‹œİ]\ÂˆYˆËœİ]H[ˆÈ›Ü[š[™È‹œİ™X[Z[™ÈŸN‚ˆœ˜[YWÜİ]\ÈH™XÛÙYˆYˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\È[ÙHØZ][™×Ù›Ü—ÙXÛÙYÙœ˜[YH‚ˆ[YˆÙ[‹—Û\İÚ[XYÙN‚ˆœ˜[YWÜİ]\ÈH›\İİ˜[YÙœ˜[YWØ]˜Z[X›H‚ˆ[ÙN‚ˆœ˜[YWÜİ]\ÈH››×İ˜[YÙœ˜[YH‚ˆ™]\›ˆÂˆÈ]™WÜİ]O\İ™X[Z[™ØYX[œÈHÛİY˜[œÜÜ\ÈÜ[‹ˆœ˜[YWÜİ]\Ø™\ÜÈXİX[HXÛÙ[™Ë‚ˆ›]™WÜİ]HˆËœİ]Kˆ™œ˜[YWÜİ]\Èˆœ˜[YWÜİ]\Ëˆ™XÛÙYÙœ˜[Y\×İİ[ˆÙ[‹—ÙXÛÙYÙœ˜[Y\Ëˆ™XÛÙYÙœ˜[Y\×İ\×ÜÙ\ÜÚ[ÛˆˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\Ëˆ™š\œİÙœ˜[YWÜÙXÛÛ™ÈˆÙ[‹—Ùš\œİÙœ˜[YWÜÙXÛÛ™Ëˆ›\İÙœ˜[YWÙ\œ›ÜˆˆÙ[‹—Û\İÙXÛÙWÙ\œ›Ü‹ˆšY]Ù\œÈˆÙ[‹—ÚX‹šY]Ù\œËˆ›\İÛÜ[—ÜÙXÛÛ™ÈˆË›\İÛÜ[—ÜÙXÛÛ™Ëˆ›\İÙ\œ›ÜˆˆË›\İÙ\œ›Ü‹ˆœİ™X[Wİ\Hˆ›XZ[ˆˆYˆÙ[‹—Üİ™X[Wİ\HOHH[ÙHœİXˆ‹ˆ›X^ÜÙ\ÜÚ[Û—ÜÙXÛÛ™ÈˆPVÓU‘WÔÑPÓÓ‘ËˆB

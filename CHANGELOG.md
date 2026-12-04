@@ -1,18 +1,2 @@
-# Changelog
-
-Cambios de este proyecto EZVIZ HP2. El cÃ³digo base y sus avisos de licencia se reconocen en [ATTRIBUTION.md](ATTRIBUTION.md).
-
-## [Unreleased]
-
-### AÃ±adido
-
-- Prototipo de integraciÃ³n para abrir la cÃ¡mara EZVIZ desde Home Assistant usando una cuenta EZVIZ ya configurada.
-- Tope de 30 segundos por sesiÃ³n de vÃ­deo y cierre tras quedarse sin espectadores.
-- Estado de fotogramas decodificados y errores seguros para distinguir una conexiÃ³n abierta de una imagen reproducible.
-- TraducciÃ³n al espaÃ±ol y documentaciÃ³n de las pruebas especÃ­ficas de HP2.
-
-### Pendiente de validar
-
-- Flujo continuo de imagen en EZVIZ HP2 durante varios ciclos de apertura y cierre.
-- DetenciÃ³n efectiva del flujo y reposo de la mirilla al cerrar la vista.
-- Validaciones hassfest y Marketplace en GitHub Actions.
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHÈÚ[™Ù[ÙÂ‚Ø[Xš[ÜÈH\İH›ŞYXİÈV•’Vˆ‹ˆ[ğìÙYÛÈ˜\ÙHHİ\È]š\ÛÜÈHXÙ[˜ÚXHÙH™XÛÛ›ØÙ[ˆ[ˆĞU’P•USÓ‹›YJU’P•USÓ‹›Y
+K‚‚ˆÈÈÕ[œ™[X\ÙYCBƒBˆÈÈÈÚ[™ÙYBƒB‹HX[˜YÙHH[XYÙH™\šYšXØ][ÛˆÛÙH[ˆV•’VˆˆÜ[ÛœË\ÙH]›ÜˆØØ[XÜ\[Û‹™YXİ]œ›ÛHXYÛ›ÜİXÜË[™]›ÚY•ÔÙ]\›ÜˆHÛİY]™Hİ™X[K‚‚ˆÈÈÈpìXYYÂ‚‹H›İİ\ÈH[YÜ˜XÚpìÛˆ\˜HXœš\ˆHğè[X\˜HV•’Vˆ\ÙHÛYH\ÜÚ\İ[\Ø[™È[˜HİY[HV•’VˆXHÛÛ™šYİ\˜YK‚‹HÜHHÌÙYİ[™ÜÈÜˆÙ\ÚpìÛˆH°ëY[ÈHÚY\œ™H˜\È]YY\œÙHÚ[ˆ\ÜXİYÜ™\Ë‚‹H\İYÈH›İÙÜ˜[X\ÈXÛÙYšXØYÜÈH\œ›Ü™\ÈÙYİ\›ÜÈ\˜H\İ[™İZ\ˆ[˜HÛÛ™^pìÛˆXšY\HH[˜H[XYÙ[ˆ™\›ÙXÚX›K‚‹H˜YXØÚpìÛˆ[\Üpì[ÛHØİ[Y[XÚpìÛˆH\ÈYX˜\È\ÜXğëYšXØ\ÈH‹‚‚ˆÈÈÈ[™Y[HH˜[Y\‚‚‹H›Z›ÈÛÛ[[ÈH[XYÙ[ˆ[ˆV•’Vˆˆ\˜[H˜\š[ÜÈÚXÛÜÈH\\\˜HHÚY\œ™K‚‹H][˜ÚpìÛˆY™Xİ]˜H[›Z›ÈH™\ÜÛÈHHZ\š[H[Ù\œ˜\ˆHš\İK‚‹H˜[YXÚ[Û™\È\ÜÙ™\İHX\šÙ]XÙH[ˆÚ]XˆXİ[ÛœË‚

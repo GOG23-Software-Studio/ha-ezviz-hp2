@@ -1,60 +1,5 @@
-{
-  "config": {
-    "step": {
-      "user": {
-        "title": "Vincular cuenta EZVIZ",
-        "description": "Usa la sesiÃ³n de la cuenta en la nube ya configurada en la integraciÃ³n oficial EZVIZ. No pide ni guarda otra contraseÃ±a.",
-        "data": {
-          "ezviz_entry_id": "Cuenta EZVIZ"
-        }
-      }
-    },
-    "abort": {
-      "ezviz_missing": "Configura primero la integraciÃ³n oficial EZVIZ con tu cuenta en la nube.",
-      "already_configured": "Esta cuenta ya estÃ¡ vinculada."
-    }
-  },
-  "options": {
-    "step": {
-      "init": {
-        "title": "Vista en directo",
-        "data": {
-          "stream_type": "Calidad de imagen",
-          "allow_webrtc": "Permitir WebRTC (go2rtc)"
-        },
-        "data_description": {
-          "allow_webrtc": "Muchas cÃ¡maras EZVIZ envÃ­an H.265. Desactivado, se usa HLS. Activado, go2rtc puede probar WebRTC; el navegador debe admitir H.265. El directo se limita a 30 segundos."
-        }
-      }
-    }
-  },
-  "selector": {
-    "stream_type": {
-      "options": {
-        "1": "Flujo principal (resoluciÃ³n mÃ¡s alta)",
-        "2": "Flujo secundario (menos consumo)"
-      }
-    }
-  },
-  "entity": {
-    "camera": {
-      "live": {
-        "name": "En directo"
-      },
-      "live_channel": {
-        "name": "En directo {channel}"
-      }
-    }
-  },
-  "issues": {
-    "verification_code": {
-      "title": "Falta el cÃ³digo de verificaciÃ³n de {name}",
-      "description": "La cÃ¡mara {name} ({serial}) cifra la imagen. AÃ±Ã¡dela a la integraciÃ³n oficial EZVIZ con el cÃ³digo de verificaciÃ³n de la etiqueta del dispositivo para que la integraciÃ³n pueda descifrar el vÃ­deo."
-    }
-  },
-  "exceptions": {
-    "ezviz_missing": {
-      "message": "Se ha eliminado la cuenta EZVIZ vinculada."
-    }
-  }
-}
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^Âˆ˜ÛÛ™šYÈˆÂˆœİ\ˆÂˆ\Ù\ˆˆÂˆ]Hˆ•š[˜İ[\ˆİY[HV•’Vˆ‹ˆ™\ØÜš\[Ûˆˆ•\ØHHÙ\ÚpìÛˆHHİY[H[ˆHX™HXHÛÛ™šYİ\˜YH[ˆH[YÜ˜XÚpìÛˆÙšXÚX[V•’V‹ˆ›ÈYHšHİX\™Hİ˜HÛÛ˜\ÙpìXKˆ‹ˆ™]HˆÂˆ™^š^—Ù[WÚYˆİY[HV•’Vˆ‚ˆBˆBˆKˆ˜X›ÜˆÂˆ™^š^—ÛZ\ÜÚ[™ÈˆÛÛ™šYİ\˜Hš[Y\›ÈH[YÜ˜XÚpìÛˆÙšXÚX[V•’VˆÛÛˆHİY[H[ˆHX™Kˆ‹ˆ˜[™XYWØÛÛ™šYİ\™Yˆ‘\İHİY[HXH\İ0èHš[˜İ[YKˆ‚ˆBˆKˆ›Ü[ÛœÈˆÂˆœİ\ˆÂˆš[š]ˆÂˆ]Hˆ•š\İH[ˆ\™XİÈ‹ˆ™]HˆÂˆœİ™X[Wİ\HˆØ[YYH[XYÙ[ˆ‹ˆ˜[İ×İÙXœÈˆ”\›Z]\ˆÙX”•È
+ÛÌœÊH‹ˆ™\šYšXØ][Û—ØÛÙHˆğìÙYÛÈH™\šYšXØXÚpìÛˆH[XYÙ[ˆ‹ˆ˜ÛX\—İ™\šYšXØ][Û—ØÛÙHˆ‘[[Z[˜\ˆ[ğìÙYÛÈİX\™YÈ‚ˆKˆ™]WÙ\ØÜš\[ÛˆˆÂˆ˜[İ×İÙXœÈˆ“]XÚ\Èğè[X\˜\ÈV•’Vˆ[°ëX[ˆŒKˆ\ØXİ]˜YËÙH\ØHËˆXİ]˜YËÛÌœÈYYH›Ø˜\ˆÙX”•ÎÈ[˜]™YØYÜˆX™HYZ]\ˆŒKˆ[\™XİÈÙH[Z]HHÌÙYİ[™ÜËˆ‹ˆ™\šYšXØ][Û—ØÛÙHˆ”ÛÛÈXÙH˜[HÚH\İ0èHXİ]›È[ÚYœ˜YÈH[XYÙ[‹ˆÙHİX\™H[ˆ\İH[˜YHHÛYH\ÜÚ\İ[HÙH\ØHØØ[Y[H\˜H\ØÚYœ˜\ˆ[°ëY[ÎÈ›ÈÙH[°ëXHHV•’V‹ˆ0êZ˜[È˜Xğë[È\˜HÛÛœÙ\˜\ˆ[˜[ÜˆXİX[ˆ‹ˆ˜ÛX\—İ™\šYšXØ][Û—ØÛÙHˆ›Üœ˜H[ğìÙYÛÈİX\™YÈØØ[Y[HÚH\È\ØXİ]˜YÈ[ÚYœ˜YÈH[XYÙ[‹ˆ‚ˆBˆBˆBˆKˆœÙ[XİÜˆˆÂˆœİ™X[Wİ\HˆÂˆ›Ü[ÛœÈˆÂˆŒHˆ‘›Z›Èš[˜Ú\[
+™\ÛÛXÚpìÛˆpè\È[JH‹ˆŒˆˆ‘›Z›ÈÙXİ[™\š[È
+Y[›ÜÈÛÛœİ[[ÊH‚ˆBˆBˆKˆ™[]HˆÂˆ˜Ø[Y\˜HˆÂˆ›]™HˆÂˆ›˜[YHˆ‘[ˆ\™XİÈ‚ˆKˆ›]™WØÚ[›™[ˆÂˆ›˜[YHˆ‘[ˆ\™XİÈØÚ[›™[H‚ˆBˆBˆKˆš\ÜİY\ÈˆÂˆ™\šYšXØ][Û—ØÛÙHˆÂˆ]Hˆ‘˜[H[ğìÙYÛÈH™\šYšXØXÚpìÛˆHÛ˜[Y_H‹ˆ™\ØÜš\[Ûˆˆ“Hğè[X\˜HÛ˜[Y_H
+ÜÙ\šX[JHÚYœ˜HH[XYÙ[‹ˆ[›ÙXÙH[ğìÙYÛÈH™\šYšXØXÚpìÛˆ[ˆ\ÈÜÚ[Û™\ÈHV•’VˆˆÈ\ØXİ]˜H[ÚYœ˜YÈH[XYÙ[ˆ[ˆH\XØXÚpìÛˆV•’V‹ˆ‚ˆBˆKˆ™^Ù\[ÛœÈˆÂˆ™^š^—ÛZ\ÜÚ[™ÈˆÂˆ›Y\ÜØYÙHˆ”ÙHH[[Z[˜YÈHİY[HV•’Vˆš[˜İ[YKˆ‚ˆBˆBŸB

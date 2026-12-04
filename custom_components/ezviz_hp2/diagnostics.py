@@ -1,43 +1,11 @@
-"""Diagnostics for bug reports. Serials are partially masked; keys and tokens are never included."""
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ‘XYÛ›ÜİXÜÈ›ÜˆYÈ™\ÜËˆÙ\šX[È\™H\X[HX\ÚÙYÈÙ^\È[™ÚÙ[œÈ\™H™]™\ˆ[˜ÛYYˆˆˆƒBƒB™œ›ÛH×Ù]\™W×È[\Ü[››İ][ÛœÃBƒB™œ›ÛH]XÛ\ÜÙ\È[\Ü\ÙXİB™œ›ÛH\[™È[\Ü[CBƒB™œ›ÛHÛYX\ÜÚ\İ[˜ÛÜ™H[\ÜÛYP\ÜÚ\İ[BƒB™œ›ÛHˆ[\Ü^š^“]™PÛÛ™šYÑ[CB™œ›ÛH˜ÛÛœİ[\ÜÓÓ‘—ÑV•’V—ÑS•–WÒQÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑCBƒBƒB™YˆÛX\ÚÊÙ\šX[ˆİŠHOˆİƒBˆ™]\›ˆˆŠŠŠÜÙ\šX[ËM—_HˆYˆÙ\šX[[ÙHÙ\šX[BƒBƒB˜\Ş[˜ÈYˆ\Ş[˜×ÙÙ]ØÛÛ™šY×Ù[WÙXYÛ›ÜİXÜÊ\ÜÎˆÛYP\ÜÚ\İ[[Nˆ^š^“]™PÛÛ™šYÑ[JHOˆXİÜİ‹[WNƒBˆ]HH[Kœ[[YWÙ]CBˆ^š^—Ù[HH\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Ş[˜×ÙÙ]Ù[J[K™]VĞÓÓ‘—ÑV•’V—ÑS•–WÒQJCBˆÚ[›™[ÈH×CBˆ›ÜˆÚ[ˆ]K˜Ú[›™[Ë˜[Y\Ê
+NƒBˆXˆH™^
 
-from __future__ import annotations
-
-from dataclasses import asdict
-from typing import Any
-
-from homeassistant.core import HomeAssistant
-
-from . import EzvizLiveConfigEntry
-from .const import CONF_EZVIZ_ENTRY_ID
-
-
-def _mask(serial: str) -> str:
-    return f"***{serial[-4:]}" if serial else serial
-
-
-async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: EzvizLiveConfigEntry) -> dict[str, Any]:
-    data = entry.runtime_data
-    ezviz_entry = hass.config_entries.async_get_entry(entry.data[CONF_EZVIZ_ENTRY_ID])
-    channels = []
-    for ch in data.channels.values():
-        hub = next((h for h in data.relay._hubs.values() if h.key == ch.key), None)  # noqa: SLF001
-        channels.append({
-            "serial": _mask(ch.serial),
-            "channel": ch.channel,
-            "channels_on_device": ch.channels_on_device,
-            "model": ch.model,
-            "model_id": ch.model_id,
-            "firmware": ch.firmware,
-            "online": ch.online,
-            "image_encrypted": ch.image_encrypted,
-            "vtm_port": ch.vtm_port,
-            "vtm_has_public_key": ch.vtm_key is not None,
-            "vtm_key_version": ch.vtm_key_version,
-            "stream_biz": ch.stream_biz,
-            "hub": asdict(hub.status) if hub else None,
-        })
-    return {
-        "options": dict(entry.options),
-        "ezviz_entry_state": ezviz_entry.state.value if ezviz_entry else None,
-        "channels": channels,
-    }
+›Üˆ[ˆ]Kœ™[^K—ÚXœË˜[Y\Ê
+HYˆšÙ^HOHÚšÙ^JK›Û™JHÈ›ÜXNˆÓŒCBˆÚ[›™[Ë˜\[™
+ÃBˆœÙ\šX[ˆÛX\ÚÊÚœÙ\šX[
+KBˆ˜Ú[›™[ˆÚ˜Ú[›™[Bˆ˜Ú[›™[×ÛÛ—Ù]šXÙHˆÚ˜Ú[›™[×ÛÛ—Ù]šXÙKBˆ›[Ù[ˆÚ›[Ù[Bˆ›[Ù[ÚYˆÚ›[Ù[ÚYBˆ™š\›]Ø\™HˆÚ™š\›]Ø\™KBˆ›Û›[™HˆÚ›Û›[™KBˆš[XYÙWÙ[˜Ü\YˆÚš[XYÙWÙ[˜Ü\YBˆWÜÜˆÚWÜÜBˆWÚ\×ÜX›X×ÚÙ^HˆÚWÚÙ^H\È›İ›Û™KBˆWÚÙ^Wİ™\œÚ[ÛˆˆÚWÚÙ^Wİ™\œÚ[Û‹Bˆœİ™X[WØš^ˆˆÚœİ™X[WØš^‹BˆšXˆˆ\ÙXİ
+X‹œİ]\ÊHYˆXˆ[ÙH›Û™KBˆJCBˆÜ[ÛœÈHXİ
+[K›Ü[ÛœÊCBˆYˆÜ[ÛœË™Ù]
+ÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑJNƒBˆÜ[ÛœÖĞÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑWHHŠŠ”‘QPÕQ
+ŠˆƒBˆ™]\›ˆÃBˆ›Ü[ÛœÈˆÜ[ÛœËBˆ™^š^—Ù[WÜİ]Hˆ^š^—Ù[Kœİ]K˜[YHYˆ^š^—Ù[H[ÙH›Û™KBˆ˜Ú[›™[ÈˆÚ[›™[ËBˆCB

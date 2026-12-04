@@ -1,71 +1,17 @@
-"""Borrow the logged-in session of the core `ezviz` integration.
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ›Üœ›İÈHÙÙÙYZ[ˆÙ\ÜÚ[ÛˆÙˆHÛÜ™H^š^˜[YÜ˜][Û‹‚‚•HÛÜ™H[YÜ˜][ÛˆÙY\ÈHY^š^˜\H^š^ÛY[[ˆ[Kœ[[YWÙ]K™^š^—ØÛY[[™™Yœ™\Ú\È]]™\BŒÌËˆÙH™XY]ÈÙ\ÜÚ[Ûˆ›Üˆİ\ˆİÛˆØ[È[™Ú[ˆHÛİY™Z™XİÈ]\ÚÈ]Ø[YHÛY[È™Yœ™\Ú‚”Ú\š[™ÈHØš™XİYX[œÈHÛÈ[YÜ˜][ÛœÈ™]™\ˆ›İ]HH™Yœ™\ÚÚÙ[ˆ™Z[™XXÚİ\‰ÜÈ˜XÚË‚‚•\È\[™ÈÛˆ[\›˜[ÈÙˆHÛÜ™H[YÜ˜][Ûˆ[™ÙˆY^š^˜\NÈ]™\][™È\È\ÛÛ]Y\™K‚ˆˆˆ‚‚™œ›ÛH×Ù]\™W×È[\Ü[››İ][ÛœÂ‚š[\Ü\Ş[˜Ú[Â™œ›ÛH\[™È[\Ü[B‚™œ›ÛHÛYX\ÜÚ\İ[˜ÛÛ™šY×Ù[šY\È[\ÜÛÛ™šYÑ[KÛÛ™šYÑ[Tİ]B™œ›ÛHÛYX\ÜÚ\İ[˜ÛÛœİ[\ÜÓÓ‘—ÕTB™œ›ÛHÛYX\ÜÚ\İ[˜ÛÜ™H[\ÜÛYP\ÜÚ\İ[‚™œ›ÛH˜\H[\Ü^š^\Q\œ›Ü‹Ù\ÜÚ[Û‚™œ›ÛH˜ÛÛœİ[\ÜV•’V—ÑÓPRS‹V•’V—ÕTWĞÓÕQ‚‚™YˆÛİYÙ[šY\Ê\ÜÎˆÛYP\ÜÚ\İ[
+HOˆ\İĞÛÛ™šYÑ[WN‚ˆˆˆÛİYXXØÛİ[[šY\ÈÙˆHÛÜ™H^š^ˆ[YÜ˜][Ûˆ
+][ÛÈ\È\‹XØ[Y\˜H•Ô[šY\ÊKˆˆˆ‚ˆ™]\›ˆÙH›ÜˆH[ˆ\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Ş[˜×Ù[šY\ÊV•’V—ÑÓPRSŠBˆYˆK™]K™Ù]
+ÓÓ‘—ÕTJHOHV•’V—ÕTWĞÓÕQB‚‚˜Û\ÜÈ^š^’[YÜ˜][Û”Ù\ÜÚ[Û‚ˆˆˆ”Ù\ÜÚ[Û”Ûİ\˜ÙH˜XÚÙYHHÛÜ™H^š^ˆ[YÜ˜][Û‹ˆˆˆ‚‚ˆYˆ×Ú[š]×ÊÙ[‹\ÜÎˆÛYP\ÜÚ\İ[[WÚYˆİŠHOˆ›Û™N‚ˆÙ[‹—Ú\ÜÈH\ÜÂˆÙ[‹—Ù[WÚYH[WÚYˆÙ[‹—ÛØÚÈH\Ş[˜Ú[Ë“ØÚÊ
+B‚ˆYˆØÛY[
+Ù[ŠHOˆ[N‚ˆ[HHÙ[‹—Ú\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Ş[˜×ÙÙ]Ù[JÙ[‹—Ù[WÚY
+BˆYˆ[H\È›Û™N‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—ÛZ\ÜÚ[™È‹H[šÙY^š^ˆ[HØ\È™[[İ™YŠBˆYˆ[Kœİ]H\È›İÛÛ™šYÑ[Tİ]K“ĞQQ‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Û›İÛØYY‹ˆH^š^ˆ[H\ÈÙ[Kœİ]K˜[Y_HŠBˆN‚ˆ™]\›ˆ[Kœ[[YWÙ]K™^š^—ØÛY[ˆ^Ù\]šX]Q\œ›Üˆ\È\œ‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Ú[˜ÛÛ\]X›H‹H^š^ˆ[YÜ˜][ÛˆÚ[™ÙYÈ\]H^š^—ÚˆŠHœ›ÛH\œ‚‚ˆYˆİ\œ™[
+Ù[ŠHOˆÙ\ÜÚ[Û‚ˆÛY[HÙ[‹—ØÛY[
 
-The core integration keeps a pyezvizapi `EzvizClient` in `entry.runtime_data.ezviz_client` and refreshes it every
-30 s. We read its session for our own HTTP calls and, when the cloud rejects it, ask that same client to refresh.
-Sharing the object means the two integrations never rotate the refresh token behind each other's back.
+BˆÚÙ[ˆHÙ]]ŠÛY[—İÚÙ[ˆ‹›Û™JHÜˆßBˆÙ\ÜÚ[Û—ÚYHÚÙ[‹™Ù]
+œÙ\ÜÚ[Û—ÚYŠBˆYˆ›İÙ\ÜÚ[Û—ÚY‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Û›×ÜÙ\ÜÚ[Ûˆ‹H^š^ˆ[YÜ˜][Ûˆ\È›ÈÙ\ÜÚ[ÛˆŠBˆ™X]\™WØÛÙHHÚÙ[‹™Ù]
+™™X]\™WØÛÙHŠHÜˆÛY[—ÜÙ\ÜÚ[Û‹šXY\œË™Ù]
+™™X]\™PÛÙHŠBˆ™]\›ˆÙ\ÜÚ[ÛŠÚÙ[–È˜\Wİ\›—K™X]\™WØÛÙKÙ\ÜÚ[Û—ÚY
+B‚ˆ\Ş[˜ÈYˆ™Yœ™\Ú
+Ù[ŠHOˆ›Û™N‚ˆÛY[HÙ[‹—ØÛY[
 
-This depends on internals of the core integration and of pyezvizapi; everything is isolated here.
-"""
-
-from __future__ import annotations
-
-import asyncio
-from typing import Any
-
-from homeassistant.config_entries import ConfigEntry, ConfigEntryState
-from homeassistant.const import CONF_PASSWORD, CONF_TYPE
-from homeassistant.core import HomeAssistant
-
-from .api import EzvizApiError, Session
-from .const import EZVIZ_DOMAIN, EZVIZ_TYPE_CLOUD
-
-
-def cloud_entries(hass: HomeAssistant) -> list[ConfigEntry]:
-    """Cloud-account entries of the core ezviz integration (it also has per-camera RTSP entries)."""
-    return [e for e in hass.config_entries.async_entries(EZVIZ_DOMAIN)
-            if e.data.get(CONF_TYPE) == EZVIZ_TYPE_CLOUD]
-
-
-def camera_verification_code(hass: HomeAssistant, serial: str) -> str | None:
-    """The verification code stored by the core integration's per-camera entry, if the user added one.
-
-    It is the key of the device's image encryption.
-    """
-    for entry in hass.config_entries.async_entries(EZVIZ_DOMAIN):
-        if entry.unique_id == serial and entry.data.get(CONF_TYPE) != EZVIZ_TYPE_CLOUD:
-            return entry.data.get(CONF_PASSWORD) or None
-    return None
-
-
-class EzvizIntegrationSession:
-    """SessionSource backed by the core ezviz integration."""
-
-    def __init__(self, hass: HomeAssistant, entry_id: str) -> None:
-        self._hass = hass
-        self._entry_id = entry_id
-        self._lock = asyncio.Lock()
-
-    def _client(self) -> Any:
-        entry = self._hass.config_entries.async_get_entry(self._entry_id)
-        if entry is None:
-            raise EzvizApiError("ezviz_missing", "the linked ezviz entry was removed")
-        if entry.state is not ConfigEntryState.LOADED:
-            raise EzvizApiError("ezviz_not_loaded", f"the ezviz entry is {entry.state.value}")
-        try:
-            return entry.runtime_data.ezviz_client
-        except AttributeError as err:
-            raise EzvizApiError("ezviz_incompatible", "the ezviz integration changed; update ezviz_hp2") from err
-
-    def current(self) -> Session:
-        client = self._client()
-        token = getattr(client, "_token", None) or {}
-        session_id = token.get("session_id")
-        if not session_id:
-            raise EzvizApiError("ezviz_no_session", "the ezviz integration has no session")
-        feature_code = token.get("feature_code") or client._session.headers.get("featureCode")
-        return Session(token["api_url"], feature_code, session_id)
-
-    async def refresh(self) -> None:
-        client = self._client()
-        async with self._lock:
-            await self._hass.async_add_executor_job(client.login)
+Bˆ\Ş[˜ÈÚ]Ù[‹—ÛØÚÎ‚ˆ]ØZ]Ù[‹—Ú\ÜË˜\Ş[˜×ØYÙ^Xİ]Ü—Ú›ØŠÛY[›ÙÚ[ŠB

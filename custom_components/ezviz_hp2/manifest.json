@@ -1,24 +1,1 @@
-{
-  "domain": "ezviz_hp2",
-  "name": "EZVIZ HP2",
-  "categories": [
-    "security_safety.cameras"
-  ],
-  "codeowners": [
-    "@oyogor1985"
-  ],
-  "config_flow": true,
-  "dependencies": [
-    "ezviz",
-    "stream"
-  ],
-  "documentation": "https://github.com/GOG23-Software-Studio/ha-ezviz-hp2",
-  "integration_type": "hub",
-  "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues",
-  "loggers": [
-    "custom_components.ezviz_hp2"
-  ],
-  "requirements": [],
-  "version": "0.1.0b1"
-}
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^Âˆ™ÛXZ[ˆˆ™^š^—Úˆ‹ˆ›˜[YHˆ‘V•’Vˆˆ‹ˆ˜Ø]YÛÜšY\ÈˆÂˆœÙXİ\š]WÜØY™]K˜Ø[Y\˜\È‚ˆKˆ˜ÛÙ[İÛ™\œÈˆÂˆŞ[ÙÛÜŒNNH‚ˆKˆ˜ÛÛ™šY×Ù›İÈˆYKˆ™\[™[˜ÚY\ÈˆÂˆ™^š^ˆ‹ˆœİ™X[H‚ˆKˆ™Øİ[Y[][ÛˆˆšÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ËÚKY^š^‹Zˆ‹ˆš[YÜ˜][Û—İ\HˆšXˆ‹ˆš[İØÛ\ÜÈˆ˜ÛİYÜÛ[™È‹ˆš\ÜİYWİ˜XÚÙ\ˆˆšÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ËÚKY^š^‹Z‹Ú\ÜİY\È‹ˆ›ÙÙÙ\œÈˆÂˆ˜İ\İÛWØÛÛ\Û™[Ë™^š^—Úˆ‚ˆKˆœ™\]Z\™[Y[Èˆ×Kˆ™\œÚ[ÛˆˆŒŒKŒŒˆ‚ŸB

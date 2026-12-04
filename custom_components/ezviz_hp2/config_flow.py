@@ -1,61 +1,31 @@
-"""Config flow: link to an existing core ezviz cloud account. No credentials are asked or stored."""
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆÛÛ™šYÈ›İÎˆ[šÈÈ[ˆ^\İ[™ÈÛÜ™H^š^ˆÛİYXØÛİ[ˆ›ÈÜ™Y[X[È\™H\ÚÙYÜˆİÜ™YˆˆˆƒBƒB™œ›ÛH×Ù]\™W×È[\Ü[››İ][ÛœÃBƒB™œ›ÛH\[™È[\Ü[CBƒBš[\Ü›Û\[İ\È\È›ÛBƒB™œ›ÛHÛYX\ÜÚ\İ[˜ÛÛ™šY×Ù[šY\È[\ÜÛÛ™šYÑ[KÛÛ™šYÑ›İËÛÛ™šYÑ›İÔ™\İ[Ü[ÛœÑ›İÕÚ]™[ØYB™œ›ÛHÛYX\ÜÚ\İ[˜ÛÜ™H[\ÜØ[˜XÚÃB™œ›ÛHÛYX\ÜÚ\İ[š[\œËœÙ[XİÜˆ[\Ü
+Ù[XİÙ[XİÜ‹Ù[XİÙ[XİÜÛÛ™šYËÙ[XİÙ[XİÜ“[ÙK^Ù[XİÜ‹Bˆ^Ù[XİÜÛÛ™šYË^Ù[XİÜ•\JCBƒB™œ›ÛH˜]][\ÜÛİYÙ[šY\ÃB™œ›ÛH˜ÛÛœİ[\Ü
+ÓÓ‘—ĞSÕ×ÕÑP”•ËÓÓ‘—ĞÓPT—Õ‘T’Q’PĞUSÓ—ĞÓÑKÓÓ‘—ĞÓQS•ÒÑVKÓÓ‘—ÑV•’V—ÑS•–WÒQBˆÓÓ‘—ÔÕ‘PSWÕTKÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑKQUSĞSÕ×ÕÑP”•ËQUSÔÕ‘PSWÕTKÓPRSŠCB™œ›ÛH™XÙ[\Ü™]×ØÛY[ÚÙ^WÜ[CBƒBƒB˜Û\ÜÈ^š^“]™PÛÛ™šYÑ›İÊÛÛ™šYÑ›İËÛXZ[QÓPRSŠNƒBˆ‘T”ÒSÓˆHCBƒBˆ\Ş[˜ÈYˆ\Ş[˜×Üİ\İ\Ù\ŠÙ[‹\Ù\—Ú[œ]ˆXİÜİ‹[WH›Û™HH›Û™JHOˆÛÛ™šYÑ›İÔ™\İ[ƒBˆXØÛİ[ÈHÙK™[WÚYˆK]H›ÜˆH[ˆÛİYÙ[šY\ÊÙ[‹š\ÜÊ_CBˆYˆ›İXØÛİ[ÎƒBˆ™]\›ˆÙ[‹˜\Ş[˜×ØX›Ü
+™X\ÛÛH™^š^—ÛZ\ÜÚ[™ÈŠCBˆÛÛ™šYİ\™YHÙK[š\]YWÚY›ÜˆH[ˆÙ[‹—Ø\Ş[˜×Øİ\œ™[Ù[šY\Ê
+_CBˆ]˜Z[X›HHÚÎˆˆ›ÜˆËˆ[ˆXØÛİ[Ëš][\Ê
+HYˆÈ›İ[ˆÛÛ™šYİ\™YCBˆYˆ›İ]˜Z[X›NƒBˆ™]\›ˆÙ[‹˜\Ş[˜×ØX›Ü
+™X\ÛÛH˜[™XYWØÛÛ™šYİ\™YŠCBƒBˆYˆ\Ù\—Ú[œ]\È›İ›Û™NƒBˆ[WÚYH\Ù\—Ú[œ]ĞÓÓ‘—ÑV•’V—ÑS•–WÒQCBˆ]ØZ]Ù[‹˜\Ş[˜×ÜÙ]İ[š\]YWÚY
+[WÚY
+CBˆÙ[‹—ØX›ÜÚY—İ[š\]YWÚYØÛÛ™šYİ\™Y
 
-from __future__ import annotations
+CBˆÙ^WÜ[HH]ØZ]Ù[‹š\ÜË˜\Ş[˜×ØYÙ^Xİ]Ü—Ú›ØŠ™]×ØÛY[ÚÙ^WÜ[JCBˆ™]\›ˆÙ[‹˜\Ş[˜×ØÜ™X]WÙ[J]OX]˜Z[X›VÙ[WÚYK]O^ÃBˆÓÓ‘—ÑV•’V—ÑS•–WÒQˆ[WÚYBˆÓÓ‘—ĞÓQS•ÒÑVNˆÙ^WÜ[KBˆJCBƒBˆ™]\›ˆÙ[‹˜\Ş[˜×ÜÚİ×Ù›Ü›Jİ\ÚYH\Ù\ˆ‹]WÜØÚ[XO]›Û”ØÚ[XJÃBˆ›Û”™\]Z\™Y
+ÓÓ‘—ÑV•’V—ÑS•–WÒQY˜][[™^
+]\Š]˜Z[X›JJJNˆ›Û’[Š]˜Z[X›JKBˆJJCBƒBˆİ]XÛY]ÙBˆØ[˜XÚÃBˆYˆ\Ş[˜×ÙÙ]ÛÜ[Ûœ×Ù›İÊÛÛ™šY×Ù[NˆÛÛ™šYÑ[JHOˆ^š^“]™SÜ[ÛœÑ›İÎƒBˆ™]\›ˆ^š^“]™SÜ[ÛœÑ›İÊ
+CBƒBƒB˜Û\ÜÈ^š^“]™SÜ[ÛœÑ›İÊÜ[ÛœÑ›İÕÚ]™[ØY
+NƒBˆ\Ş[˜ÈYˆ\Ş[˜×Üİ\Ú[š]
+Ù[‹\Ù\—Ú[œ]ˆXİÜİ‹[WH›Û™HH›Û™JHOˆÛÛ™šYÑ›İÔ™\İ[ƒBˆYˆ\Ù\—Ú[œ]\È›İ›Û™NƒBˆÜ[ÛœÈHÊŠœÙ[‹˜ÛÛ™šY×Ù[K›Ü[ÛœËBˆÓÓ‘—ÔÕ‘PSWÕTNˆ[
+\Ù\—Ú[œ]ĞÓÓ‘—ÔÕ‘PSWÕTWJKBˆÓÓ‘—ĞSÕ×ÕÑP”•Îˆ\Ù\—Ú[œ]ĞÓÓ‘—ĞSÕ×ÕÑP”•×_CBˆYˆ\Ù\—Ú[œ]™Ù]
+ÓÓ‘—ĞÓPT—Õ‘T’Q’PĞUSÓ—ĞÓÑJNƒBˆÜ[ÛœËœÜ
+ÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑK›Û™JCBˆ[YˆÛÙHH\Ù\—Ú[œ]™Ù]
+ÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑKˆŠKœİš\
 
-from typing import Any
-
-import voluptuous as vol
-
-from homeassistant.config_entries import ConfigEntry, ConfigFlow, ConfigFlowResult, OptionsFlowWithReload
-from homeassistant.core import callback
-from homeassistant.helpers.selector import SelectSelector, SelectSelectorConfig, SelectSelectorMode
-
-from .auth import cloud_entries
-from .const import (CONF_ALLOW_WEBRTC, CONF_CLIENT_KEY, CONF_EZVIZ_ENTRY_ID, CONF_STREAM_TYPE,
-                    DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN)
-from .ecdh import new_client_key_pem
-
-
-class EzvizLiveConfigFlow(ConfigFlow, domain=DOMAIN):
-    VERSION = 1
-
-    async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        accounts = {e.entry_id: e.title for e in cloud_entries(self.hass)}
-        if not accounts:
-            return self.async_abort(reason="ezviz_missing")
-        configured = {e.unique_id for e in self._async_current_entries()}
-        available = {k: v for k, v in accounts.items() if k not in configured}
-        if not available:
-            return self.async_abort(reason="already_configured")
-
-        if user_input is not None:
-            entry_id = user_input[CONF_EZVIZ_ENTRY_ID]
-            await self.async_set_unique_id(entry_id)
-            self._abort_if_unique_id_configured()
-            key_pem = await self.hass.async_add_executor_job(new_client_key_pem)
-            return self.async_create_entry(title=available[entry_id], data={
-                CONF_EZVIZ_ENTRY_ID: entry_id,
-                CONF_CLIENT_KEY: key_pem,
-            })
-
-        return self.async_show_form(step_id="user", data_schema=vol.Schema({
-            vol.Required(CONF_EZVIZ_ENTRY_ID, default=next(iter(available))): vol.In(available),
-        }))
-
-    @staticmethod
-    @callback
-    def async_get_options_flow(config_entry: ConfigEntry) -> EzvizLiveOptionsFlow:
-        return EzvizLiveOptionsFlow()
-
-
-class EzvizLiveOptionsFlow(OptionsFlowWithReload):
-    async def async_step_init(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        if user_input is not None:
-            return self.async_create_entry(data={**user_input, CONF_STREAM_TYPE: int(user_input[CONF_STREAM_TYPE])})
-        opts = self.config_entry.options
-        return self.async_show_form(step_id="init", data_schema=vol.Schema({
-            vol.Required(CONF_STREAM_TYPE, default=str(opts.get(CONF_STREAM_TYPE, DEFAULT_STREAM_TYPE))):
-                SelectSelector(SelectSelectorConfig(options=["1", "2"], translation_key=CONF_STREAM_TYPE,
-                                                    mode=SelectSelectorMode.LIST)),
-            vol.Required(CONF_ALLOW_WEBRTC, default=opts.get(CONF_ALLOW_WEBRTC, DEFAULT_ALLOW_WEBRTC)): bool,
-        }))
+NƒBˆÜ[ÛœÖĞÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑWHHÛÙCBˆÜ[ÛœËœÜ
+ÓÓ‘—ĞÓPT—Õ‘T’Q’PĞUSÓ—ĞÓÑK›Û™JCBˆ™]\›ˆÙ[‹˜\Ş[˜×ØÜ™X]WÙ[J]O[Ü[ÛœÊCBˆÜÈHÙ[‹˜ÛÛ™šY×Ù[K›Ü[ÛœÃBˆ™]\›ˆÙ[‹˜\Ş[˜×ÜÚİ×Ù›Ü›Jİ\ÚYHš[š]‹]WÜØÚ[XO]›Û”ØÚ[XJÃBˆ›Û”™\]Z\™Y
+ÓÓ‘—ÔÕ‘PSWÕTKY˜][\İŠÜË™Ù]
+ÓÓ‘—ÔÕ‘PSWÕTKQUSÔÕ‘PSWÕTJJJNƒBˆÙ[XİÙ[XİÜŠÙ[XİÙ[XİÜÛÛ™šYÊÜ[ÛœÏVÈŒH‹Œˆ—K˜[œÛ][Û—ÚÙ^OPÓÓ‘—ÔÕ‘PSWÕTKBˆ[ÙOTÙ[XİÙ[XİÜ“[ÙK“TÕ
+JKBˆ›Û”™\]Z\™Y
+ÓÓ‘—ĞSÕ×ÕÑP”•ËY˜][[ÜË™Ù]
+ÓÓ‘—ĞSÕ×ÕÑP”•ËQUSĞSÕ×ÕÑP”•ÊJNˆ›ÛÛBˆ›Û“Ü[Û˜[
+ÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑJNˆ^Ù[XİÜŠBˆ^Ù[XİÜÛÛ™šYÊ\OU^Ù[XİÜ•\K”TÔÕÓÔ‘
+JKBˆ›Û“Ü[Û˜[
+ÓÓ‘—ĞÓPT—Õ‘T’Q’PĞUSÓ—ĞÓÑKY˜][Q˜[ÙJNˆ›ÛÛBˆJJCB

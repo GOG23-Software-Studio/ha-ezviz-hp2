@@ -1,69 +1,9 @@
-![EZVIZ HP2 Â· GOG23 Software Studio](docs/studio-banner.svg)
-
-# <img src="custom_components/ezviz_hp2/brand/icon@2x.png" width="48" height="48" align="middle" alt=""> EZVIZ HP2
-
-Un proyecto de [GOG23 Software Studio](https://github.com/GOG23-Software-Studio) Â· Mantenido por [@oyogor1985](https://github.com/oyogor1985)
-
-[InstalaciÃ³n local](#instalaciÃ³n-local) Â· [ValidaciÃ³n](#validaciÃ³n-de-la-hp2) Â· [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
-
-**Beta de desarrollo 0.1.0b1 Â· repositorio privado Â· compatibilidad con EZVIZ HP2 en validaciÃ³n.**
-
-[![ValidaciÃ³n](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
-
-IntegraciÃ³n comunitaria para ver la imagen en directo de una mirilla EZVIZ HP2 desde Home Assistant, usando la cuenta en la nube que ya gestiona la integraciÃ³n oficial EZVIZ. No guarda una segunda contraseÃ±a ni necesita un contenedor o puente externo.
-
-## QuÃ© incluye
-
-- Entidad de cÃ¡mara con vÃ­deo bajo demanda en el panel de Home Assistant.
-- Relay local enlazado solo a `127.0.0.1`; el flujo se consume con el componente `stream` de Home Assistant.
-- SesiÃ³n cerrada al salir el Ãºltimo visor y lÃ­mite de 30 segundos por apertura.
-- Miniatura de la Ãºltima imagen vÃ¡lida sin despertar la mirilla al cargar el panel.
-- Indicadores que distinguen el transporte abierto de los fotogramas JPEG realmente decodificados.
-
-La imagen viaja por los servidores de EZVIZ. La HP2 puede tardar varios segundos en despertar y la visualizaciÃ³n consume baterÃ­a.
-
-## Requisitos
-
-- Home Assistant 2026.11 o posterior.
-- IntegraciÃ³n oficial **EZVIZ** configurada con la cuenta y la HP2 aÃ±adida.
-- Si el cifrado de imagen estÃ¡ activado, cÃ³digo de verificaciÃ³n de la HP2 guardado en la integraciÃ³n oficial EZVIZ.
-- Acceso a Internet desde Home Assistant.
-
-## InstalaciÃ³n local
-
-Durante el desarrollo, copia `custom_components/ezviz_hp2` en la carpeta `custom_components` de la configuraciÃ³n de Home Assistant y reinicia Ãºnicamente la instancia de pruebas.
-
-El repositorio permanecerÃ¡ privado mientras se valida el flujo real de la HP2. Home Assistant Marketplace solo instala repositorios pÃºblicos; no se publicarÃ¡ ni se solicitarÃ¡ su inclusiÃ³n en el catÃ¡logo hasta completar las pruebas y revisar la publicaciÃ³n.
-
-## ConfiguraciÃ³n
-
-1. AÃ±ade la integraciÃ³n oficial EZVIZ y comprueba que la cuenta estÃ¡ cargada.
-2. AÃ±ade **EZVIZ HP2** desde **Ajustes > Dispositivos y servicios**.
-3. Selecciona la cuenta EZVIZ ya configurada.
-4. Abre la cÃ¡mara desde una tarjeta `picture-entity` o su ventana de mÃ¡s informaciÃ³n. La vista se detiene al cerrarla o al alcanzar los 30 segundos.
-
-Ejemplo de tarjeta:
-
-```yaml
-type: picture-entity
-entity: camera.nombre_de_la_mirilla_live
-camera_view: auto
-show_name: true
-show_state: true
-```
-
-## ValidaciÃ³n de la HP2
-
-Las pruebas se hacen solo en `homeassistant-lab`, nunca en el Home Assistant principal. Antes de declarar compatibilidad hay que comprobar una imagen correcta al inicio, a los 10â€“15 segundos y al final; repetir al menos tres aperturas y cierres; y confirmar que EZVIZ detiene la sesiÃ³n y la mirilla vuelve a dormir. Tener el transporte abierto o recibir un primer fotograma no basta.
-
-Los atributos `live_state`, `frame_status`, `decoded_frames_this_session`, `first_frame_seconds` y `last_frame_error` ayudan a diagnosticar la reproducciÃ³n. Los registros y diagnÃ³sticos no deben incluir contraseÃ±as, cÃ³digos, claves, tokens ni URLs de sesiÃ³n.
-
-## Licencia y atribuciÃ³n
-
-Proyecto comunitario independiente, sin afiliaciÃ³n con EZVIZ. Parte del trabajo de [cceloto/ha-ezviz-live](https://github.com/cceloto/ha-ezviz-live), bajo licencia MIT. Se conservan sus avisos de licencia y atribuciÃ³n; consulta [ATTRIBUTION.md](ATTRIBUTION.md).
-
-## Apoya el proyecto
-
-La integraciÃ³n es gratuita y de cÃ³digo abierto. Si te resulta Ãºtil y quieres apoyar el tiempo dedicado a desarrollarla, puedes [invitarme a un cafÃ©](https://www.buymeacoffee.com/oyogor). Es opcional y no desbloquea funciones.
-
-<a href="https://www.buymeacoffee.com/oyogor" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="60" width="217"></a>
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHVÑV•’Vˆˆ0­ÈÓÑÌŒÈÛÙØ\™HİY[×JØÜËÜİY[ËX˜[›™\‹œİ™ÊB‚ˆÈ[YÈÜ˜ÏH˜İ\İÛWØÛÛ\Û™[ËÙ^š^—Ú‹Øœ˜[™ÚXÛÛœ™ÈˆÚYHˆZYÚHˆ[YÛH›ZYHˆ[HˆˆV•’Vˆ‚‚•[ˆ›ŞYXİÈHÑÓÑÌŒÈÛÙØ\™HİY[×JÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ÊH0­ÈX[[šYÈÜˆĞŞ[ÙÛÜŒNNWJÎ‹ËÙÚ]X‹˜ÛÛKÛŞ[ÙÛÜŒNNJB‚–Ò[œİ[XÚpìÛˆØØ[JÚ[œİ[XÚpìÛ‹[ØØ[
+H0­ÈÕ˜[YXÚpìÛ—Jİ˜[YXÚpìÛ‹YK[KZŠH0­ÈÒ[˜ÚY[˜ÚX\×JÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ËÚKY^š^‹Z‹Ú\ÜİY\ÊB‚ŠŠ™]HH\Ø\œ›ÛÈŒKŒŒˆ0­È™\ÜÚ]Üš[Èš]˜YÈ0­ÈÛÛ\]Xš[YYÛÛˆV•’Vˆˆ[ˆ˜[YXÚpìÛ‹ŠŠ‚‚–ÈVÕ˜[YXÚpìÛ—JÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ËÚKY^š^‹Z‹ØXİ[ÛœËİÛÜšÙ›İÜËİ˜[Y]K[[Ø˜YÙKœİ™ÊWJÎ‹ËÙÚ]X‹˜ÛÛKÑÓÑÌŒËTÛÙØ\™KTİY[ËÚKY^š^‹Z‹ØXİ[ÛœËİÛÜšÙ›İÜËİ˜[Y]K[[
+B‚’[YÜ˜XÚpìÛˆÛÛ][š]\šXH\˜H™\ˆH[XYÙ[ˆ[ˆ\™XİÈH[˜HZ\š[HV•’Vˆˆ\ÙHÛYH\ÜÚ\İ[\Ø[™ÈHİY[H[ˆHX™H]YHXHÙ\İ[Û˜HH[YÜ˜XÚpìÛˆÙšXÚX[V•’V‹ˆ›ÈİX\™H[˜HÙYİ[™HÛÛ˜\ÙpìXHšH™XÙ\Ú]H[ˆÛÛ[™YÜˆÈY[H^\››Ë‚‚ˆÈÈ]pêH[˜Û^YB‚‹H[YYHğè[X\˜HÛÛˆ°ëY[È˜Z›È[X[™H[ˆ[[™[HÛYH\ÜÚ\İ[‚‹H™[^HØØ[[›^˜YÈÛÛÈHLËŒŒŒXÈ[›Z›ÈÙHÛÛœİ[YHÛÛˆ[ÛÛ\Û™[Hİ™X[XHÛYH\ÜÚ\İ[‚‹HÙ\ÚpìÛˆÙ\œ˜YH[Ø[\ˆ[0î›[[Èš\ÛÜˆH0ë[Z]HHÌÙYİ[™ÜÈÜˆ\\\˜K‚‹HZ[šX]\˜HHH0î›[XH[XYÙ[ˆ°è[YHÚ[ˆ\Ü\\ˆHZ\š[H[Ø\™Ø\ˆ[[™[‚‹H[™XØYÜ™\È]YH\İ[™İY[ˆ[˜[œÜÜHXšY\ÈHÜÈ›İÙÜ˜[X\È”QÈ™X[Y[HXÛÙYšXØYÜË‚‚“H[XYÙ[ˆšXZ˜HÜˆÜÈÙ\šYÜ™\ÈHV•’V‹ˆHˆYYH\™\ˆ˜\š[ÜÈÙYİ[™ÜÈ[ˆ\Ü\\ˆHHš\İX[^˜XÚpìÛˆÛÛœİ[YH˜]\°ëXK‚‚ˆÈÈ™\]Z\Ú]ÜÂ‚‹HÛYH\ÜÚ\İ[Œ‹ŒLHÈÜİ\š[Ü‹‚‹H[YÜ˜XÚpìÛˆÙšXÚX[
+Š‘V•’VŠŠˆÛÛ™šYİ\˜YHÛÛˆHİY[HÛİYˆH[YÜ˜XÚpìÛˆˆØY[™HH[™›Ü›XXÚpìÛˆHXœ™H[\™XİÈÜˆ[›İØÛÛÈÛİY•KÕ•NÈ›È™XÙ\Ú]H•ÔšH[ˆY[HØÚÙ\‹‚‹HÚH[ÚYœ˜YÈH[XYÙ[ˆ\İ0èHXİ]˜YËğìÙYÛÈH™\šYšXØXÚpìÛˆHHˆÛÛ™šYİ\˜YÈ[ˆ\ÈÜÚ[Û™\ÈH
+Š‘V•’VˆŠŠ‹ˆÙHÛÛœÙ\˜HØØ[Y[H[ˆÛYH\ÜÚ\İ[HÙH\ØH\˜H\ØÚYœ˜\ˆ[°ëY[ÎÈ›ÈÙH[°ëXHHV•’V‹‚‹HXØÙ\ÛÈH[\›™]\ÙHÛYH\ÜÚ\İ[‚‚ˆÈÈ[œİ[XÚpìÛˆØØ[‚‘\˜[H[\Ø\œ›ÛËÛÜXHİ\İÛWØÛÛ\Û™[ËÙ^š^—Ú˜[ˆHØ\œ]Hİ\İÛWØÛÛ\Û™[ØHHÛÛ™šYİ\˜XÚpìÛˆHÛYH\ÜÚ\İ[H™Z[šXÚXH0î›šXØ[Y[HH[œİ[˜ÚXHHYX˜\Ë‚‚‘[™\ÜÚ]Üš[È\›X[™XÙ\°èHš]˜YÈZY[˜\ÈÙH˜[YH[›Z›È™X[HH‹ˆÛYH\ÜÚ\İ[X\šÙ]XÙHÛÛÈ[œİ[H™\ÜÚ]Üš[ÜÈ0î˜›XÛÜÎÈ›ÈÙHX›XØ\°èHšHÙHÛÛXÚ]\°èHİH[˜Û\ÚpìÛˆ[ˆ[Ø]0è[ÙÛÈ\İHÛÛ\]\ˆ\ÈYX˜\ÈH™]š\Ø\ˆHX›XØXÚpìÛ‹‚‚ˆÈÈÛÛ™šYİ\˜XÚpìÛ‚‚ŒKˆpìXYHH[YÜ˜XÚpìÛˆÙšXÚX[V•’VˆHÛÛ\YX˜H]YHHİY[H\İ0èHØ\™ØYKˆ›ÈpìXY\ÈHˆYYX[H[\Ú\İ[HHÜ™Y[˜ÚX[\È•ÔH\ØH[YÜ˜XÚpìÛ‹‚Œ‹ˆpìXYH
+Š‘V•’VˆŠŠˆ\ÙH
+ŠZ\İ\Èˆ\ÜÜÚ]]›ÜÈHÙ\šXÚ[ÜÊŠ‹‚ŒËˆÙ[XØÚ[Û˜HHİY[HV•’VˆXHÛÛ™šYİ\˜YK‚ˆÚH[ÚYœ˜YÈH[XYÙ[ˆ\İ0èHXİ]˜YËXœ™H
+ŠÛÛ™šYİ\˜\ŠŠˆ[ˆV•’VˆˆH\ØÜšX™H[ğìÙYÛÈH™\šYšXØXÚpìÛˆ[ˆ[Ø[\ÈHÛÛ˜\ÙpìXKˆ[›Ü›][\š[È›ÈY[™HH[Üİ˜\ˆ[ˆğìÙYÛÈXHİX\™YÎÈ0êZ˜[È˜Xğë[È\˜HÛÛœÙ\˜\›ÈÈX\˜ØHHÜÚpìÛˆ\˜H›Üœ˜\›Ë‚KˆXœ™HHğè[X\˜H\ÙH[˜H\š™]HXİ\™KY[]XÈİH™[[˜HHpè\È[™›Ü›XXÚpìÛ‹ˆHš\İHÙH]Y[™H[Ù\œ˜\›HÈ[[Ø[˜\ˆÜÈÌÙYİ[™ÜË‚‚‘Z™[\ÈH\š™]N‚‚˜X[[\NˆXİ\™KY[]B™[]NˆØ[Y\˜K››ÛXœ™WÙWÛWÛZ\š[WÛ]™B˜Ø[Y\˜WİšY]Îˆ]]ÂœÚİ×Û˜[YNˆYBœÚİ×Üİ]NˆYB˜‚ˆÈÈ˜[YXÚpìÛˆHH‚‚“\ÈYX˜\ÈÙHXÙ[ˆÛÛÈ[ˆÛYX\ÜÚ\İ[[X˜[˜ØH[ˆ[ÛYH\ÜÚ\İ[š[˜Ú\[ˆ[\ÈHXÛ\˜\ˆÛÛ\]Xš[YY^H]YHÛÛ\›Ø˜\ˆ[˜H[XYÙ[ˆÛÜœ™XİH[[šXÚ[ËHÜÈL8 $ÌMHÙYİ[™ÜÈH[š[˜[È™\]\ˆ[Y[›ÜÈ™\È\\\˜\ÈHÚY\œ™\ÎÈHÛÛ™š\›X\ˆ]YHV•’Vˆ]Y[™HHÙ\ÚpìÛˆHHZ\š[HY[™HHÜ›Z\‹ˆ[™\ˆ[˜[œÜÜHXšY\ÈÈ™XÚXš\ˆ[ˆš[Y\ˆ›İÙÜ˜[XH›È˜\İK‚‚“ÜÈ]šX]ÜÈ]™WÜİ]Xœ˜[YWÜİ]\ØXÛÙYÙœ˜[Y\×İ\×ÜÙ\ÜÚ[Û˜š\œİÙœ˜[YWÜÙXÛÛ™ØH\İÙœ˜[YWÙ\œ›Ü˜^]Y[ˆHXYÛ›ÜİXØ\ˆH™\›ÙXØÚpìÛ‹ˆÜÈ™YÚ\İ›ÜÈHXYÛ°ìÜİXÛÜÈ›ÈX™[ˆ[˜ÛZ\ˆÛÛ˜\ÙpìX\ËğìÙYÛÜËÛ]™\ËÚÙ[œÈšHT“ÈHÙ\ÚpìÛ‹‚‚ˆÈÈXÙ[˜ÚXHH]šXXÚpìÛ‚‚”›ŞYXİÈÛÛ][š]\š[È[™\[™Y[KÚ[ˆYš[XXÚpìÛˆÛÛˆV•’V‹ˆ\H[˜X˜Z›ÈHØØÙ[İËÚKY^š^‹[]™WJÎ‹ËÙÚ]X‹˜ÛÛKØØÙ[İËÚKY^š^‹[]™JK˜Z›ÈXÙ[˜ÚXHRUˆÙHÛÛœÙ\˜[ˆİ\È]š\ÛÜÈHXÙ[˜ÚXHH]šXXÚpìÛÈÛÛœİ[HĞU’P•USÓ‹›YJU’P•USÓ‹›Y
+K‚‚ˆÈÈ\ŞXH[›ŞYXİÂ‚“H[YÜ˜XÚpìÛˆ\ÈÜ˜]Z]HHHğìÙYÛÈXšY\ËˆÚHH™\İ[H0î[H]ZY\™\È\ŞX\ˆ[Y[\ÈYXØYÈH\Ø\œ›Û\›KYY\ÈÚ[š]\›YHH[ˆØY°êWJÎ‹ËİİİË˜^[YXXÛÙ™™YK˜ÛÛKÛŞ[ÙÛÜŠKˆ\ÈÜÚ[Û˜[H›È\Ø›Ü]YXH[˜Ú[Û™\Ë‚‚H™YHšÎ‹ËİİİË˜^[YXXÛÙ™™YK˜ÛÛKÛŞ[ÙÛÜˆˆ\™Ù]H—Ø›[šÈˆ™[H››ÛÜ[™\ˆ›Ü™Y™\œ™\ˆ[YÈÜ˜ÏHšÎ‹ËØÙ‹˜^[YXXÛÙ™™YK˜ÛÛKØ]ÛœËİŒ‹ÙY˜][^Y[İËœ™Èˆ[H^HYHHÛÙ™™YHˆZYÚHŒˆÚYHŒŒMÈØO‚

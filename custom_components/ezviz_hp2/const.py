@@ -1,16 +1,1 @@
-"""Constants for EZVIZ HP2."""
-
-DOMAIN = "ezviz_hp2"
-
-EZVIZ_DOMAIN = "ezviz"
-EZVIZ_TYPE_CLOUD = "EZVIZ_CLOUD_ACCOUNT"
-
-CONF_EZVIZ_ENTRY_ID = "ezviz_entry_id"
-CONF_CLIENT_KEY = "client_key"
-CONF_AREA_SYNCED = "area_synced"  # serials whose linked device already got the core device's area
-
-CONF_STREAM_TYPE = "stream_type"  # 1 = main, 2 = sub
-CONF_ALLOW_WEBRTC = "allow_webrtc"  # False = HLS only, go2rtc does not take the camera
-DEFAULT_STREAM_TYPE = 1
-DEFAULT_ALLOW_WEBRTC = False
-MAX_LIVE_SECONDS = 30  # Battery-powered peepholes must not remain awake during an unattended live view.
+Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆÛÛœİ[È›ÜˆV•’Vˆ‹ˆˆˆ‚‚‘ÓPRSˆH™^š^—Úˆ‚‚‘V•’V—ÑÓPRSˆH™^š^ˆ‚‘V•’V—ÕTWĞÓÕQH‘V•’V—ĞÓÕQĞPĞÓÕS•‚‚ÓÓ‘—ÑV•’V—ÑS•–WÒQH™^š^—Ù[WÚY‚ÓÓ‘—ĞÓQS•ÒÑVHH˜ÛY[ÚÙ^H‚ÓÓ‘—ĞT‘PWÔÖSÑQH˜\™XWÜŞ[˜ÙYˆÈÙ\šX[ÈÚÜÙH[šÙY]šXÙH[™XYHÛİHÛÜ™H]šXÙIÜÈ\™XB‚ÓÓ‘—ÔÕ‘PSWÕTHHœİ™X[Wİ\HˆÈHHXZ[‹ˆHİX‚ÓÓ‘—ĞSÕ×ÕÑP”•ÈH˜[İ×İÙXœÈˆÈ˜[ÙHHÈÛ›KÛÌœÈÙ\È›İZÙHHØ[Y\˜BÓÓ‘—Õ‘T’Q’PĞUSÓ—ĞÓÑHH™\šYšXØ][Û—ØÛÙHˆÈØØ[[XYÙHXÜ\[ÛˆÙ^NÈ™]™\ˆÙ[ÈV•’VˆÛİYÓÓ‘—ĞÓPT—Õ‘T’Q’PĞUSÓ—ĞÓÑHH˜ÛX\—İ™\šYšXØ][Û—ØÛÙH‚‘QUSÔÕ‘PSWÕTHHB‘QUSĞSÕ×ÕÑP”•ÈH˜[ÙB“PVÓU‘WÔÑPÓÓ‘ÈHÌÈ˜]\K\İÙ\™YY\Û\È]\İ›İ™[XZ[ˆ]ØZÙH\š[™È[ˆ[˜][™Y]™HšY]Ë‚
