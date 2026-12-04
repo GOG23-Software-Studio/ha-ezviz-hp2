@@ -1,0 +1,24 @@
+{
+  "domain": "ezviz_hp2",
+  "name": "EZVIZ HP2",
+  "documentation": "https://github.com/GOG23-Software-Studio/ha-ezviz-hp2",
+  "issue_tracker": "https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues",
+  "categories": [
+    "security_safety.cameras"
+  ],
+  "codeowners": [
+    "@oyogor1985"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "ezviz",
+    "stream"
+  ],
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": [
+    "custom_components.ezviz_hp2"
+  ],
+  "requirements": [],
+  "version": "0.1.0b1"
+}
