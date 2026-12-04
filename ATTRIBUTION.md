@@ -1,0 +1,1 @@
+Protocol and native camera base adapted from cceloto/ha-ezviz-live, MIT license. Original copyright and LICENSE retained. GOG23 adaptations target EZVIZ HP2; compatibility is not yet validated. No code from LE-EZVIZ-UI is included.
