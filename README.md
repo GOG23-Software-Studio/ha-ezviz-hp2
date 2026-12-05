@@ -6,7 +6,7 @@ Un proyecto de [GOG23 Software Studio](https://github.com/GOG23-Software-Studio)
 
 [Instalación local](#instalación-local) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
 
-**Beta de desarrollo 0.1.0b10 · repositorio privado · compatibilidad con EZVIZ HP2 en validación.**
+**Beta de desarrollo 0.1.0b11 · repositorio privado · compatibilidad con EZVIZ HP2 en validación.**
 
 [![Validación](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
 
@@ -18,7 +18,7 @@ Integración comunitaria para ver la imagen en directo de una mirilla EZVIZ HP2 
 - Relay local enlazado solo a `127.0.0.1`; FFmpeg integrado en Home Assistant convierte el vídeo a H.264 y MPEG-TS para que el componente `stream` lo reproduzca en navegadores comunes.
 - Sesión mantenida mientras haya espectadores; se cierra al desconectarse el último visor.
 - Pausa de 60 segundos antes de volver a contactar con EZVIZ si una apertura falla o no produce vídeo.
-- Miniatura de la última imagen válida sin despertar la mirilla al cargar el panel.
+- Pantalla en blanco mientras conecta; solo muestra fotogramas decodificados del directo actual, sin reutilizar imágenes de movimiento anteriores.
 - Indicadores que distinguen el transporte abierto de los fotogramas JPEG realmente decodificados.
 
 La imagen viaja por los servidores de EZVIZ. La HP2 puede tardar varios segundos en despertar y la visualización consume batería.
@@ -90,6 +90,8 @@ Esta superposición pertenece a la tarjeta del panel: no modifica los fotogramas
 ## Validación de la HP2
 
 La versión b10 se probó en el contenedor `homeassistant-lab` con Home Assistant 2026.11.1. En tres aperturas se decodificaron fotogramas; el primer fotograma llegó en unos 8 segundos. Dos sesiones se mantuvieron en reproducción durante más de un minuto. Al cerrar el visor, el relé volvió a `idle` con `viewers: 0`; no se registraron errores de vídeo.
+
+La b11 cambia la vista previa: no enseña la última imagen de movimiento mientras se está conectando y espera a recibir un fotograma válido de la sesión en directo. Este cambio queda pendiente de comprobar en el lab y en el HA principal.
 
 Antes de declarar compatibilidad general quedan pendientes una prueba controlada en el Home Assistant principal, comprobar de forma independiente que la mirilla física vuelve a dormir, y validar las acciones `hassfest` y HACS en GitHub. La batería observada en la prueba no sustituye a una comprobación de consumo a más largo plazo.
 
