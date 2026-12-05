@@ -204,10 +204,11 @@ class EzvizLiveCamera(Camera):
         return await super()._async_get_supported_webrtc_provider(fn)
 
     async def async_camera_image(self, width: int | None = None, height: int | None = None) -> bytes | None:
-        # never wake the device for a thumbnail: use the stream only while a session is already open
-        if self._stream_live():
-            await self._read_live_image(width, height)
-        return self._last_image or await self._motion_image()
+        # Keep the camera view blank while idle/opening; never expose a stale motion thumbnail.
+        # Return only a JPEG decoded from the current live session.
+        if not self._stream_live():
+            return None
+        return await self._read_live_image(width, height)
 
     async def async_added_to_hass(self) -> None:
         await super().async_added_to_hass()
