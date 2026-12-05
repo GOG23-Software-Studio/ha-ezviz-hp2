@@ -6,7 +6,7 @@ Un proyecto de [GOG23 Software Studio](https://github.com/GOG23-Software-Studio)
 
 [Compatibilidad](#compatibilidad) · [Instalación](#instalación-privada-o-de-pruebas) · [HACS](#publicación-en-hacs) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
 
-**Beta de desarrollo 0.1.0b11 · repositorio privado · HP2 probada en una instalación real.**
+**Beta de desarrollo 0.1.0b12 · repositorio privado · HP2 probada en una instalación real.**
 
 [![Validación](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
 
@@ -101,7 +101,7 @@ En el panel de prueba se verificó una tarjeta que conserva la pantalla sin imag
 
 El repositorio sigue privado y la integración todavía no está disponible en el Marketplace. El objetivo es que cualquier usuario pueda encontrar **EZVIZ HP2** en el buscador de HACS.
 
-1. Incorporar al repositorio la corrección del búfer de vídeo aplicada en la instalación de prueba y validar una instalación limpia.
+1. Validar una instalación limpia de la beta que incorpora la corrección del búfer de vídeo.
 2. Revisar el contenido y el historial antes de hacer público el repositorio.
 3. Pasar las validaciones de **HACS** y **Hassfest** y publicar una versión en GitHub.
 4. Solicitar la inclusión en [hacs/default](https://github.com/hacs/default). La integración aparecerá en el catálogo tras la aprobación y la actualización de HACS.
@@ -112,7 +112,7 @@ Entre la publicación en GitHub y la inclusión en el catálogo, se podrá añad
 
 La versión b10 se probó en el contenedor `homeassistant-lab` con Home Assistant 2026.11.1. En tres aperturas se decodificaron fotogramas; el primer fotograma llegó en unos 8 segundos. Dos sesiones se mantuvieron en reproducción durante más de un minuto. Al cerrar el visor, el relé volvió a `idle` con `viewers: 0`; no se registraron errores de vídeo.
 
-La b11 cambia la vista previa para evitar reutilizar la última imagen de movimiento durante la conexión. En el Home Assistant principal se verificó el vídeo desde la entidad y desde una tarjeta del panel, en una instalación con una corrección local del búfer de vídeo. Esa corrección todavía no forma parte del código de GitHub.
+La b11 cambia la vista previa para evitar reutilizar la última imagen de movimiento durante la conexión. En el Home Assistant principal se verificó el vídeo desde la entidad y desde una tarjeta del panel, en una instalación con una corrección local del búfer de vídeo. La beta b12 incorpora esa corrección. La validación en una instalación limpia de b12 sigue pendiente.
 
 Quedan pendientes la instalación limpia de la versión que se vaya a publicar y la comprobación del consumo de batería y del retorno de la mirilla al reposo físico.
 

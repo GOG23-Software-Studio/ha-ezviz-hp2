@@ -2,7 +2,9 @@
 
 Cambios de este proyecto EZVIZ HP2. El código base y sus avisos de licencia se reconocen en [ATTRIBUTION.md](ATTRIBUTION.md).
 
-## [Unreleased]
+## [0.1.0b12]
+
+- Evita el desbordamiento de la cola de vídeo al iniciar un visor con fotogramas ya almacenados en el búfer.
 
 ### Fixed
 

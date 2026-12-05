@@ -87,7 +87,8 @@ class LiveHub:
             self._on_change()
 
     async def subscribe(self) -> AsyncIterator[bytes]:
-        queue: asyncio.Queue[bytes | None] = asyncio.Queue(maxsize=QUEUE_LIMIT)
+        # Leave room for both the initial keyframe cache and new packets.
+        queue: asyncio.Queue[bytes | None] = asyncio.Queue(maxsize=QUEUE_LIMIT + len(self._cache))
         for chunk in self._cache:  # late joiners start at the last keyframe
             queue.put_nowait(chunk)
         self._subs.add(queue)
