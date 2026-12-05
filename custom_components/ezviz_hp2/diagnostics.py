@@ -1,11 +1,46 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ‘XYÛ›ÜÝXÜÈ›ÜˆYÈ™\ÜËˆÙ\šX[È\™H\X[HX\ÚÙYÈÙ^\È[™ÚÙ[œÈ\™H™]™\ˆ[˜ÛYYˆˆˆƒBƒB™œ›ÛH×Ù]\™W×È[\Ü[››Ý][ÛœÃBƒB™œ›ÛH]XÛ\ÜÙ\È[\Ü\ÙXÝB™œ›ÛH\[™È[\Ü[žCBƒB™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÜ™H[\ÜÛYP\ÜÚ\Ý[BƒB™œ›ÛHˆ[\Ü^š^“]™PÛÛ™šYÑ[žCB™œ›ÛH˜ÛÛœÝ[\ÜÓÓ‘—ÑV•’V—ÑS•–WÒQÓÓ‘—Õ‘T’Q’PÐUSÓ—ÐÓÑCBƒBƒB™YˆÛX\ÚÊÙ\šX[ˆÝŠHOˆÝŽƒBˆ™]\›ˆˆŠŠŠžÜÙ\šX[ËM—_HˆYˆÙ\šX[[ÙHÙ\šX[BƒBƒB˜\Þ[˜ÈYˆ\Þ[˜×ÙÙ]ØÛÛ™šY×Ù[žWÙXYÛ›ÜÝXÜÊ\ÜÎˆÛYP\ÜÚ\Ý[[žNˆ^š^“]™PÛÛ™šYÑ[žJHOˆXÝÜÝ‹[žWNƒBˆ]HH[žKœ[[YWÙ]CBˆ^š^—Ù[žHH\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Þ[˜×ÙÙ]Ù[žJ[žK™]VÐÓÓ‘—ÑV•’V—ÑS•–WÒQJCBˆÚ[›™[ÈH×CBˆ›ÜˆÚ[ˆ]K˜Ú[›™[Ë˜[Y\Ê
-NƒBˆXˆH™^
+"""Diagnostics for bug reports. Serials are partially masked; keys and tokens are never included."""
 
-›Üˆ[ˆ]Kœ™[^K—ÚXœË˜[Y\Ê
-HYˆšÙ^HOHÚšÙ^JK›Û™JHÈ›ÜXNˆÓŒCBˆÚ[›™[Ë˜\[™
-ÃBˆœÙ\šX[ŽˆÛX\ÚÊÚœÙ\šX[
-KBˆ˜Ú[›™[ŽˆÚ˜Ú[›™[Bˆ˜Ú[›™[×ÛÛ—Ù]šXÙHŽˆÚ˜Ú[›™[×ÛÛ—Ù]šXÙKBˆ›[Ù[ŽˆÚ›[Ù[Bˆ›[Ù[ÚYŽˆÚ›[Ù[ÚYBˆ™š\›]Ø\™HŽˆÚ™š\›]Ø\™KBˆ›Û›[™HŽˆÚ›Û›[™KBˆš[XYÙWÙ[˜Üž\YŽˆÚš[XYÙWÙ[˜Üž\YBˆWÜÜŽˆÚWÜÜBˆWÚ\×ÜX›X×ÚÙ^HŽˆÚWÚÙ^H\È›Ý›Û™KBˆWÚÙ^WÝ™\œÚ[ÛˆŽˆÚWÚÙ^WÝ™\œÚ[Û‹BˆœÝ™X[WØš^ˆŽˆÚœÝ™X[WØš^‹BˆšXˆŽˆ\ÙXÝ
-X‹œÝ]\ÊHYˆXˆ[ÙH›Û™KBˆJCBˆÜ[ÛœÈHXÝ
-[žK›Ü[ÛœÊCBˆYˆÜ[ÛœË™Ù]
-ÓÓ‘—Õ‘T’Q’PÐUSÓ—ÐÓÑJNƒBˆÜ[ÛœÖÐÓÓ‘—Õ‘T’Q’PÐUSÓ—ÐÓÑWHHŠŠ”‘QPÕQ
-ŠˆƒBˆ™]\›ˆÃBˆ›Ü[ÛœÈŽˆÜ[ÛœËBˆ™^š^—Ù[žWÜÝ]HŽˆ^š^—Ù[žKœÝ]K˜[YHYˆ^š^—Ù[žH[ÙH›Û™KBˆ˜Ú[›™[ÈŽˆÚ[›™[ËBˆCB
+from __future__ import annotations
+
+from dataclasses import asdict
+from typing import Any
+
+from homeassistant.core import HomeAssistant
+
+from . import EzvizLiveConfigEntry
+from .const import CONF_EZVIZ_ENTRY_ID, CONF_VERIFICATION_CODE
+
+
+def _mask(serial: str) -> str:
+    return f"***{serial[-4:]}" if serial else serial
+
+
+async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: EzvizLiveConfigEntry) -> dict[str, Any]:
+    data = entry.runtime_data
+    ezviz_entry = hass.config_entries.async_get_entry(entry.data[CONF_EZVIZ_ENTRY_ID])
+    channels = []
+    for ch in data.channels.values():
+        hub = next((h for h in data.relay._hubs.values() if h.key == ch.key), None)  # noqa: SLF001
+        channels.append({
+            "serial": _mask(ch.serial),
+            "channel": ch.channel,
+            "channels_on_device": ch.channels_on_device,
+            "model": ch.model,
+            "model_id": ch.model_id,
+            "firmware": ch.firmware,
+            "online": ch.online,
+            "image_encrypted": ch.image_encrypted,
+            "vtm_port": ch.vtm_port,
+            "vtm_has_public_key": ch.vtm_key is not None,
+            "vtm_key_version": ch.vtm_key_version,
+            "stream_biz": ch.stream_biz,
+            "hub": asdict(hub.status) if hub else None,
+        })
+    options = dict(entry.options)
+    if options.get(CONF_VERIFICATION_CODE):
+        options[CONF_VERIFICATION_CODE] = "**REDACTED**"
+    return {
+        "options": options,
+        "ezviz_entry_state": ezviz_entry.state.value if ezviz_entry else None,
+        "channels": channels,
+    }

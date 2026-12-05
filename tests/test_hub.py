@@ -1,6 +1,8 @@
 """LiveHub + RelayServer: one session shared by readers, late joiners start at the last PSM, idle close."""
 
 import asyncio
+import time
+from types import SimpleNamespace
 
 import aiohttp
 
@@ -69,7 +71,47 @@ async def test_wrong_secret_is_404():
     await relay.start()
     try:
         async with aiohttp.ClientSession() as http:
-            r = await http.get(f"http://127.0.0.1:{relay.port}/nope/S_1.ps")
+            r = await http.get(f"http://127.0.0.1:{relay.port}/nope/S_1.ts")
             assert r.status == 404
     finally:
         await relay.stop()
+
+
+async def test_failed_stream_cooldown_does_not_open_camera_again():
+    attempts = []
+
+    async def opener():
+        attempts.append(True)
+        raise AssertionError("cooldown should prevent a cloud open")
+
+    hub = LiveHub("S_1", opener, None, ffmpeg_path="ffmpeg")
+    hub._retry_not_before = time.monotonic() + 60
+    relay = RelayServer("ffmpeg")
+    relay.add(hub)
+    await relay.start()
+    try:
+        async with aiohttp.ClientSession() as http:
+            response = await http.get(relay.url("S_1"))
+            assert response.status == 503
+            assert int(response.headers["Retry-After"]) > 0
+            response.release()
+        assert not attempts
+    finally:
+        await relay.stop()
+
+
+async def test_mpegts_packets_are_published_before_a_large_batch_arrives():
+    hub = LiveHub("S_1", lambda: None, None, ffmpeg_path="ffmpeg")
+    queue: asyncio.Queue[bytes | None] = asyncio.Queue()
+    hub._subs.add(queue)
+    stdout = asyncio.StreamReader()
+    packets = (b"\x47" + b"\x00" * (188 - 1)) * 2
+    stdout.feed_data(packets)
+    task = asyncio.create_task(hub._read_mpegts(SimpleNamespace(stdout=stdout)))
+    try:
+        chunk = await asyncio.wait_for(queue.get(), timeout=1)
+        assert chunk == packets
+        assert hub._mux_bytes == len(packets)
+    finally:
+        stdout.feed_eof()
+        await task

@@ -1,5 +1,58 @@
-Û^š›bh¥êß¢¹­…â'ŠØš–,ŞçÚº[C®+Ş²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•ç^Âˆ˜ÛÛ™šYÈˆÂˆœİ\ˆÂˆ\Ù\ˆˆÂˆ]Hˆ‘V•’Vˆˆ‹ˆ™\ØÜš\[Ûˆˆ•\Ù\ÈHÙ\ÜÚ[ÛˆÙˆHXØÛİ[[™XYHÙ]\[ˆHV•’Vˆ[YÜ˜][Û‹ˆ›È\ÜİÛÜ™\È\ÚÙY›ÜˆÜˆİÜ™Yˆ‹ˆ™]HˆÂˆ™^š^—Ù[WÚYˆ‘V•’VˆXØÛİ[‚ˆBˆBˆKˆ˜X›ÜˆÂˆ™^š^—ÛZ\ÜÚ[™Èˆ”Ù]\HV•’Vˆ[YÜ˜][ÛˆÚ][İ\ˆÛİYXØÛİ[š\œİˆ‹ˆ˜[™XYWØÛÛ™šYİ\™Yˆ•\ÈXØÛİ[\È[™XYH[šÙYˆ‚ˆBˆKˆ›Ü[ÛœÈˆÂˆœİ\ˆÂˆš[š]ˆÂˆ]Hˆ“]™HšY]È‹ˆ™]HˆÂˆœİ™X[Wİ\Hˆ”]X[]H‹ˆ˜[İ×İÙXœÈˆ[İÈÙX”•È
-ÛÌœÊH‹ˆ™\šYšXØ][Û—ØÛÙHˆ’[XYÙH™\šYšXØ][ÛˆÛÙH‹ˆ˜ÛX\—İ™\šYšXØ][Û—ØÛÙHˆ”™[[İ™HØ]™Y™\šYšXØ][ÛˆÛÙH‚ˆKˆ™]WÙ\ØÜš\[ÛˆˆÂˆ˜[İ×İÙXœÈˆ“X[HV•’VˆØ[Y\˜\ÈÙ[™ŒKˆÙ™ˆHØ[Y\˜H\Ù\ÈÈÛ›KˆÛˆÛÌœÈšY\ÈÙX”•ËÚXÚÛ›HÚİÜÈŒH[ˆœ›İÜÙ\œÈ]İ\Ü]ˆ‹ˆ™\šYšXØ][Û—ØÛÙHˆ“Û›H™YYYÚ[ˆ[XYÙH[˜Ü\[Ûˆ\È[˜X›Yˆ]\ÈİÜ™Y[ˆ\ÈÛYH\ÜÚ\İ[[H[™\ÙYØØ[HÈXÜ\šY[ÎÈ]\È›İÙ[ÈV•’V‹ˆX]™H›[šÈÈÙY\Hİ\œ™[˜[YKˆ‹ˆ˜ÛX\—İ™\šYšXØ][Û—ØÛÙHˆÛX\ˆHØØ[HİÜ™YÛÙHYˆ[XYÙH[˜Ü\[Ûˆ\È™Y[ˆ\›™YÙ™‹ˆ‚ˆBˆBˆBˆKˆœÙ[XİÜˆˆÂˆœİ™X[Wİ\HˆÂˆ›Ü[ÛœÈˆÂˆŒHˆ“XZ[ˆİ™X[H
-YÚ\İ™\ÛÛ][ÛŠH‹ˆŒˆˆ”İXˆİ™X[H
-YÚ\ŠH‚ˆBˆBˆKˆ™[]HˆÂˆ˜Ø[Y\˜HˆÂˆ›]™HˆÂˆ›˜[YHˆ“]™H‚ˆKˆ›]™WØÚ[›™[ˆÂˆ›˜[YHˆ“]™HØÚ[›™[H‚ˆBˆBˆKˆš\ÜİY\ÈˆÂˆ™\šYšXØ][Û—ØÛÙHˆÂˆ]HˆÛ˜[Y_Nˆ™\šYšXØ][ÛˆÛÙHZ\ÜÚ[™È‹ˆ™\ØÜš\[Ûˆˆ’[XYÙH[˜Ü\[Ûˆ\ÈÛˆ›ÜˆÛ˜[Y_H
-ÜÙ\šX[JKÛÈHšY[È\œš]™\È[˜Ü\Yˆ[\ˆH]šXÙH™\šYšXØ][ÛˆÛÙH[ˆV•’VˆˆÜ[ÛœËÜˆ\›ˆ[XYÙH[˜Ü\[ÛˆÙ™ˆ[ˆHV•’Vˆ\ˆ‚ˆBˆKˆ™^Ù\[ÛœÈˆÂˆ™^š^—ÛZ\ÜÚ[™ÈˆÂˆ›Y\ÜØYÙHˆ•H[šÙYV•’VˆXØÛİ[Ø\È™[[İ™Yˆ‚ˆBˆBŸB
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EZVIZ HP2",
+        "description": "Uses the session of the account already set up in the EZVIZ integration. No password is asked for or stored.",
+        "data": {
+          "ezviz_entry_id": "EZVIZ account"
+        }
+      }
+    },
+    "abort": {
+      "ezviz_missing": "Set up the EZVIZ integration with your cloud account first.",
+      "already_configured": "This account is already linked."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Live view",
+        "data": {
+          "stream_type": "Quality",
+          "allow_webrtc": "Allow WebRTC (go2rtc)",
+          "verification_code": "Image verification code",
+          "clear_verification_code": "Remove saved verification code"
+        },
+        "data_description": {
+          "allow_webrtc": "Many EZVIZ cameras send H.265. Off: the camera uses HLS only. On: go2rtc tries WebRTC, which only shows H.265 in browsers that support it.",
+          "verification_code": "Optional. First test the direct cloud stream without it; only enter a code if the received video is confirmed to need extra image decryption. It is stored locally and is not sent to EZVIZ.",
+          "clear_verification_code": "Clear the locally stored code if image encryption has been turned off."
+        }
+      }
+    }
+  },
+  "selector": {
+    "stream_type": {
+      "options": {
+        "1": "Main stream (highest resolution)",
+        "2": "Sub stream (lighter)"
+      }
+    }
+  },
+  "entity": {
+    "camera": {
+      "live": {
+        "name": "Live"
+      },
+      "live_channel": {
+        "name": "Live {channel}"
+      }
+    }
+  },
+  "exceptions": {
+    "ezviz_missing": {
+      "message": "The linked EZVIZ account was removed."
+    }
+  }
+}

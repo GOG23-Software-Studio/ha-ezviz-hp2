@@ -1,17 +1,68 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ›Üœ›ÝÈHÙÙÙYZ[ˆÙ\ÜÚ[ÛˆÙˆHÛÜ™H^š^˜[YÜ˜][Û‹‚‚•HÛÜ™H[YÜ˜][ÛˆÙY\ÈHY^š^˜\H^š^ÛY[[ˆ[žKœ[[YWÙ]K™^š^—ØÛY[[™™Yœ™\Ú\È]]™\žBŒÌËˆÙH™XY]ÈÙ\ÜÚ[Ûˆ›ÜˆÝ\ˆÝÛˆØ[È[™Ú[ˆHÛÝY™Z™XÝÈ]\ÚÈ]Ø[YHÛY[È™Yœ™\Ú‚”Ú\š[™ÈHØš™XÝYX[œÈHÛÈ[YÜ˜][ÛœÈ™]™\ˆ›Ý]HH™Yœ™\ÚÚÙ[ˆ™Z[™XXÚÝ\‰ÜÈ˜XÚË‚‚•\È\[™ÈÛˆ[\›˜[ÈÙˆHÛÜ™H[YÜ˜][Ûˆ[™ÙˆY^š^˜\NÈ]™\ž][™È\È\ÛÛ]Y\™K‚ˆˆˆ‚‚™œ›ÛH×Ù]\™W×È[\Ü[››Ý][ÛœÂ‚š[\Ü\Þ[˜Ú[Â™œ›ÛH\[™È[\Ü[žB‚™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÛ™šY×Ù[šY\È[\ÜÛÛ™šYÑ[žKÛÛ™šYÑ[žTÝ]B™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÛœÝ[\ÜÓÓ‘—ÕTB™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÜ™H[\ÜÛYP\ÜÚ\Ý[‚™œ›ÛH˜\H[\Ü^š^\Q\œ›Ü‹Ù\ÜÚ[Û‚™œ›ÛH˜ÛÛœÝ[\ÜV•’V—ÑÓPRS‹V•’V—ÕTWÐÓÕQ‚‚™YˆÛÝYÙ[šY\Ê\ÜÎˆÛYP\ÜÚ\Ý[
-HOˆ\ÝÐÛÛ™šYÑ[žWN‚ˆˆˆÛÝYXXØÛÝ[[šY\ÈÙˆHÛÜ™H^š^ˆ[YÜ˜][Ûˆ
-][ÛÈ\È\‹XØ[Y\˜H•Ô[šY\ÊKˆˆˆ‚ˆ™]\›ˆÙH›ÜˆH[ˆ\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Þ[˜×Ù[šY\ÊV•’V—ÑÓPRSŠBˆYˆK™]K™Ù]
-ÓÓ‘—ÕTJHOHV•’V—ÕTWÐÓÕQB‚‚˜Û\ÜÈ^š^’[YÜ˜][Û”Ù\ÜÚ[ÛŽ‚ˆˆˆ”Ù\ÜÚ[Û”ÛÝ\˜ÙH˜XÚÙYžHHÛÜ™H^š^ˆ[YÜ˜][Û‹ˆˆˆ‚‚ˆYˆ×Ú[š]×ÊÙ[‹\ÜÎˆÛYP\ÜÚ\Ý[[žWÚYˆÝŠHOˆ›Û™N‚ˆÙ[‹—Ú\ÜÈH\ÜÂˆÙ[‹—Ù[žWÚYH[žWÚYˆÙ[‹—ÛØÚÈH\Þ[˜Ú[Ë“ØÚÊ
-B‚ˆYˆØÛY[
-Ù[ŠHOˆ[žN‚ˆ[žHHÙ[‹—Ú\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Þ[˜×ÙÙ]Ù[žJÙ[‹—Ù[žWÚY
-BˆYˆ[žH\È›Û™N‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—ÛZ\ÜÚ[™È‹H[šÙY^š^ˆ[žHØ\È™[[Ý™YŠBˆYˆ[žKœÝ]H\È›ÝÛÛ™šYÑ[žTÝ]K“ÐQQ‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Û›ÝÛØYY‹ˆH^š^ˆ[žH\ÈÙ[žKœÝ]K˜[Y_HŠBˆžN‚ˆ™]\›ˆ[žKœ[[YWÙ]K™^š^—ØÛY[ˆ^Ù\]šX]Q\œ›Üˆ\È\œŽ‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Ú[˜ÛÛ\]X›H‹H^š^ˆ[YÜ˜][ÛˆÚ[™ÙYÈ\]H^š^—ÚˆŠHœ›ÛH\œ‚‚ˆYˆÝ\œ™[
-Ù[ŠHOˆÙ\ÜÚ[ÛŽ‚ˆÛY[HÙ[‹—ØÛY[
+"""Borrow the logged-in session of the core `ezviz` integration.
 
-BˆÚÙ[ˆHÙ]]ŠÛY[—ÝÚÙ[ˆ‹›Û™JHÜˆßBˆÙ\ÜÚ[Û—ÚYHÚÙ[‹™Ù]
-œÙ\ÜÚ[Û—ÚYŠBˆYˆ›ÝÙ\ÜÚ[Û—ÚY‚ˆ˜Z\ÙH^š^\Q\œ›ÜŠ™^š^—Û›×ÜÙ\ÜÚ[Ûˆ‹H^š^ˆ[YÜ˜][Ûˆ\È›ÈÙ\ÜÚ[ÛˆŠBˆ™X]\™WØÛÙHHÚÙ[‹™Ù]
-™™X]\™WØÛÙHŠHÜˆÛY[—ÜÙ\ÜÚ[Û‹šXY\œË™Ù]
-™™X]\™PÛÙHŠBˆ™]\›ˆÙ\ÜÚ[ÛŠÚÙ[–È˜\WÝ\›—K™X]\™WØÛÙKÙ\ÜÚ[Û—ÚY
-B‚ˆ\Þ[˜ÈYˆ™Yœ™\Ú
-Ù[ŠHOˆ›Û™N‚ˆÛY[HÙ[‹—ØÛY[
+The core integration keeps a pyezvizapi `EzvizClient` in `entry.runtime_data.ezviz_client` and refreshes it every
+30 s. We read its session for our own HTTP calls and, when the cloud rejects it, ask that same client to refresh.
+Sharing the object means the two integrations never rotate the refresh token behind each other's back.
 
-Bˆ\Þ[˜ÈÚ]Ù[‹—ÛØÚÎ‚ˆ]ØZ]Ù[‹—Ú\ÜË˜\Þ[˜×ØYÙ^XÝ]Ü—Ú›ØŠÛY[›ÙÚ[ŠB
+This depends on internals of the core integration and of pyezvizapi; everything is isolated here.
+"""
+
+from __future__ import annotations
+
+import asyncio
+from typing import Any
+
+from homeassistant.config_entries import ConfigEntry, ConfigEntryState
+from homeassistant.const import CONF_PASSWORD, CONF_TYPE
+from homeassistant.core import HomeAssistant
+
+from .api import EzvizApiError, Session
+from .const import EZVIZ_DOMAIN, EZVIZ_TYPE_CLOUD
+
+
+def cloud_entries(hass: HomeAssistant) -> list[ConfigEntry]:
+    """Cloud-account entries of the core ezviz integration (it also has per-camera RTSP entries)."""
+    return [e for e in hass.config_entries.async_entries(EZVIZ_DOMAIN)
+            if e.data.get(CONF_TYPE) == EZVIZ_TYPE_CLOUD]
+
+
+def camera_verification_code(hass: HomeAssistant, serial: str) -> str | None:
+    """Reuse a per-camera image key already stored by the official EZVIZ integration."""
+    for entry in hass.config_entries.async_entries(EZVIZ_DOMAIN):
+        if entry.unique_id == serial and entry.data.get(CONF_TYPE) != EZVIZ_TYPE_CLOUD:
+            return entry.data.get(CONF_PASSWORD) or None
+    return None
+
+
+class EzvizIntegrationSession:
+    """SessionSource backed by the core ezviz integration."""
+
+    def __init__(self, hass: HomeAssistant, entry_id: str) -> None:
+        self._hass = hass
+        self._entry_id = entry_id
+        self._lock = asyncio.Lock()
+
+    def _client(self) -> Any:
+        entry = self._hass.config_entries.async_get_entry(self._entry_id)
+        if entry is None:
+            raise EzvizApiError("ezviz_missing", "the linked ezviz entry was removed")
+        if entry.state is not ConfigEntryState.LOADED:
+            raise EzvizApiError("ezviz_not_loaded", f"the ezviz entry is {entry.state.value}")
+        try:
+            return entry.runtime_data.ezviz_client
+        except AttributeError as err:
+            raise EzvizApiError("ezviz_incompatible", "the ezviz integration changed; update ezviz_hp2") from err
+
+    def current(self) -> Session:
+        client = self._client()
+        token = getattr(client, "_token", None) or {}
+        session_id = token.get("session_id")
+        if not session_id:
+            raise EzvizApiError("ezviz_no_session", "the ezviz integration has no session")
+        feature_code = token.get("feature_code") or client._session.headers.get("featureCode")
+        return Session(token["api_url"], feature_code, session_id)
+
+    async def refresh(self) -> None:
+        client = self._client()
+        async with self._lock:
+            await self._hass.async_add_executor_job(client.login)

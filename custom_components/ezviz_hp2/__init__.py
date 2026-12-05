@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import shutil
 from dataclasses import dataclass
 
 import aiohttp
@@ -40,6 +41,10 @@ async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry) ->
     if hass.config_entries.async_get_entry(ezviz_entry_id) is None:
         raise ConfigEntryError(translation_domain="ezviz_hp2", translation_key="ezviz_missing")
 
+    ffmpeg_path = shutil.which("ffmpeg")
+    if not ffmpeg_path:
+        raise ConfigEntryNotReady("Home Assistant's FFmpeg executable was not found")
+
     cloud = EzvizCloud(async_get_clientsession(hass), EzvizIntegrationSession(hass, ezviz_entry_id))
     try:
         channels = await cloud.channels()
@@ -48,7 +53,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry) ->
         raise ConfigEntryNotReady(str(err)) from err
 
     client_key = await hass.async_add_executor_job(client_key_from_pem, entry.data[CONF_CLIENT_KEY])
-    relay = RelayServer()
+    relay = RelayServer(ffmpeg_path)
     await relay.start()
     entry.runtime_data = EzvizLiveData(ezviz_entry_id, cloud, channels, relay, client_key)
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)

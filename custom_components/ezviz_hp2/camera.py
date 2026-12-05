@@ -1,79 +1,195 @@
-Û^š›bžh¥êß¢¹­…â'ŠØš–,ÞçÚº[C®+Þ²Š^­«b¢z'¶…ŠW’ÊË^ššè¾'^­ö¢•çHˆˆ“]™HØ[Y\˜H[]Y\ÎˆÝ™X[WÜÛÝ\˜ÙHÚ[È]HØØ[™[^H[™ÛYH\ÜÚ\Ý[	ÜÈÝ™X[HZ[ÈHËˆˆˆ‚‚™œ›ÛH×Ù]\™W×È[\Ü[››Ý][ÛœÂ‚š[\Ü\Þ[˜Ú[Âš[\ÜÙÙÚ[™Âš[\Ü[YB™œ›ÛH\[™È[\Ü[žB‚™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÛ\Û™[Ë˜Ø[Y\˜H[\ÜØ[Y\˜KØ[Y\˜Q[]Q™X]\™B™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÛ\Û™[Ëš[XYÙK˜ÛÛœÝ[\ÜUWÐÓÓTÓ‘S•\ÈSPQÑWÐÓÓTÓ‘S•™œ›ÛHÛYX\ÜÚ\Ý[˜ÛÜ™H[\ÜÛYP\ÜÚ\Ý[™œ›ÛHÛYX\ÜÚ\Ý[š[\œÈ[\Ü]šXÙWÜ™YÚ\ÝžH\È‹[]WÜ™YÚ\ÝžH\È\‹\ÜÝYWÜ™YÚ\ÝžH\È\‚™œ›ÛHÛYX\ÜÚ\Ý[š[\œË™]šXÙWÜ™YÚ\ÝžH[\Ü]šXÙR[™›Â™œ›ÛHÛYX\ÜÚ\Ý[š[\œË™[]WÜ]›Ü›H[\ÜYÛÛ™šYÑ[žQ[]Y\ÐØ[˜XÚÂ‚™œ›ÛHˆ[\Ü^š^“]™PÛÛ™šYÑ[žK^š^“]™Q]B™œ›ÛH˜\H[\Ü]™PÚ[›™[™œ›ÛH˜ÛÛœÝ[\Ü
-ÓÓ‘—ÐSÕ×ÕÑP”•ËÓÓ‘—ÐT‘PWÔÖSÑQÓÓ‘—ÔÕ‘PSWÕTKÓÓ‘—Õ‘T’Q’PÐUSÓ—ÐÓÑKˆQUSÐSÕ×ÕÑP”•ËQUSÔÕ‘PSWÕTKÓPRS‹V•’V—ÑÓPRS‹PVÓU‘WÔÑPÓÓ‘ÊB™œ›ÛHšXˆ[\Ü]™RX‹Ü[™Y™œ›ÛHš[XYÙWØÜž\È[\ÜÕšY[ÑXÜž\Ü‚™œ›ÛHž\Ü›ÝÈ[\ÜÝ™X[Q\œ›Ü‹Ü[—Û]™B‚—ÓÑÑÑTˆHÙÙÚ[™Ë™Ù]ÙÙÙ\Š×Û˜[YW×ÊB‚”ÓTÒÕÑ’T”ÕHÈÙXÛÛ™ÈY\ˆÜ[š[™Îˆ\ÝHš\œÝÙ^Yœ˜[YB”ÓTÒÕÑU‘T–HHŒ‚‚˜Û\ÜÈZ\ÜÚ[™Õ™\šYšXØ][ÛÛÙJ^Ù\[ÛŠN‚ˆˆˆ’[XYÙH[˜Üž\[Ûˆ\ÈÛˆ[™V•’Vˆˆ\È›ÈØØ[™\šYšXØ][ÛˆÛÙHÛÛ™šYÝ\™Yˆˆˆ‚‚‚˜\Þ[˜ÈYˆ\Þ[˜×ÜÙ]\Ù[žJ\ÜÎˆÛYP\ÜÚ\Ý[[žNˆ^š^“]™PÛÛ™šYÑ[žKˆ\Þ[˜×ØYÙ[]Y\ÎˆYÛÛ™šYÑ[žQ[]Y\ÐØ[˜XÚÊHOˆ›Û™N‚ˆ]HH[žKœ[[YWÙ]BˆÝ™X[WÝ\HH[
-[žK›Ü[ÛœË™Ù]
-ÓÓ‘—ÔÕ‘PSWÕTKQUSÔÕ‘PSWÕTJJBˆ[Ý×ÝÙXœÈH[žK›Ü[ÛœË™Ù]
-ÓÓ‘—ÐSÕ×ÕÑP”•ËQUSÐSÕ×ÕÑP”•ÊBˆ™\šYšXØ][Û—ØÛÙHH[žK›Ü[ÛœË™Ù]
-ÓÓ‘—Õ‘T’Q’PÐUSÓ—ÐÓÑKˆŠKœÝš\
+"""Live camera entities: stream_source points at the local relay and Home Assistant's stream builds the HLS."""
 
-Bˆ\Þ[˜×ØYÙ[]Y\Ê^š^“]™PØ[Y\˜J]KÚÝ™X[WÝ\K[Ý×ÝÙXœË™\šYšXØ][Û—ØÛÙJBˆ›ÜˆÚ[ˆ]K˜Ú[›™[Ë˜[Y\Ê
-JB‚‚™YˆØÛÜWØ\™XWÛÛ˜ÙJ\ÜÎˆÛYP\ÜÚ\Ý[[žNˆ^š^“]™PÛÛ™šYÑ[žKÙ\šX[ˆÝŠHOˆ›Û™N‚ˆˆˆ”]H™]È[šÙY]šXÙH[ˆH\™XHÙˆHÛÜ™H^š^ˆ]šXÙKÛ˜ÙNÈ]\ˆÚ[™Ù\È\™HH\Ù\‰ÜËˆˆˆ‚ˆÛ™HH[žK™]K™Ù]
-ÓÓ‘—ÐT‘PWÔÖSÑQ×JBˆYˆÙ\šX[[ˆÛ™N‚ˆ™]\›‚ˆ™YÈH‹˜\Þ[˜×ÙÙ]
-\ÜÊBˆÝ\œÈH™YË˜\Þ[˜×ÙÙ]Ù]šXÙWØžWÚY[YšY\Š
-V•’V—ÑÓPRS‹Ù\šX[
-K[žK™[žWÚY
-BˆYˆÝ\œÈ\È›Û™N‚ˆ™]\›‚ˆÛÜ™HH™YË˜\Þ[˜×ÙÙ]Ù]šXÙWØžWÚY[YšY\Š
-V•’V—ÑÓPRS‹Ù\šX[
-K[žKœ[[YWÙ]K™^š^—Ù[žWÚY
-BˆYˆÛÜ™H[™ÛÜ™K˜\™XWÚY[™›ÝÝ\œË˜\™XWÚY‚ˆ™YË˜\Þ[˜×Ý\]WÙ]šXÙJÝ\œËšY\™XWÚYXÛÜ™K˜\™XWÚY
-Bˆ\ÜË˜ÛÛ™šY×Ù[šY\Ë˜\Þ[˜×Ý\]WÙ[žJ[žK]O^ÊŠ™[žK™]KÓÓ‘—ÐT‘PWÔÖSÑQˆÛÜY
-Ê™Û™KÙ\šX[J_JB‚‚˜Û\ÜÈ^š^“]™PØ[Y\˜JØ[Y\˜JN‚ˆØ]—Ú\×Ù[]WÛ˜[YHHYBˆØ]—ÜÝ\ÜYÙ™X]\™\ÈHØ[Y\˜Q[]Q™X]\™K”Õ‘PSB‚ˆYˆ×Ú[š]×ÊÙ[‹]Nˆ^š^“]™Q]KÚˆ]™PÚ[›™[Ý™X[WÝ\Nˆ[[Ý×ÝÙXœÎˆ›ÛÛˆ™\šYšXØ][Û—ØÛÙNˆÝŠHOˆ›Û™N‚ˆÝ\\Š
-K—×Ú[š]×Ê
-BˆÙ[‹—Ù]HH]BˆÙ[‹—ØÚHÚˆÙ[‹—ÜÝ™X[WÝ\HHÝ™X[WÝ\BˆÙ[‹—Ø[Ý×ÝÙXœÈH[Ý×ÝÙXœÂˆÙ[‹—Ý™\šYšXØ][Û—ØÛÙHH™\šYšXØ][Û—ØÛÙBˆÙ[‹—Û\ÝÚ[XYÙNˆž]\È›Û™HH›Û™BˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›ÜŽˆÝˆ›Û™HH›Û™BˆÙ[‹—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—Ùš\œÝÙœ˜[YWÜÙXÛÛ™Îˆ›Ø]›Û™HH›Û™BˆÙ[‹—Û\ÝÝ˜[œÜÜÜÝ]HHšYH‚ˆÙ[‹—ÜÛ˜\\Žˆ\Þ[˜Ú[Ë•\ÚÈ›Û™HH›Û™BˆÙ[‹—Ø]—Ý[š\]YWÚYHÚšÙ^BˆYˆÚ˜Ú[›™[×ÛÛ—Ù]šXÙHˆN‚ˆÙ[‹—Ø]—Ý˜[œÛ][Û—ÚÙ^HH›]™WØÚ[›™[‚ˆÙ[‹—Ø]—Ý˜[œÛ][Û—ÜXÙZÛ\œÈHÈ˜Ú[›™[ŽˆÚ˜Ú[›™[Û˜[Y_Bˆ[ÙN‚ˆÙ[‹—Ø]—Ý˜[œÛ][Û—ÚÙ^HH›]™H‚ˆÈÚ[˜ÙHHŒ‹Ž]™\žHÛÛ™šYÈ[žHÝÛœÈ]ÈÝÛˆ]šXÙKˆÚ\š[™ÈHÛÜ™H^š^ˆY[YšY\ˆ
-[™HPPÊBˆÈXZÙ\ÈÝ\œÈH
-›[šÙY]šXÙJˆÙˆHÛ™HHÛÜ™H[YÜ˜][ÛˆÜ™X]\Ë‚ˆÙ[‹—Ø]—Ù]šXÙWÚ[™›ÈH]šXÙR[™›ÊˆY[YšY\œÏ^ÊV•’V—ÑÓPRS‹ÚœÙ\šX[
-_KˆÛÛ›™XÝ[ÛœÏ^Ê‹ÓÓ“‘PÕSÓ—Ó‘UÓÔ’×ÓPPË‹™›Ü›X]ÛXXÊÚ›XXÊJ_HYˆÚ›XXÈ[ÙHÙ]
+from __future__ import annotations
 
-Kˆ˜[YOXÚ™]šXÙWÛ˜[YKˆX[Y˜XÝ\™\H‘V•’Vˆ‹ˆ[Ù[XÚ›[Ù[ˆ[Ù[ÚYXÚ›[Ù[ÚYˆÝ×Ý™\œÚ[ÛXÚ™š\›]Ø\™HÜˆ›Û™Kˆ
-BˆÙ[‹—ÚXˆH]™RXŠÚšÙ^KÙ[‹—ÛÜ[‹]K˜ÛY[ÚÙ^KX^ÜÙXÛÛ™ÏSPVÓU‘WÔÑPÓÓ‘ËˆÛ—ØÚ[™ÙO\Ù[‹—ÚX—ØÚ[™ÙY
-Bˆ]Kœ™[^K˜Y
-Ù[‹—ÚXŠB‚ˆÈKKHÜ[š[™ÈKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆ\Þ[˜ÈYˆÛÜ[ŠÙ[ŠHOˆÜ[™Y‚ˆˆˆ‘œ™\Ú•H]Hœ›ÛHHYÙ[\Ý[™Hœ™\ÚÚÙ[ŽÈÛ™H™]žHÚ]™]ÈÚÙ[œËˆˆˆ‚ˆÛÝYHÙ[‹—Ù]K˜ÛÝYˆ›Üˆ][\[ˆ
-KŠN‚ˆÚH
-]ØZ]ÛÝY˜Ú[›™[Ê
-JVÜÙ[‹—ØÚšÙ^WBˆ˜[œÙ›Ü›HHÙ[‹—Ú[XYÙWÙXÜž\ÜŠÚ
-BˆžN‚ˆÝ™X[HH]ØZ]Ü[—Û]™JˆWÚÜÝXÚWÚÜÝWÜÜXÚWÜÜÙ\™\—ÚÙ^OXÚWÚÙ^KˆÙ^WÝ™\œÚ[ÛXÚWÚÙ^WÝ™\œÚ[Û‹ÛY[ÚÙ^O\Ù[‹—Ù]K˜ÛY[ÚÙ^KÙ\šX[XÚœÙ\šX[ˆÚ[›™[XÚ˜Ú[›™[Ý™X[O\Ù[‹—ÜÝ™X[WÝ\KÚÙ[X]ØZ]ÛÝYœÝ™X[WÝÚÙ[Š
-Kˆš^XÚœÝ™X[WØš^ŠBˆ™]\›ˆÜ[™Y
-Ý™X[K˜[œÙ›Ü›JBˆ^Ù\Ý™X[Q\œ›Üˆ\È\œŽ‚ˆYˆ][\OHŽ‚ˆ˜Z\ÙBˆÈÙY\™\]Y\Ý]Z[ËT“Ë[™Ù\ÜÚ[Ûˆ]HÝ]ÙˆÙÜË‚ˆÓÑÑÑT‹™XYÊ‰\Îˆ	\ÎÈ™]žZ[™ÈÚ]œ™\ÚÚÙ[œÈ‹Ù[‹—ØÚšÙ^K\J\œŠK—×Û˜[YW×ÊBˆÛÝY™›ÜÝÚÙ[œÊ
-Bˆ˜Z\ÙH\ÜÙ\[Û‘\œ›ÜŠ[œ™XXÚX›HŠB‚ˆYˆÚ[XYÙWÙXÜž\ÜŠÙ[‹Úˆ]™PÚ[›™[
-N‚ˆ\ÜÝYWÚYHˆ™\šYšXØ][Û—ØÛÙWÞØÚœÙ\šX[H‚ˆYˆ›ÝÚš[XYÙWÙ[˜Üž\Y‚ˆ\‹˜\Þ[˜×Ù[]WÚ\ÜÝYJÙ[‹š\ÜËÓPRS‹\ÜÝYWÚY
-Bˆ™]\›ˆ›Û™BˆÛÙHHÙ[‹—Ý™\šYšXØ][Û—ØÛÙBˆYˆ›ÝÛÙN‚ˆ\‹˜\Þ[˜×ØÜ™X]WÚ\ÜÝYJÙ[‹š\ÜËÓPRS‹\ÜÝYWÚY\×Ùš^X›OQ˜[ÙKˆÙ]™\š]OZ\‹’\ÜÝYTÙ]™\š]K•ÐT“’S‘Ë˜[œÛ][Û—ÚÙ^OH™\šYšXØ][Û—ØÛÙH‹ˆ˜[œÛ][Û—ÜXÙZÛ\œÏ^È›˜[YHŽˆÚ™]šXÙWÛ˜[YKœÙ\šX[ŽˆÚœÙ\šX[JBˆ˜Z\ÙHZ\ÜÚ[™Õ™\šYšXØ][ÛÛÙJˆžØÚœÙ\šX[H\È[XYÙH[˜Üž\[ÛˆÛˆ[™›È™\šYšXØ][ÛˆÛÙHŠBˆ\‹˜\Þ[˜×Ù[]WÚ\ÜÝYJÙ[‹š\ÜËÓPRS‹\ÜÝYWÚY
-Bˆ™]\›ˆÕšY[ÑXÜž\ÜŠÛÙJK™™YY‚ˆÈKKHÝ]HKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆYˆÚX—ØÚ[™ÙY
-Ù[ŠHOˆ›Û™N‚ˆYˆ›ÝÙ[‹š\ÜÎ‚ˆ™]\›‚ˆÝ]HHÙ[‹—ÚX‹œÝ]\ËœÝ]BˆYˆÝ]HOH›Ü[š[™Èˆ[™Ù[‹—Û\ÝÝ˜[œÜÜÜÝ]HOH›Ü[š[™ÈŽ‚ˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈHˆÙ[‹—Ùš\œÝÙœ˜[YWÜÙXÛÛ™ÈH›Û™BˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›ÜˆH›Û™BˆÙ[‹—Û\ÝÝ˜[œÜÜÜÝ]HHÝ]BˆYˆÝ]HOHœÝ™X[Z[™Èˆ[™
-Ù[‹—ÜÛ˜\\ˆ\È›Û™HÜˆÙ[‹—ÜÛ˜\\‹™Û™J
-JN‚ˆÙ[‹—ÜÛ˜\\ˆHÙ[‹š\ÜË˜\Þ[˜×ØÜ™X]WØ˜XÚÙÜ›Ý[™Ý\ÚÊˆÙ[‹—ÜÛ˜\ÝÚ[WÜÝ™X[Z[™Ê
-Kˆ™^š^—ÚˆÛ˜\ÚÝÜÙ[‹—ØÚšÙ^_HŠBˆÙ[‹˜\Þ[˜×ÝÜš]WÚWÜÝ]J
-B‚ˆYˆÜÝ™X[WÛ]™JÙ[ŠHOˆ›ÛÛ‚ˆÈIÜÈÝ™X[H]\Ý™H™XY[™Èœ›ÛHH™[^NÈÝ\Ú\ÙH\Þ[˜×ÙÙ]Ú[XYÙHÛÝ[™\Ý\][™ØZÙHH]šXÙBˆ™]\›ˆ›ÛÛ
-Ù[‹œÝ™X[JH[™Ù[‹—ÚX‹œÝ]\ËœÝ]HOHœÝ™X[Z[™Èˆ[™Ù[‹—ÚX‹šY]Ù\œÈˆ‚ˆ\Þ[˜ÈYˆÜÛ˜\ÝÚ[WÜÝ™X[Z[™ÊÙ[ŠHOˆ›Û™N‚ˆˆˆ’ÙY\H™XÙ[œ˜[YHÛÈH[X›˜Z[Ý^\È\ÙY[Y\ˆH]šXÙHÛÙ\È˜XÚÈÈÛY\ˆˆˆ‚ˆ]ØZ]\Þ[˜Ú[ËœÛY\
-ÓTÒÕÑ’T”Õ
-BˆÚ[HÙ[‹—ÜÝ™X[WÛ]™J
-N‚ˆ]ØZ]Ù[‹—Ü™XYÛ]™WÚ[XYÙJ
-Bˆ]ØZ]\Þ[˜Ú[ËœÛY\
-ÓTÒÕÑU‘T–JB‚ˆ\Þ[˜ÈYˆÜ™XYÛ]™WÚ[XYÙJÙ[‹ÚYˆ[›Û™HH›Û™KZYÚˆ[›Û™HH›Û™JHOˆž]\È›Û™N‚ˆˆˆ”™XÛÜ™Û›H[XYÙ\ÈXÛÙYžHNÈ[ˆÜ[ˆÛÝY˜[œÜÜ[Û™H\È›Ý›ÛÙˆÙˆ\ØX›HšY[Ëˆˆˆ‚ˆžN‚ˆ[XYÙHH]ØZ]Ù[‹œÝ™X[K˜\Þ[˜×ÙÙ]Ú[XYÙJÚYZYÚ
-Bˆ^Ù\\Þ[˜Ú[ËØ[˜Ù[Y\œ›ÜŽ‚ˆ˜Z\ÙBˆ^Ù\^Ù\[Ûˆ\È\œŽˆÈ›ÜXNˆ“LHH\È\ÈXYÛ›ÜÝXÈÝ]K›ÝH™X\ÛÛˆÈÚ[H]™HÝ™X[BˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›ÜˆH\J\œŠK—×Û˜[YW×Âˆ™]\›ˆ›Û™BˆYˆ›Ý[XYÙHÜˆ›Ý[XYÙKœÝ\ÝÚ]
-ˆ—™—ŠN‚ˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›ÜˆH“›Õ˜[YœYÑœ˜[YH‚ˆ™]\›ˆ›Û™BˆYˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\ÈOH[™Ù[‹—ÚX‹œÝ]\ËœÙ\ÜÚ[Û—ÜÝ\Y\È›Ý›Û™N‚ˆÙ[‹—Ùš\œÝÙœ˜[YWÜÙXÛÛ™ÈH›Ý[™
-[YK[YJ
-HHÙ[‹—ÚX‹œÝ]\ËœÙ\ÜÚ[Û—ÜÝ\YJBˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\È
-ÏHBˆÙ[‹—ÙXÛÙYÙœ˜[Y\È
-ÏHBˆÙ[‹—Û\ÝÚ[XYÙHH[XYÙBˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›ÜˆH›Û™Bˆ™]\›ˆ[XYÙB‚ˆ\Þ[˜ÈYˆÛ[Ý[Û—Ú[XYÙJÙ[ŠHOˆž]\È›Û™N‚ˆˆˆ™Y›Ü™HHš\œÝÙ\ÜÚ[ÛŽˆH\Ý[Ý[ÛˆXÝ\™HHÛÜ™H^š^ˆ[YÜ˜][Ûˆ^ÜÙ\È›ÜˆH]šXÙKˆˆˆ‚ˆ]šXÙHH‹˜\Þ[˜×ÙÙ]
-Ù[‹š\ÜÊK˜\Þ[˜×ÙÙ]Ù]šXÙWØžWÚY[YšY\Šˆ
-V•’V—ÑÓPRS‹Ù[‹—ØÚœÙ\šX[
-KÙ[‹—Ù]K™^š^—Ù[žWÚY
-BˆÛÛ\Û™[HÙ[‹š\ÜË™]K™Ù]
-SPQÑWÐÓÓTÓ‘S•
-BˆYˆ›Ý]šXÙHÜˆ›ÝÛÛ\Û™[‚ˆ™]\›ˆ›Û™Bˆ›Üˆ[žH[ˆ\‹˜\Þ[˜×Ù[šY\×Ù›Ü—Ù]šXÙJ\‹˜\Þ[˜×ÙÙ]
-Ù[‹š\ÜÊK]šXÙKšY
-N‚ˆYˆ[žK™ÛXZ[ˆOHš[XYÙHˆ[™[žKœ]›Ü›HOHV•’V—ÑÓPRSˆ[™
-ˆ[HÛÛ\Û™[™Ù]Ù[]J[žK™[]WÚY
-JN‚ˆ™]\›ˆ]ØZ][˜\Þ[˜×Ú[XYÙJ
-Bˆ™]\›ˆ›Û™B‚ˆÈKKHØ[Y\˜HTHKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKB‚ˆ\Þ[˜ÈYˆÝ™X[WÜÛÝ\˜ÙJÙ[ŠHOˆÝˆ›Û™N‚ˆ™]\›ˆÙ[‹—Ù]Kœ™[^K\›
-Ù[‹—ØÚšÙ^JB‚ˆ\Þ[˜ÈYˆØ\Þ[˜×ÙÙ]ÜÝ\ÜYÝÙXœ×Ü›ÝšY\ŠÙ[‹›ŠN‚ˆÈHÝ™X[\È\™HÙ[ˆUÎˆÈÛ›H[›\ÜÈH\Ù\ˆÜÈ[‹ÛÈÛÌœÈÙ\È›ÝZÙHHØ[Y\˜BˆYˆ›ÝÙ[‹—Ø[Ý×ÝÙXœÎ‚ˆ™]\›ˆ›Û™Bˆ™]\›ˆ]ØZ]Ý\\Š
-K—Ø\Þ[˜×ÙÙ]ÜÝ\ÜYÝÙXœ×Ü›ÝšY\Š›ŠB‚ˆ\Þ[˜ÈYˆ\Þ[˜×ØØ[Y\˜WÚ[XYÙJÙ[‹ÚYˆ[›Û™HH›Û™KZYÚˆ[›Û™HH›Û™JHOˆž]\È›Û™N‚ˆÈ™]™\ˆØZÙHH]šXÙH›ÜˆH[X›˜Z[ˆ\ÙHHÝ™X[HÛ›HÚ[HHÙ\ÜÚ[Ûˆ\È[™XYHÜ[‚ˆYˆÙ[‹—ÜÝ™X[WÛ]™J
-N‚ˆ]ØZ]Ù[‹—Ü™XYÛ]™WÚ[XYÙJÚYZYÚ
-Bˆ™]\›ˆÙ[‹—Û\ÝÚ[XYÙHÜˆ]ØZ]Ù[‹—Û[Ý[Û—Ú[XYÙJ
-B‚ˆ\Þ[˜ÈYˆ\Þ[˜×ØYYÝ×Ú\ÜÊÙ[ŠHOˆ›Û™N‚ˆ]ØZ]Ý\\Š
-K˜\Þ[˜×ØYYÝ×Ú\ÜÊ
-BˆÈH]šXÙH\È™YÚ\Ý\™YžH›ÝÂˆØÛÜWØ\™XWÛÛ˜ÙJÙ[‹š\ÜËÙ[‹œ]›Ü›K˜ÛÛ™šY×Ù[žKÙ[‹—ØÚœÙ\šX[
-B‚ˆ\Þ[˜ÈYˆ\Þ[˜×ÝÚ[Ü™[[Ý™WÙœ›ÛWÚ\ÜÊÙ[ŠHOˆ›Û™N‚ˆ]ØZ]Ù[‹—ÚX‹œÝÜ
+import asyncio
+import logging
+import time
+from typing import Any
 
-Bˆ]ØZ]Ý\\Š
-K˜\Þ[˜×ÝÚ[Ü™[[Ý™WÙœ›ÛWÚ\ÜÊ
-B‚ˆ›Ü\BˆYˆ\×ÜÝ™X[Z[™ÊÙ[ŠHOˆ›ÛÛ‚ˆ™]\›ˆÙ[‹—ÚX‹œÝ]\ËœÝ]HOHœÝ™X[Z[™È‚‚ˆ›Ü\BˆYˆ^˜WÜÝ]WØ]šX]\ÊÙ[ŠHOˆXÝÜÝ‹[žWN‚ˆÈHÙ[‹—ÚX‹œÝ]\ÂˆYˆËœÝ]H[ˆÈ›Ü[š[™È‹œÝ™X[Z[™ÈŸN‚ˆœ˜[YWÜÝ]\ÈH™XÛÙYˆYˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\È[ÙHØZ][™×Ù›Ü—ÙXÛÙYÙœ˜[YH‚ˆ[YˆÙ[‹—Û\ÝÚ[XYÙN‚ˆœ˜[YWÜÝ]\ÈH›\ÝÝ˜[YÙœ˜[YWØ]˜Z[X›H‚ˆ[ÙN‚ˆœ˜[YWÜÝ]\ÈH››×Ý˜[YÙœ˜[YH‚ˆ™]\›ˆÂˆÈ]™WÜÝ]O\Ý™X[Z[™ØYX[œÈHÛÝY˜[œÜÜ\ÈÜ[‹ˆœ˜[YWÜÝ]\Ø™\ÜÈXÝX[HXÛÙ[™Ë‚ˆ›]™WÜÝ]HŽˆËœÝ]Kˆ™œ˜[YWÜÝ]\ÈŽˆœ˜[YWÜÝ]\Ëˆ™XÛÙYÙœ˜[Y\×ÝÝ[ŽˆÙ[‹—ÙXÛÙYÙœ˜[Y\Ëˆ™XÛÙYÙœ˜[Y\×Ý\×ÜÙ\ÜÚ[ÛˆŽˆÙ[‹—ÜÙ\ÜÚ[Û—ÙXÛÙYÙœ˜[Y\Ëˆ™š\œÝÙœ˜[YWÜÙXÛÛ™ÈŽˆÙ[‹—Ùš\œÝÙœ˜[YWÜÙXÛÛ™Ëˆ›\ÝÙœ˜[YWÙ\œ›ÜˆŽˆÙ[‹—Û\ÝÙXÛÙWÙ\œ›Ü‹ˆšY]Ù\œÈŽˆÙ[‹—ÚX‹šY]Ù\œËˆ›\ÝÛÜ[—ÜÙXÛÛ™ÈŽˆË›\ÝÛÜ[—ÜÙXÛÛ™Ëˆ›\ÝÙ\œ›ÜˆŽˆË›\ÝÙ\œ›Ü‹ˆœÝ™X[WÝ\HŽˆ›XZ[ˆˆYˆÙ[‹—ÜÝ™X[WÝ\HOHH[ÙHœÝXˆ‹ˆ›X^ÜÙ\ÜÚ[Û—ÜÙXÛÛ™ÈŽˆPVÓU‘WÔÑPÓÓ‘ËˆB
+from homeassistant.components.camera import Camera, CameraEntityFeature
+from homeassistant.components.image.const import DATA_COMPONENT as IMAGE_COMPONENT
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers import device_registry as dr, entity_registry as er
+from homeassistant.helpers.device_registry import DeviceInfo
+from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
+
+from . import EzvizLiveConfigEntry, EzvizLiveData
+from .api import LiveChannel
+from .auth import camera_verification_code
+from .const import (CONF_ALLOW_WEBRTC, CONF_AREA_SYNCED, CONF_STREAM_TYPE, CONF_VERIFICATION_CODE,
+                    DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN, EZVIZ_DOMAIN)
+from .hub import LiveHub, Opened
+from .image_crypto import PsVideoDecryptor
+from .ysproto import StreamError, open_live
+
+_LOGGER = logging.getLogger(__name__)
+
+SNAPSHOT_FIRST = 8  # seconds after opening: past the first keyframe
+SNAPSHOT_EVERY = 20
+
+
+async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry,
+                            async_add_entities: AddConfigEntryEntitiesCallback) -> None:
+    data = entry.runtime_data
+    stream_type = int(entry.options.get(CONF_STREAM_TYPE, DEFAULT_STREAM_TYPE))
+    allow_webrtc = entry.options.get(CONF_ALLOW_WEBRTC, DEFAULT_ALLOW_WEBRTC)
+    verification_code = entry.options.get(CONF_VERIFICATION_CODE, "").strip()
+    async_add_entities(EzvizLiveCamera(data, ch, stream_type, allow_webrtc, verification_code)
+                       for ch in data.channels.values())
+
+
+def _copy_area_once(hass: HomeAssistant, entry: EzvizLiveConfigEntry, serial: str) -> None:
+    """Put a new linked device in the area of the core ezviz device, once; later changes are the user's."""
+    done = entry.data.get(CONF_AREA_SYNCED, [])
+    if serial in done:
+        return
+    reg = dr.async_get(hass)
+    ours = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.entry_id)
+    if ours is None:
+        return
+    core = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.runtime_data.ezviz_entry_id)
+    if core and core.area_id and not ours.area_id:
+        reg.async_update_device(ours.id, area_id=core.area_id)
+    hass.config_entries.async_update_entry(entry, data={**entry.data, CONF_AREA_SYNCED: sorted({*done, serial})})
+
+
+class EzvizLiveCamera(Camera):
+    _attr_has_entity_name = True
+    _attr_supported_features = CameraEntityFeature.STREAM
+
+    def __init__(self, data: EzvizLiveData, ch: LiveChannel, stream_type: int, allow_webrtc: bool,
+                 verification_code: str) -> None:
+        super().__init__()
+        self._data = data
+        self._ch = ch
+        self._stream_type = stream_type
+        self._allow_webrtc = allow_webrtc
+        self._verification_code = verification_code
+        self._last_image: bytes | None = None
+        self._last_decode_error: str | None = None
+        self._decoded_frames = 0
+        self._session_decoded_frames = 0
+        self._first_frame_seconds: float | None = None
+        self._last_transport_state = "idle"
+        self._snapper: asyncio.Task | None = None
+        self._attr_unique_id = ch.key
+        if ch.channels_on_device > 1:
+            self._attr_translation_key = "live_channel"
+            self._attr_translation_placeholders = {"channel": ch.channel_name}
+        else:
+            self._attr_translation_key = "live"
+        # Since HA 2026.8 every config entry owns its own device. Sharing the core ezviz identifier (and the MAC)
+        # makes ours a *linked device* of the one the core integration creates.
+        self._attr_device_info = DeviceInfo(
+            identifiers={(EZVIZ_DOMAIN, ch.serial)},
+            connections={(dr.CONNECTION_NETWORK_MAC, dr.format_mac(ch.mac))} if ch.mac else set(),
+            name=ch.device_name,
+            manufacturer="EZVIZ",
+            model=ch.model,
+            model_id=ch.model_id,
+            sw_version=ch.firmware or None,
+        )
+        self._hub = LiveHub(ch.key, self._open, data.client_key,
+                            ffmpeg_path=data.relay.ffmpeg_path, on_change=self._hub_changed)
+        data.relay.add(self._hub)
+
+    # --- opening -------------------------------------------------------------------
+
+    async def _open(self) -> Opened:
+        """Fresh VTM data from the pagelist and a fresh token; one retry with new tokens."""
+        cloud = self._data.cloud
+        for attempt in (1, 2):
+            ch = (await cloud.channels())[self._ch.key]
+            transform = self._image_decryptor(ch)
+            try:
+                stream = await open_live(
+                    vtm_host=ch.vtm_host, vtm_port=ch.vtm_port, server_key=ch.vtm_key,
+                    key_version=ch.vtm_key_version, client_key=self._data.client_key, serial=ch.serial,
+                    channel=ch.channel, stream=self._stream_type, token=await cloud.stream_token(),
+                    biz=ch.stream_biz)
+                return Opened(stream, transform)
+            except StreamError as err:
+                if attempt == 2:
+                    raise
+                # Keep request details, URLs, and session data out of logs.
+                _LOGGER.debug("%s: %s; retrying with fresh tokens", self._ch.key, type(err).__name__)
+                cloud.drop_tokens()
+        raise AssertionError("unreachable")
+
+    def _image_decryptor(self, ch: LiveChannel):
+        """Decrypt device-level image encryption only when a local code was provided.
+
+        Do not block opening VTM/VTDU based solely on EZVIZ's encryption flag. The
+        previously tested stream path worked without asking for this code, and the
+        image-decryption helper has not been verified against a live HP2 stream.
+        We should first establish whether HA can decode the direct cloud stream.
+        """
+        if not ch.image_encrypted:
+            return None
+        code = camera_verification_code(self.hass, ch.serial) or self._verification_code
+        if not code:
+            return None
+        return PsVideoDecryptor(code).feed
+
+    # --- state ---------------------------------------------------------------------
+
+    def _hub_changed(self) -> None:
+        if not self.hass:
+            return
+        state = self._hub.status.state
+        if state == "opening" and self._last_transport_state != "opening":
+            self._session_decoded_frames = 0
+            self._first_frame_seconds = None
+            self._last_decode_error = None
+        self._last_transport_state = state
+        if state == "streaming" and (self._snapper is None or self._snapper.done()):
+            self._snapper = self.hass.async_create_background_task(
+                self._snap_while_streaming(), f"ezviz_hp2 snapshot {self._ch.key}")
+        self.async_write_ha_state()
+
+    def _stream_live(self) -> bool:
+        # HA's stream must be reading from the relay; otherwise async_get_image would restart it and wake the device
+        return bool(self.stream) and self._hub.status.state == "streaming" and self._hub.viewers > 0
+
+    async def _snap_while_streaming(self) -> None:
+        """Keep a recent frame so the thumbnail stays useful after the device goes back to sleep."""
+        await asyncio.sleep(SNAPSHOT_FIRST)
+        while self._stream_live():
+            await self._read_live_image()
+            await asyncio.sleep(SNAPSHOT_EVERY)
+
+    async def _read_live_image(self, width: int | None = None, height: int | None = None) -> bytes | None:
+        """Record only images decoded by HA; an open cloud transport alone is not proof of usable video."""
+        try:
+            image = await self.stream.async_get_image(width, height)
+        except asyncio.CancelledError:
+            raise
+        except Exception as err:  # noqa: BLE001 - this is diagnostic state, not a reason to kill the live stream
+            self._last_decode_error = type(err).__name__
+            return None
+        if not image or not image.startswith(b"\xff\xd8"):
+            self._last_decode_error = "NoValidJpegFrame"
+            return None
+        if self._session_decoded_frames == 0 and self._hub.status.session_started is not None:
+            self._first_frame_seconds = round(time.time() - self._hub.status.session_started, 1)
+        self._session_decoded_frames += 1
+        self._decoded_frames += 1
+        self._last_image = image
+        self._last_decode_error = None
+        return image
+
+    async def _motion_image(self) -> bytes | None:
+        """Before the first session: the last motion picture the core ezviz integration exposes for the device."""
+        device = dr.async_get(self.hass).async_get_device_by_identifier(
+            (EZVIZ_DOMAIN, self._ch.serial), self._data.ezviz_entry_id)
+        component = self.hass.data.get(IMAGE_COMPONENT)
+        if not device or not component:
+            return None
+        for entry in er.async_entries_for_device(er.async_get(self.hass), device.id):
+            if entry.domain == "image" and entry.platform == EZVIZ_DOMAIN and (
+                    ent := component.get_entity(entry.entity_id)):
+                return await ent.async_image()
+        return None
+
+    # --- Camewën­¢G§²ÚîÆ­yÒ6VÆbåö÷VæW"Ò÷VæW ¢6VÆbåö6Æ–VçEö¶W’Ò6Æ–VçEö¶W¢6VÆbåöff×Vu÷F‚Òff×Vu÷F€¢6VÆbåöw&6RÂ6VÆbåö¶VWÆ—fRÂ6VÆbåöÖ‚Òw&6RÂ¶VWÆ—fRÂÖ…÷6V6öæG0¢6VÆbåööåö6†ævRÒöåö6†ævP¢6VÆbå÷7V'3¢6WE¶7–æ6–òåVWVU¶'—FW2ÂæöæUÕÒÒ6WB‚¢6VÆbåö66†S¢Æ—7E¶'—FW5ÒÒµÐ¢6VÆbåö66†U÷6—¦RÒ ¢6VÆbå÷F6³¢7–æ6–òåF6²ÂæöæRÒæöæP¢6VÆbå÷7F÷W#¢7–æ6–òåF–ÖW$†æFÆRÂæöæRÒæöæP¢6VÆbå÷&WG'•öæ÷Eö&Vf÷&RÒã ¢6VÆbåö×W…ö'—FW2Ò ¢6VÆbç7FGW2Ò‡V%7FGW2‚ ¢&÷W'G¢FVbf–WvW'2‡6VÆb’Óâ–çC ¢&WGW&âÆVâ‡6VÆbå÷7V'2 ¢&÷W'G¢FVb&WG'•ögFW"‡6VÆb’Óâ–çC ¢""%6V6öæG2VçF–Âæ÷F†W"6Æ÷VBGFV×B—2ÆÆ÷vVBgFW"f–ÆVBöæò×f–FVò6W76–öââ"" ¢&WGW&âÖ‚ƒÂÖF‚æ6V–Â‡6VÆbå÷&WG'•öæ÷Eö&Vf÷&RÒF–ÖRæÖöæ÷Föæ–2‚’’ ¢FVbö6†ævVB‡6VÆbÂ¢¦6†ævW2’ÓâæöæS ¢f÷"²Âb–â6†ævW2æ—FV×2‚“ ¢6WFGG"‡6VÆbç7FGW2Â²Âb¢–b6VÆbåööåö6†ævS ¢6VÆbåööåö6†ævR‚ ¢7–æ2FVb7V'67&–&R‡6VÆb’Óâ7–æ4—FW&F÷%¶'—FW5Ó ¢VWVS¢7–æ6–òåVWVU¶'—FW2ÂæöæUÒÒ7–æ6–òåVWVR†Ö‡6—¦SÕTUTUôÄ”Ô•B¢f÷"6‡Væ²–â6VÆbåö66†S¢2ÆFR¦ö–æW'27F'BBF†RÆ7B¶W–g&ÖP¢VWVRçWEöæ÷v—B†6‡Væ²¢6VÆbå÷7V'2æFB‡VWVR¢–b6VÆbå÷7F÷W# ¢6VÆbå÷7F÷W"æ6æ6VÂ‚¢6VÆbå÷7F÷W"ÒæöæP¢–b6VÆbå÷F6²—2æöæR÷"6VÆbå÷F6²æFöæR‚“ ¢6VÆbå÷F6²Ò7–æ6–òævWE÷'Vææ–æuöÆö÷‚’æ7&VFU÷F6²‡6VÆbå÷'Vâ‚’ÂæÖSÖb&W§f—¥ö‡"·6VÆbæ¶W—Ò"¢G'“ ¢v†–ÆR†6‡Væ²£Òv—BVWVRævWB‚’’—2æ÷BæöæS ¢––VÆB6‡Væ°¢f–æÆÇ“ ¢6VÆbå÷7V'2æF—66&B‡VWVR¢–bæ÷B6VÆbå÷7V'2æB6VÆbå÷F6²æBæ÷B6VÆbå÷F6²æFöæR‚“ ¢6VÆbå÷7F÷W"Ò7–æ6–òævWE÷'Vææ–æuöÆö÷‚’æ6ÆÅöÆFW"‡6VÆbåöw&6RÂ6VÆbå÷7F÷ö–eö–FÆR ¢FVb÷7F÷ö–eö–FÆR‡6VÆb’ÓâæöæS ¢6VÆbå÷7F÷W"ÒæöæP¢–bæ÷B6VÆbå÷7V'2æB6VÆbå÷F6³ ¢6VÆbå÷F6²æ6æ6VÂ‚ ¢7–æ2FVb7F÷‡6VÆb’ÓâæöæS ¢–b6VÆbå÷F6³ ¢6VÆbå÷F6²æ6æ6VÂ‚¢G'“ ¢v—B6VÆbå÷F6°¢W†6WB7–æ6–òä6æ6VÆÆVDW'&÷# ¢70 ¢FVb÷V&Æ—6‚‡6VÆbÂ6‡Væ³¢'—FW2’ÓâæöæS ¢–bæ÷B6VÆbåöff×Vu÷F‚æB4Ò–â6‡Væ³ ¢6VÆbåö66†RÂ6VÆbåö66†U÷6—¦RÒµÒÂ ¢6VÆbåö66†RæVæB†6‡Væ²¢6VÆbåö66†U÷6—¦R³ÒÆVâ†6‡Væ²¢v†–ÆR6VÆbåöff×Vu÷F‚æB6VÆbåö66†U÷6—¦Râ44„UôÄ”Ô•BæB6VÆbåö66†S ¢6VÆbåö66†U÷6—¦RÓÒÆVâ‡6VÆbåö66†Rç÷ƒ’¢f÷"VWVR–âÆ—7B‡6VÆbå÷7V'2“ ¢G'“ ¢VWVRçWEöæ÷v—B†6‡Væ²¢W†6WB7–æ6–òåVWVTgVÆÃ¢27FÆÆVB&VFW#¢G&÷öæÇ’F†BöæP¢ôÄôttU"çv&æ–ær‚"W3¢G&÷–ær7FÆÆVB&VFW""Â6VÆbæ¶W’¢6VÆbå÷7V'2æF—66&B‡VWVR¢VWVRævWEöæ÷v—B‚¢VWVRçWEöæ÷v—B„æöæR ¢7–æ2FVb÷'Vâ‡6VÆb’ÓâæöæS ¢÷VæVC¢÷VæVBÂæöæRÒæöæP¢ff×Vs¢7–æ6–òç7V'&ö6W72å&ö6W72ÂæöæRÒæöæP¢÷WGWE÷F6³¢7–æ6–òåF6²ÂæöæRÒæöæP¢f–ÆVBÒfÇ6P¢CÒF–ÖRæÖöæ÷Föæ–2‚¢6VÆbåö×W…ö'—FW2Ò ¢6VÆbåö6†ævVB‡7FFSÒ&÷Væ–ær"ÂÆ7EöW'&÷#ÔæöæRÂ6W76–öåö'—FW3ÓÂ×W…ö'—FW3Ó¢G'“ ¢÷VæVBÒv—B6VÆbåö÷VæW"‚¢7G&VÒÂ6öæâÒ÷VæVBç7G&VÒÂ÷VæVBç7G&VÒæ6öæà¢–b6VÆbåöff×Vu÷Fƒ ¢ff×VrÒv—B7–æ6–òæ7&VFU÷7V'&ö6W75öW†V2€¢6VÆbåöff×Vu÷F‚À¢"Ö†–FUö&ææW""Â"ÖÆövÆWfVÂ"Â&W'&÷""À¢"ÖffÆw2"Â"¶vVçG2¶F—66&F6÷''WB"À¢"Öb"Â&×Vr"Â"Ö’"Â'—S£"À¢"ÖÖ"Â#§c£"Â"Öâ"Â"Ö3§b"Â&Æ–'ƒ#cB"Â"×&W6WB"Â'VÇG&f7B"À¢"×GVæR"Â'¦W&öÆFVæ7’"Â"×—…öf×B"Â'—WcC#"À¢"Ö×VwG5öfÆw2"Â"·&W6VæEö†VFW'2"Â"ÖfÇW6…÷6¶WG2"Â#"À¢"Ö×W†FVÆ’"Â#"Â"Ö×W‡&VÆöB"Â#"Â"Öb"Â&×VwG2"Â'—S£"À¢7FF–ãÖ7–æ6–òç7V'&ö6W72å•RÀ¢7FF÷WCÖ7–æ6–òç7V'&ö6W72å•RÀ¢7FFW'#Ö7–æ6–òç7V'&ö6W72äDUdåTÄÂÀ¢¢÷WGWE÷F6²Ò7–æ6–òæ7&VFU÷F6²‡6VÆbå÷&VEö×VwG2†ff×Vr’ÂæÖSÖb&W§f—¥ö‡"×W‚·6VÆbæ¶W—Ò"¢VÆ6VBÒ&÷VæB‡F–ÖRæÖöæ÷Föæ–2‚’ÒCÂ¢6VÆbåö6†ævVB‡7FFSÒ'7G&VÖ–ær"ÂÆ7Eö÷Vå÷6V6öæG3ÖVÆ6VBÂ6W76–öå÷7F'FVC×F–ÖRçF–ÖR‚’À¢gFGS×7G&VÒçgFGRÂVæ7'—FVE÷G&ç7÷'C×7G&VÒæVæ7'—FVB¢ôÄôttU"æ–æfò‚"W3¢Æ—fRf–Wr÷Vâ–âRãb2f–W2"Â6VÆbæ¶W’ÂVÆ6VBÂ7G&VÒçgFGR¢ÖVF–ÒÖVF–FV7'—F÷"‡6VÆbåö6Æ–VçEö¶W’¢¶ö&öG’Ò¶VWÆ—fUö&öG’‡7G&VÒç7G&V×76â¢Æ7Eö¶ÒF–ÖRæÖöæ÷Föæ–2‚¢F÷FÂÒ ¢v†–ÆR6VÆbåöÖ‚—2æöæR÷"F–ÖRæÖöæ÷Föæ–2‚’ÒCÂ6VÆbåöÖƒ ¢–bF–ÖRæÖöæ÷Föæ–2‚’ÒÆ7Eö¶ãÒ6VÆbåö¶VWÆ—fS ¢6öæâç6VæB„´TUÄ•dUõ$UÂ¶ö&öG’¢v—B6öæâçw&—FW"æG&–â‚¢Æ7Eö¶ÒF–ÖRæÖöæ÷Föæ–2‚¢g&ÖRÒv—B7–æ6–òçv—Eöf÷"†6öæâç&V7b‚’Â$T5eõD”ÔTõUB¢–bg&ÖRæ¶–æBÓÒEôÔTD” ¢–ÆöBÒg&ÖRæ&öG¢VÆ–bg&ÖRæ¶–æBÓÒEôÔTD”ôTä3 ¢G'“ ¢–ÆöBÒÖVF–æfVVB†g&ÖRæ&öG’¢W†6WBV6F„W'&÷"2W'# ¢ôÄôttU"æFV'Vr‚"W3¢ÖVF–6¶WBG&÷VC¢W2"Â6VÆbæ¶W’ÂW'"¢6öçF–çVP¢VÇ6S ¢6öçF–çVP¢–b–ÆöBæB÷VæVBçG&ç6f÷&Ó ¢–ÆöBÒ÷VæVBçG&ç6f÷&Ò‡–ÆöB¢–b–ÆöC ¢F÷FÂ³ÒÆVâ‡–ÆöB¢–bff×VræBff×Vrç7FF–ã ¢ff×Vrç7FF–âçw&—FR‡–ÆöB¢v—Bff×Vrç7FF–âæG&–â‚¢VÆ–bæ÷B6VÆbåöff×Vu÷Fƒ ¢272×F‡&÷Vv‚—2&WF–æVBf÷"—6öÆFVB&÷Fö6öÂFW7G3²„6WGW7WÆ–W2df×Vrà¢6VÆbå÷V&Æ—6‚‡–ÆöB¢6VÆbç7FGW2ç6W76–öåö'—FW2ÒF÷FÀ¢–b6VÆbåöÖ‚—2æ÷BæöæS ¢ôÄôttU"æ–æfò‚"W3¢6W76–öâÆ–Ö—BöbVB2&V6†VB"Â6VÆbæ¶W’Â6VÆbåöÖ‚¢W†6WB7–æ6–òä6æ6VÆÆVDW'&÷# ¢ôÄôttU"æFV'Vr‚"W3¢6W76–öâ6Æ÷6VB†æò&VFW'2’"Â6VÆbæ¶W’¢W†6WBW†6WF–öâ2W'#¢2æ÷¢$ÄSÒç’f–ÇW&R&V6öÖW27FGW2æBVæG2F†R&VFW'0¢2Fòæ÷BÆ6R6Æ÷VBW'&÷'2ÂU$Ç2ÂFö¶Vç2Â÷"&WVW7BFWF–Ç2–âVçF—G’GG&–'WFW2öF–væ÷7F–72à¢–b†6GG"†W'"Â'7FvR"’æB†6GG"†W'"Â'&W7VÇB"“ ¢2F†R—7&÷Fò&VgW6Â&W7VÇB—2çVÖW&–26W'fW"7FGW2Âæ÷B7&VFVçF–Â÷"U$Âà¢6fUöW'&÷"Òb'·G—R†W'"’åõöæÖUõ÷Ò‡¶W'"ç7FvWÓ¢¶W'"ç&W7VÇGÒ’ ¢VÇ6S ¢6öFRÒvWFGG"†W'"Â&6öFR"ÂæöæR¢6fUöW'&÷"Òb'·G—R†W'"’åõöæÖUõ÷Ò‡¶6öFWÒ’"–b6öFR—2æ÷BæöæRVÇ6RG—R†W'"’åõöæÖUõð¢ôÄôttU"çv&æ–ær‚"W3¢Æ—fRf–Wrf–ÆVB‚W2’"Â6VÆbæ¶W’Â6fUöW'&÷"¢6VÆbç7FGW2æÆ7EöW'&÷"Ò6fUöW'&÷ ¢f–ÆVBÒG'VP¢f–æÆÇ“ ¢–bff×Vs ¢–bff×Vrç7FF–âæBæ÷Bff×Vrç7FF–âæ—5ö6Æ÷6–ær‚“ ¢ff×Vrç7FF–âæ6Æ÷6R‚¢G'“ ¢v—Bff×Vrç7FF–âçv—Eö6Æ÷6VB‚¢W†6WB„'&ö¶Vå—TW'&÷"Â6öææV7F–öå&W6WDW'&÷"“ ¢70¢G'“ ¢v—B7–æ6–òçv—Eöf÷"†ff×Vrçv—B‚’ÂF–ÖV÷WCÓ2¢W†6WBF–ÖV÷WDW'&÷# ¢ff×Vræ¶–ÆÂ‚¢v—Bff×Vrçv—B‚¢–b÷WGWE÷F6³ ¢G'“ ¢v—B÷WGWE÷F6°¢W†6WB„'&ö¶Vå—TW'&÷"Â6öææV7F–öå&W6WDW'&÷"“ ¢ôÄôttU"æFV'Vr‚"W3¢Æö6Âdf×Vr÷WGWB—R6Æ÷6VB"Â6VÆbæ¶W’¢26Æ÷VBf–ÇW&R÷"6öææV7F–öâv—F†÷WB&V×W†VBf–FVò—2æ÷BW6&ÆR6W76–öâà¢2fö–Bv¶–ær&GFW'’6ÖW&&WVFVFÇ’v†Vâ„w2Æ–W"&V6öææV7G2öâf–ÇW&Rà¢–b6VÆbåöff×Vu÷F‚æB†f–ÆVB÷"†÷VæVBæB6VÆbåö×W…ö'—FW2ÓÒ’“ ¢6VÆbå÷&WG'•öæ÷Eö&Vf÷&RÒF–ÖRæÖöæ÷Föæ–2‚’²d”ÅU$Uô4ôôÄDõtà¢6VÆbç7FGW2æÆ7EöW'&÷"Ò6VÆbç7FGW2æÆ7EöW'&÷"÷"$æõf–FVô÷WGWB ¢–b÷VæVC ¢G'“ ¢÷VæVBç7G&VÒæ6öæâç6VæB…5Dõõ$UÂ¶VWÆ—fUö&öG’†÷VæVBç7G&VÒç7G&V×76â’¢W†6WBW†6WF–öã¢2æ÷¢$ÄS¢70¢÷VæVBç7G&VÒæ6öæâæ6Æ÷6R‚¢6VÆbåö66†RÂ6VÆbåö66†U÷6—¦RÒµÒÂ ¢f÷"VWVR–âÆ—7B‡6VÆbå÷7V'2“ ¢v†–ÆRæ÷BVWVRæV×G’‚“ ¢VWVRævWEöæ÷v—B‚¢VWVRçWEöæ÷v—B„æöæR¢6VÆbåö6†ævVB‡7FFSÒ&–FÆR"Â6W76–öå÷7F'FVCÔæöæR ¢7–æ2FVb÷&VEö×VwG2‡6VÆbÂ&ö6W73¢7–æ6–òç7V'&ö6W72å&ö6W72’ÓâæöæS ¢""%V&Æ—6‚Æ–væVBƒ‚Ö'—FRG&ç7÷'B×7G&VÒ6¶WG22df×Vr&öGV6W2F†VÒâ"" ¢–b&ö6W72ç7FF÷WB—2æöæS ¢&WGW&à¢VæF–ærÒ'—FV'&’‚¢v†–ÆRG'VS ¢6‡Væ²Òv—B&ö6W72ç7FF÷WBç&VB…E5õ$TEõ4•¤R¢–bæ÷B6‡Væ³ ¢'&V°¢VæF–æræW‡FVæB†6‡Væ²¢6ö×ÆWFU÷6—¦RÒÆVâ‡VæF–ær’Ò†ÆVâ‡VæF–ær’RE5õ4´UEõ4•¤R¢–b6ö×ÆWFU÷6—¦S ¢6VÆbåö×W…ö'—FW2³Ò6ö×ÆWFU÷6—¦P¢6VÆbç7FGW2æ×W…ö'—FW2Ò6VÆbåö×W…ö'—FW0¢6VÆbå÷V&Æ—6‚†'—FW2‡VæF–æu³¦6ö×ÆWFU÷6—¦UÒ’¢FVÂVæF–æu³¦6ö×ÆWFU÷6—¦UÐ  ¦6Æ72&VÆ•6W'fW# ¢""$…EEöâ#rãããöæÇ’Â&æFöÒ÷'BÂ6V7&WBF‚â""  ¢FVbõö–æ—Eõò‡6VÆbÂff×Vu÷Fƒ¢7G"ÂæöæRÒæöæR’ÓâæöæS ¢6VÆbåö‡V'3¢F–7E·7G"ÂÆ—fT‡V%ÒÒ·Ð¢6VÆbå÷6V7&WBÒ6V7&WG2çFö¶Vå÷W&Ç6fRƒb¢6VÆbæff×Vu÷F‚Òff×Vu÷F€¢6VÆbå÷'VææW#¢vV"ä'VææW"ÂæöæRÒæöæP¢6VÆbç÷'BÒ  ¢FVbFB‡6VÆbÂ‡V#¢Æ—fT‡V"’ÓâæöæS ¢6VÆbåö‡V'5¶‡V"æ¶W•ÒÒ‡V  ¢FVbW&Â‡6VÆbÂ¶W“¢7G"’Óâ7G# ¢&WGW&âb&‡GG¢òó#rããã§·6VÆbç÷'GÒ÷·6VÆbå÷6V7&WGÒ÷¶¶W—ÒçG2  ¢7–æ2FVb7F'B‡6VÆb’ÓâæöæS ¢ÒvV"äÆ–6F–öâ‚¢ç&÷WFW"æFEövWB‚"÷·6V7&WGÒ÷¶¶W—ÒçG2"Â6VÆbåö†æFÆR¢6VÆbå÷'VææW"ÒvV"ä'VææW"†Â66W75öÆösÔæöæRÂ†æFÆU÷6–væÇ3ÔfÇ6R¢v—B6VÆbå÷'VææW"ç6WGW‚¢6—FRÒvV"åD56—FR‡6VÆbå÷'VææW"Â##rããã"Â¢v—B6—FRç7F'B‚¢6VÆbç÷'BÒ6VÆbå÷'VææW"æFG&W76W5³Õ³Ð ¢7–æ2FVb7F÷‡6VÆb’ÓâæöæS ¢f÷"‡V"–â6VÆbåö‡V'2çfÇVW2‚“ ¢v—B‡V"ç7F÷‚¢–b6VÆbå÷'VææW# ¢v—B6VÆbå÷'VææW"æ6ÆVçW‚ ¢7–æ2FVbö†æFÆR‡6VÆbÂ&WVW7C¢vV"å&WVW7B’ÓâvV"å7G&VÕ&W7öç6S ¢–bæ÷B6V7&WG2æ6ö×&UöF–vW7B‡&WVW7BæÖF6…ö–æfõ²'6V7&WB%ÒÂ6VÆbå÷6V7&WB“ ¢&—6RvV"ä…EEæ÷Df÷Væ@¢‡V"Ò6VÆbåö‡V'2ævWB‡&WVW7BæÖF6…ö–æfõ²&¶W’%Ò¢–b‡V"—2æöæS ¢&—6RvV"ä…EEæ÷Df÷Væ@¢–b‡V"ç&WG'•ögFW# ¢&—6RvV"ä…EE6W'f–6UVæf–Æ&ÆR€¢†VFW'3×²%&WG'’ÔgFW"#¢7G"†‡V"ç&WG'•ögFW"—ÒÀ¢FW‡CÒ$U¥d•¢Æ—fRf–Wr—2FV×÷&&–Ç’W6VBgFW"âVç7V66W76gVÂ7G&VÒGFV×B"À¢¢&W7ÒvV"å7G&VÕ&W7öç6R††VFW'3×²$6öçFVçBÕG—R#¢'f–FVòö×'B"Â$66†RÔ6öçG&öÂ#¢&æò×7F÷&R'Ò¢v—B&W7ç&W&R‡&WVW7B¢ôÄôttU"æFV'Vr‚"W3¢&VFW"6öææV7FVB"Â‡V"æ¶W’¢G'“ ¢7–æ2v—F‚6Æ÷6–ær†‡V"ç7V'67&–&R‚’’26‡Væ·3 ¢7–æ2f÷"6‡Væ²–â6‡Væ·3 ¢v—B&W7çw&—FR†6‡Væ²¢W†6WB„6öææV7F–öäW'&÷"Â7–æ6–òä6æ6VÆÆVDW'&÷"“ ¢70¢f–æÆÇ“ ¢ôÄôttU"æFV'Vr‚"W3¢&VFW"ÆVgB"Â‡V"æ¶W’¢&WGW&â&W7 
