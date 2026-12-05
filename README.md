@@ -4,9 +4,9 @@
 
 Un proyecto de [GOG23 Software Studio](https://github.com/GOG23-Software-Studio) · Mantenido por [@oyogor1985](https://github.com/oyogor1985)
 
-[Instalación local](#instalación-local) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
+[Compatibilidad](#compatibilidad) · [Instalación](#instalación-privada-o-de-pruebas) · [HACS](#publicación-en-hacs) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
 
-**Beta de desarrollo 0.1.0b11 · repositorio privado · compatibilidad con EZVIZ HP2 en validación.**
+**Beta de desarrollo 0.1.0b11 · repositorio privado · HP2 probada en una instalación real.**
 
 [![Validación](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
 
@@ -22,6 +22,10 @@ Integración comunitaria para ver la imagen en directo de una mirilla EZVIZ HP2 
 - Indicadores que distinguen el transporte abierto de los fotogramas JPEG realmente decodificados.
 
 La imagen viaja por los servidores de EZVIZ. La HP2 puede tardar varios segundos en despertar y la visualización consume batería.
+
+## Compatibilidad
+
+La **EZVIZ HP2** es el único modelo probado con esta integración. La detección usa los canales de vídeo que EZVIZ expone por VTM/VTDU y puede encontrar otros modelos de la misma cuenta. Esos modelos quedan fuera de la compatibilidad validada.
 
 ## Requisitos
 
@@ -85,15 +89,32 @@ elements:
       border-radius: 6px
 ```
 
+Los ejemplos con `camera_view: live` pueden iniciar la transmisión al cargar la vista. Si quieres preservar la batería, abre la entidad de cámara bajo demanda o usa un control que retire el reproductor al cerrar el directo.
+
 Esta superposición pertenece a la tarjeta del panel: no modifica los fotogramas del flujo ni aparece en la ventana genérica de más información de la cámara.
+
+### Tarjeta opcional con cuenta atrás
+
+En el panel de prueba se verificó una tarjeta que conserva la pantalla sin imagen mientras conecta y empieza una cuenta atrás de **45 segundos** en el botón cuando aparece el vídeo. También muestra la batería si existe la entidad correspondiente en EZVIZ. La tarjeta se instaló aparte en ese panel y aún no se distribuye con el repositorio. La entidad de cámara funciona desde su ventana de información sin esa tarjeta.
+
+## Publicación en HACS
+
+El repositorio sigue privado y la integración todavía no está disponible en el Marketplace. El objetivo es que cualquier usuario pueda encontrar **EZVIZ HP2** en el buscador de HACS.
+
+1. Incorporar al repositorio la corrección del búfer de vídeo aplicada en la instalación de prueba y validar una instalación limpia.
+2. Revisar el contenido y el historial antes de hacer público el repositorio.
+3. Pasar las validaciones de **HACS** y **Hassfest** y publicar una versión en GitHub.
+4. Solicitar la inclusión en [hacs/default](https://github.com/hacs/default). La integración aparecerá en el catálogo tras la aprobación y la actualización de HACS.
+
+Entre la publicación en GitHub y la inclusión en el catálogo, se podrá añadir la URL del repositorio en **HACS > ⋮ > Repositorios personalizados**, con la categoría **Integración**. Consulta los [requisitos de inclusión de HACS](https://www.hacs.xyz/docs/publish/include/).
 
 ## Validación de la HP2
 
 La versión b10 se probó en el contenedor `homeassistant-lab` con Home Assistant 2026.11.1. En tres aperturas se decodificaron fotogramas; el primer fotograma llegó en unos 8 segundos. Dos sesiones se mantuvieron en reproducción durante más de un minuto. Al cerrar el visor, el relé volvió a `idle` con `viewers: 0`; no se registraron errores de vídeo.
 
-La b11 cambia la vista previa: no enseña la última imagen de movimiento mientras se está conectando y espera a recibir un fotograma válido de la sesión en directo. Este cambio queda pendiente de comprobar en el lab y en el HA principal.
+La b11 cambia la vista previa para evitar reutilizar la última imagen de movimiento durante la conexión. En el Home Assistant principal se verificó el vídeo desde la entidad y desde una tarjeta del panel, en una instalación con una corrección local del búfer de vídeo. Esa corrección todavía no forma parte del código de GitHub.
 
-Antes de declarar compatibilidad general quedan pendientes una prueba controlada en el Home Assistant principal, comprobar de forma independiente que la mirilla física vuelve a dormir, y validar las acciones `hassfest` y HACS en GitHub. La batería observada en la prueba no sustituye a una comprobación de consumo a más largo plazo.
+Quedan pendientes la instalación limpia de la versión que se vaya a publicar y la comprobación del consumo de batería y del retorno de la mirilla al reposo físico.
 
 Los atributos `live_state`, `frame_status`, `decoded_frames_this_session`, `first_frame_seconds`, `input_bytes`, `output_bytes` y `last_frame_error` ayudan a diagnosticar la reproducción. Los registros y diagnósticos no deben incluir contraseñas, códigos, claves, tokens ni URLs de sesión.
 
@@ -103,6 +124,6 @@ Proyecto comunitario independiente, sin afiliación con EZVIZ. Parte del trabajo
 
 ## Apoya el proyecto
 
-La integración es gratuita y de código abierto. Si te resulta útil y quieres apoyar el tiempo dedicado a desarrollarla, puedes [invitarme a un café](https://www.buymeacoffee.com/oyogor). Es opcional y no desbloquea funciones.
+La integración es gratuita y con licencia MIT. Si te resulta útil y quieres apoyar el tiempo dedicado a desarrollarla, puedes [invitarme a un café](https://www.buymeacoffee.com/oyogor). Es opcional y no desbloquea funciones.
 
 <a href="https://www.buymeacoffee.com/oyogor" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="60" width="217"></a>
