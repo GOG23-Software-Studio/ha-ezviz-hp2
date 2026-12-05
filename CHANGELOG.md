@@ -4,6 +4,10 @@ Cambios de este proyecto EZVIZ HP2. El código base y sus avisos de licencia se 
 
 ## [Unreleased]
 
+### Fixed
+
+- Keep the camera view blank while idle or connecting; show an image only after Home Assistant decodes a frame from the current live session.
+
 ### Changed
 
 - Publish aligned MPEG-TS packets as soon as FFmpeg emits them, without waiting for a 64-packet batch before Home Assistant can read the stream.
