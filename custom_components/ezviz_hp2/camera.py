@@ -16,7 +16,7 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from . import EzvizLiveConfigEntry, EzvizLiveData
 from .api import LiveChannel
 from .const import (CONF_ALLOW_WEBRTC, CONF_STREAM_TYPE, CONF_VERIFICATION_CODE,
-                    DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN, EZVIZ_DOMAIN)
+                    DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN)
 from .hub import LiveHub, Opened
 from .image_crypto import PsVideoDecryptor
 from .ysproto import StreamError, open_live
@@ -62,10 +62,9 @@ class EzvizLiveCamera(Camera):
             self._attr_translation_placeholders = {"channel": ch.channel_name}
         else:
             self._attr_translation_key = "live"
-        # Since HA 2026.8 every config entry owns its own device. Sharing the core ezviz identifier (and the MAC)
-        # makes ours a *linked device* of the one the core integration creates.
+        # The MAC lets Home Assistant link this device to the official EZVIZ device.
         self._attr_device_info = DeviceInfo(
-            identifiers={(EZVIZ_DOMAIN, ch.serial)},
+            identifiers={(DOMAIN, ch.serial)},
             connections={(dr.CONNECTION_NETWORK_MAC, dr.format_mac(ch.mac))} if ch.mac else set(),
             name=ch.device_name,
             manufacturer="EZVIZ",

@@ -2,6 +2,11 @@
 
 Cambios de este proyecto EZVIZ HP2. El código base y sus avisos de licencia se reconocen en [ATTRIBUTION.md](ATTRIBUTION.md).
 
+## [0.2.2]
+
+- Fixed the image decryption imports for supported versions of pyezvizapi.
+- Register cameras under EZVIZ HP2's own domain, retaining their MAC connections.
+
 ## [0.2.1]
 
 - Fixed diagnostics for independently authenticated EZVIZ HP2 entries.
