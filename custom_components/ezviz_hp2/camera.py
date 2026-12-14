@@ -8,16 +8,14 @@ import time
 from typing import Any
 
 from homeassistant.components.camera import Camera, CameraEntityFeature
-from homeassistant.components.image.const import DATA_COMPONENT as IMAGE_COMPONENT
 from homeassistant.core import HomeAssistant
-from homeassistant.helpers import device_registry as dr, entity_registry as er
+from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import EzvizLiveConfigEntry, EzvizLiveData
 from .api import LiveChannel
-from .auth import camera_verification_code
-from .const import (CONF_ALLOW_WEBRTC, CONF_AREA_SYNCED, CONF_STREAM_TYPE, CONF_VERIFICATION_CODE,
+from .const import (CONF_ALLOW_WEBRTC, CONF_STREAM_TYPE, CONF_VERIFICATION_CODE,
                     DEFAULT_ALLOW_WEBRTC, DEFAULT_STREAM_TYPE, DOMAIN, EZVIZ_DOMAIN)
 from .hub import LiveHub, Opened
 from .image_crypto import PsVideoDecryptor
@@ -37,21 +35,6 @@ async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry,
     verification_code = entry.options.get(CONF_VERIFICATION_CODE, "").strip()
     async_add_entities(EzvizLiveCamera(data, ch, stream_type, allow_webrtc, verification_code)
                        for ch in data.channels.values())
-
-
-def _copy_area_once(hass: HomeAssistant, entry: EzvizLiveConfigEntry, serial: str) -> None:
-    """Put a new linked device in the area of the core ezviz device, once; later changes are the user's."""
-    done = entry.data.get(CONF_AREA_SYNCED, [])
-    if serial in done:
-        return
-    reg = dr.async_get(hass)
-    ours = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.entry_id)
-    if ours is None:
-        return
-    core = reg.async_get_device_by_identifier((EZVIZ_DOMAIN, serial), entry.runtime_data.ezviz_entry_id)
-    if core and core.area_id and not ours.area_id:
-        reg.async_update_device(ours.id, area_id=core.area_id)
-    hass.config_entries.async_update_entry(entry, data={**entry.data, CONF_AREA_SYNCED: sorted({*done, serial})})
 
 
 class EzvizLiveCamera(Camera):
@@ -127,7 +110,7 @@ class EzvizLiveCamera(Camera):
         """
         if not ch.image_encrypted:
             return None
-        code = camera_verification_code(self.hass, ch.serial) or self._verification_code
+        code = self._verification_code
         if not code:
             return None
         return PsVideoDecryptor(code).feed
@@ -179,19 +162,6 @@ class EzvizLiveCamera(Camera):
         self._last_decode_error = None
         return image
 
-    async def _motion_image(self) -> bytes | None:
-        """Before the first session: the last motion picture the core ezviz integration exposes for the device."""
-        device = dr.async_get(self.hass).async_get_device_by_identifier(
-            (EZVIZ_DOMAIN, self._ch.serial), self._data.ezviz_entry_id)
-        component = self.hass.data.get(IMAGE_COMPONENT)
-        if not device or not component:
-            return None
-        for entry in er.async_entries_for_device(er.async_get(self.hass), device.id):
-            if entry.domain == "image" and entry.platform == EZVIZ_DOMAIN and (
-                    ent := component.get_entity(entry.entity_id)):
-                return await ent.async_image()
-        return None
-
     # --- Camera API ----------------------------------------------------------------
 
     async def stream_source(self) -> str | None:
@@ -209,11 +179,6 @@ class EzvizLiveCamera(Camera):
         if not self._stream_live():
             return None
         return await self._read_live_image(width, height)
-
-    async def async_added_to_hass(self) -> None:
-        await super().async_added_to_hass()
-        # the device is registered by now
-        _copy_area_once(self.hass, self.platform.config_entry, self._ch.serial)
 
     async def async_will_remove_from_hass(self) -> None:
         await self._hub.stop()

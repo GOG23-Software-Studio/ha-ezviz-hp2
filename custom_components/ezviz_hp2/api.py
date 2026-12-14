@@ -1,7 +1,4 @@
-"""EZVIZ cloud calls needed for live view: pagelist (VTM servers) and stream tokens.
-
-The session itself is borrowed (see auth.py): this module never logs in.
-"""
+"""EZVIZ cloud calls for live channels and stream tokens."""
 
 from __future__ import annotations
 
@@ -131,8 +128,9 @@ class EzvizCloud:
         try:
             return await self._call_once(method, path, data=data, **kw)
         except EzvizApiError as err:
-            _LOGGER.debug("%s %s failed (%s), asking the ezviz integration to refresh its session",
-                          method, path, err)
+            if str(err.code) not in {"401", "403", "6002", "6005"}:
+                raise
+            _LOGGER.debug("Refreshing the EZVIZ HP2 cloud session after an authentication rejection")
         await self._source.refresh()
         self._stream_tokens.clear()
         return await self._call_once(method, path, data=data, **kw)

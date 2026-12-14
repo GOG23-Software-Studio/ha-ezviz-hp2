@@ -2,16 +2,40 @@
   "config": {
     "step": {
       "user": {
-        "title": "Vincular cuenta EZVIZ",
-        "description": "Usa la sesión de la cuenta en la nube ya configurada en la integración oficial EZVIZ. No pide ni guarda otra contraseña.",
+        "title": "EZVIZ HP2",
+        "description": "Inicia sesión con la cuenta EZVIZ que tiene acceso a tu HP2.",
         "data": {
-          "ezviz_entry_id": "Cuenta EZVIZ"
+          "username": "Usuario EZVIZ",
+          "password": "Contraseña",
+          "url": "Región"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Volver a iniciar sesión",
+        "description": "Inicia sesión con la cuenta EZVIZ que tiene acceso a tu HP2.",
+        "data": {
+          "username": "Usuario EZVIZ",
+          "password": "Contraseña",
+          "url": "Región"
+        }
+      },
+      "mfa": {
+        "title": "Volver a iniciar sesión",
+        "description": "Introduce el código de verificación enviado por EZVIZ.",
+        "data": {
+          "mfa_code": "Código de inicio de sesión"
         }
       }
     },
+    "error": {
+      "invalid_auth": "Comprueba los datos de acceso o el código.",
+      "cannot_connect": "No se pudo conectar con EZVIZ.",
+      "wrong_account": "Usa la misma cuenta EZVIZ."
+    },
     "abort": {
-      "ezviz_missing": "Configura primero la integración oficial EZVIZ con tu cuenta en la nube.",
-      "already_configured": "Esta cuenta ya está vinculada."
+      "already_configured": "Esta cuenta ya está configurada.",
+      "reauth_successful": "La autenticación se ha completado.",
+      "wrong_account": "Usa la misma cuenta EZVIZ."
     }
   },
   "options": {
@@ -38,6 +62,13 @@
         "1": "Flujo principal (resolución más alta)",
         "2": "Flujo secundario (menos consumo)"
       }
+    },
+    "region": {
+      "options": {
+        "apiieu.ezvizlife.com": "Europa",
+        "apirus.ezvizru.com": "Rusia",
+        "apiius.ezvizlife.com": "América"
+      }
     }
   },
   "entity": {
@@ -48,11 +79,6 @@
       "live_channel": {
         "name": "En directo {channel}"
       }
-    }
-  },
-  "exceptions": {
-    "ezviz_missing": {
-      "message": "Se ha eliminado la cuenta EZVIZ vinculada."
     }
   }
 }

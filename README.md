@@ -8,13 +8,11 @@
 
 A project by [GOG23 Software Studio](https://github.com/GOG23-Software-Studio) · Maintained by [@oyogor1985](https://github.com/oyogor1985)
 
-[Compatibility](#compatibility) · [Installation](#manual-and-test-installation) · [HACS](#publishing-on-hacs) · [Validation](#hp2-validation) · [Issues](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
-
-**Development beta 0.1.0b12 · HP2 tested in a real installation.**
+[Compatibility](#compatibility) · [Installation](#installation) · [Validation](#hp2-validation) · [Issues](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
 
 [![Validation](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
 
-A community integration for viewing live video from an EZVIZ HP2 peephole in Home Assistant. It uses the cloud account already configured in the official EZVIZ integration. It requires no additional password, container or external bridge.
+A community integration for viewing live video from an EZVIZ HP2 peephole in Home Assistant. It signs in directly to your EZVIZ cloud account and manages its own session.
 
 ### Features
 
@@ -34,26 +32,23 @@ The **EZVIZ HP2** is the only model tested. Discovery uses the video channels EZ
 ### Requirements
 
 - Home Assistant 2026.11 or later.
-- The official **EZVIZ** integration configured with the cloud account. Live video uses VTM/VTDU and requires neither RTSP nor a Docker bridge.
+- An EZVIZ cloud account with access to the HP2.
 - An optional image verification code. The cloud stream can be tried without entering one. It is only needed if the stream requires image decryption.
 - FFmpeg available in Home Assistant, as included in Home Assistant OS.
 - Internet access from Home Assistant.
 
-### Manual and test installation
+### Installation
 
-1. Copy `custom_components/ezviz_hp2` into `<config>/custom_components/`. The final path is `<config>/custom_components/ezviz_hp2/manifest.json`.
-2. Restart Home Assistant to load the files.
-3. Go to **Settings > Devices & services > Add integration** and search for **EZVIZ HP2**.
-4. Select the existing official EZVIZ integration entry with the cloud account.
-
-Use the cloud account setup for the HP2. For manual updates, copy the folder again and restart Home Assistant.
+1. Search for **EZVIZ HP2** in Home Assistant Marketplace or HACS and download it. If search does not show it yet, add the [repository URL](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2) as a custom integration repository and download it.
+2. Restart Home Assistant.
+3. Go to **Settings > Devices & services > Add integration** and choose **EZVIZ HP2**.
 
 ### Configuration
 
-1. Check that the official EZVIZ integration has loaded the cloud account and shows the HP2. Use the cloud account setup instead of the RTSP credentials flow.
-2. Add **EZVIZ HP2** from **Settings > Devices & services** and select that account.
-3. Open the new camera entity. The image verification code is optional when trying live video.
-4. The cloud session stays open while Home Assistant has video readers and closes after the last viewer leaves.
+1. Enter your EZVIZ account username, password and region. Enter the sign-in verification code if EZVIZ requests one. Home Assistant saves the session token for this integration.
+2. Open the camera entity. If the device requires image decryption, set its separate image verification code in the integration options.
+
+When upgrading from v0.1.0 or a beta, follow Home Assistant's reauthentication prompt to sign into the existing HP2 entry.
 
 Example dashboard card:
 
@@ -97,17 +92,6 @@ The overlay belongs to the dashboard card. It leaves the video frames unchanged 
 
 A test dashboard card stays blank while connecting and starts a **45-second** countdown on its button when video appears. It displays the battery when the EZVIZ sensor is present. The card was installed separately in the test dashboard and is not distributed with this repository. You can view the camera directly from its entity dialog.
 
-### Publishing on HACS
-
-The integration is not yet listed in the default HACS catalog. The goal is for anyone to find **EZVIZ HP2** in HACS search.
-
-1. Validate a clean installation of the beta that includes the video buffer fix.
-2. Review the content and history before making the repository public.
-3. Pass **HACS** and **Hassfest** validation and publish a GitHub release.
-4. Request inclusion in [hacs/default](https://github.com/hacs/default). The integration will appear after approval and a catalog refresh.
-
-Once published, and while catalog review is pending, add [the repository URL](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2) in **HACS > ⋮ > Custom repositories**, under **Integration**. See the [HACS inclusion requirements](https://www.hacs.xyz/docs/publish/include/).
-
 ### HP2 validation
 
 Beta b10 was tested in the `homeassistant-lab` container with Home Assistant 2026.11.1. Three sessions decoded frames, with the first frame arriving in about 8 seconds. Two sessions played for more than a minute. When the viewer closed, the relay returned to `idle` with `viewers: 0` and no video errors were logged.
@@ -134,13 +118,11 @@ The integration is free and MIT licensed. If it helps you and you want to suppor
 
 Un proyecto de [GOG23 Software Studio](https://github.com/GOG23-Software-Studio) · Mantenido por [@oyogor1985](https://github.com/oyogor1985)
 
-[Compatibilidad](#compatibilidad) · [Instalación](#instalación-manual-y-de-pruebas) · [HACS](#publicación-en-hacs) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
-
-**Beta de desarrollo 0.1.0b12 · HP2 probada en una instalación real.**
+[Compatibilidad](#compatibilidad) · [Instalación](#instalación) · [Validación](#validación-de-la-hp2) · [Incidencias](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/issues)
 
 [![Validación](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml/badge.svg)](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2/actions/workflows/validate.yml)
 
-Integración comunitaria para ver la imagen en directo de una mirilla EZVIZ HP2 desde Home Assistant, usando la cuenta en la nube que ya gestiona la integración oficial EZVIZ. No guarda una segunda contraseña ni necesita un contenedor o puente externo.
+Integración comunitaria para ver la imagen en directo de una mirilla EZVIZ HP2 desde Home Assistant, con inicio de sesión directo en tu cuenta EZVIZ y una sesión propia.
 
 ### Qué incluye
 
@@ -160,28 +142,23 @@ La **EZVIZ HP2** es el único modelo probado con esta integración. La detecció
 ### Requisitos
 
 - Home Assistant 2026.11 o posterior.
-- Integración oficial **EZVIZ** configurada con la cuenta cloud. La integración HP2 obtiene la información y abre el directo por el protocolo cloud VTM/VTDU; no necesita RTSP ni un puente Docker.
+- Una cuenta EZVIZ con acceso a la HP2.
 - El código de verificación de imagen es opcional. Primero se prueba el directo cloud sin pedirlo; solo se usará si las pruebas confirman que el vídeo recibido necesita ese descifrado.
 - FFmpeg disponible en la instalación de Home Assistant (incluido en Home Assistant OS).
 - Acceso a Internet desde Home Assistant.
 
-### Instalación manual y de pruebas
+### Instalación
 
-Para instalar la integración manualmente:
-
-1. Copia `custom_components/ezviz_hp2` dentro de `<config>/custom_components/` de Home Assistant. La ruta final debe ser `<config>/custom_components/ezviz_hp2/manifest.json`.
-2. Reinicia Home Assistant para que cargue los archivos nuevos.
-3. Ve a **Ajustes > Dispositivos y servicios > Añadir integración** y busca **EZVIZ HP2**.
-4. Selecciona la entrada de la integración oficial EZVIZ que ya contiene la cuenta cloud.
-
-No instales la HP2 con RTSP y no hace falta añadir un contenedor puente. La primera instalación y las actualizaciones manuales requieren copiar la carpeta; al actualizar código que ya está cargado, reinicia Home Assistant.
+1. Busca **EZVIZ HP2** en Marketplace de Home Assistant o HACS y descárgala. Si no aparece en el buscador, añade la [URL del repositorio](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2) como repositorio personalizado de tipo integración y descárgala.
+2. Reinicia Home Assistant.
+3. Ve a **Ajustes > Dispositivos y servicios > Añadir integración** y elige **EZVIZ HP2**.
 
 ### Configuración
 
-1. Comprueba que la integración oficial EZVIZ tiene cargada la cuenta cloud y muestra la HP2. No añadas la HP2 mediante el asistente de credenciales RTSP.
-2. Añade **EZVIZ HP2** desde **Ajustes > Dispositivos y servicios** y selecciona esa cuenta EZVIZ.
-3. Abre la entidad de cámara creada por esta integración. El código de verificación de imagen es opcional; la prueba del directo no lo solicita.
-4. La sesión cloud se mantiene mientras Home Assistant tenga lectores de vídeo y se cierra tras salir el último visor.
+1. Introduce el usuario, la contraseña y la región de tu cuenta EZVIZ. Si EZVIZ solicita un código de inicio de sesión, introdúcelo cuando aparezca el formulario. Home Assistant guarda el token de sesión de esta integración.
+2. Abre la entidad de cámara. Si la mirilla requiere descifrar la imagen, introduce su código de verificación de imagen en las opciones de la integración.
+
+Al actualizar desde v0.1.0 o una beta, usa el aviso de reautenticación de Home Assistant para iniciar sesión en la entrada HP2 existente.
 
 Ejemplo de tarjeta:
 
@@ -224,17 +201,6 @@ Esta superposición pertenece a la tarjeta del panel: no modifica los fotogramas
 #### Tarjeta opcional con cuenta atrás
 
 En el panel de prueba se verificó una tarjeta que conserva la pantalla sin imagen mientras conecta y empieza una cuenta atrás de **45 segundos** en el botón cuando aparece el vídeo. También muestra la batería si existe la entidad correspondiente en EZVIZ. La tarjeta se instaló aparte en ese panel y aún no se distribuye con el repositorio. La entidad de cámara funciona desde su ventana de información sin esa tarjeta.
-
-### Publicación en HACS
-
-La integración todavía no está incluida en el catálogo predeterminado de HACS. El objetivo es que cualquier usuario pueda encontrar **EZVIZ HP2** en el buscador de HACS.
-
-1. Validar una instalación limpia de la beta que incorpora la corrección del búfer de vídeo.
-2. Revisar el contenido y el historial antes de hacer público el repositorio.
-3. Pasar las validaciones de **HACS** y **Hassfest** y publicar una versión en GitHub.
-4. Solicitar la inclusión en [hacs/default](https://github.com/hacs/default). La integración aparecerá en el catálogo tras la aprobación y la actualización de HACS.
-
-Una vez publicado en GitHub, y mientras se revisa su inclusión en el catálogo, se podrá añadir [la URL del repositorio](https://github.com/GOG23-Software-Studio/ha-ezviz-hp2) en **HACS > ⋮ > Repositorios personalizados**, con la categoría **Integración**. Consulta los [requisitos de inclusión de HACS](https://www.hacs.xyz/docs/publish/include/).
 
 ### Validación de la HP2
 

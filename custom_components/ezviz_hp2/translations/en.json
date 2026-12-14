@@ -3,15 +3,39 @@
     "step": {
       "user": {
         "title": "EZVIZ HP2",
-        "description": "Uses the session of the account already set up in the EZVIZ integration. No password is asked for or stored.",
+        "description": "Sign in with the EZVIZ account that has access to your HP2.",
         "data": {
-          "ezviz_entry_id": "EZVIZ account"
+          "username": "EZVIZ username",
+          "password": "Password",
+          "url": "Region"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "Sign in with the EZVIZ account that has access to your HP2.",
+        "data": {
+          "username": "EZVIZ username",
+          "password": "Password",
+          "url": "Region"
+        }
+      },
+      "mfa": {
+        "title": "Sign in again",
+        "description": "Enter the verification code sent by EZVIZ.",
+        "data": {
+          "mfa_code": "Sign-in code"
         }
       }
     },
+    "error": {
+      "invalid_auth": "Check your credentials or verification code.",
+      "cannot_connect": "Could not connect to EZVIZ.",
+      "wrong_account": "Use the same EZVIZ account."
+    },
     "abort": {
-      "ezviz_missing": "Set up the EZVIZ integration with your cloud account first.",
-      "already_configured": "This account is already linked."
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "Reauthentication successful.",
+      "wrong_account": "Use the same EZVIZ account."
     }
   },
   "options": {
@@ -38,6 +62,13 @@
         "1": "Main stream (highest resolution)",
         "2": "Sub stream (lighter)"
       }
+    },
+    "region": {
+      "options": {
+        "apiieu.ezvizlife.com": "Europe",
+        "apirus.ezvizru.com": "Russia",
+        "apiius.ezvizlife.com": "Americas"
+      }
     }
   },
   "entity": {
@@ -48,11 +79,6 @@
       "live_channel": {
         "name": "Live {channel}"
       }
-    }
-  },
-  "exceptions": {
-    "ezviz_missing": {
-      "message": "The linked EZVIZ account was removed."
     }
   }
 }
