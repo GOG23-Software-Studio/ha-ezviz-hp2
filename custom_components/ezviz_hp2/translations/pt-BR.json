@@ -65,9 +65,9 @@
     },
     "region": {
       "options": {
-        "apiieu.ezvizlife.com": "Europa",
-        "apirus.ezvizru.com": "Rússia",
-        "apiius.ezvizlife.com": "Américas"
+        "europe": "Europa",
+        "russia": "Rússia",
+        "americas": "Américas"
       }
     }
   },

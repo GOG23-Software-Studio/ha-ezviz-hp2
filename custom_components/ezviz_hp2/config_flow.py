@@ -27,7 +27,7 @@ from .const import (
 from .ecdh import new_client_key_pem
 
 DEFAULT_URL = "apiieu.ezvizlife.com"
-REGIONS = [DEFAULT_URL, "apirus.ezvizru.com", "apiius.ezvizlife.com"]
+REGIONS = {"europe": DEFAULT_URL, "russia": "apirus.ezvizru.com", "americas": "apiius.ezvizlife.com"}
 CONF_MFA_CODE = "mfa_code"
 
 
@@ -53,7 +53,7 @@ class EzvizLiveConfigFlow(ConfigFlow, domain=DOMAIN):
         errors = {}
         if user_input is not None:
             self._username = user_input[CONF_USERNAME].strip()
-            self._url = user_input[CONF_URL]
+            self._url = REGIONS[user_input[CONF_URL]]
             self._feature_code = existing.get(CONF_FEATURE_CODE) or uuid4().hex
             if existing.get(CONF_USERNAME, self._username).casefold() != self._username.casefold():
                 errors["base"] = "wrong_account"
@@ -65,8 +65,10 @@ class EzvizLiveConfigFlow(ConfigFlow, domain=DOMAIN):
             data_schema=vol.Schema({
                 vol.Required(CONF_USERNAME, default=existing.get(CONF_USERNAME, "")): TextSelector(),
                 vol.Required(CONF_PASSWORD): TextSelector(TextSelectorConfig(type=TextSelectorType.PASSWORD)),
-                vol.Required(CONF_URL, default=existing.get(CONF_URL, DEFAULT_URL)): SelectSelector(
-                    SelectSelectorConfig(options=REGIONS, translation_key="region")),
+                vol.Required(CONF_URL, default=next(
+                    (region for region, host in REGIONS.items() if host == existing.get(CONF_URL)),
+                    "europe",
+                )): SelectSelector(SelectSelectorConfig(options=list(REGIONS), translation_key="region")),
             }),
             errors=errors,
         )
