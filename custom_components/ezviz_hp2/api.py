@@ -127,10 +127,8 @@ class EzvizCloud:
     async def _call(self, method: str, path: str, *, data: dict | None = None, **kw) -> dict:
         try:
             return await self._call_once(method, path, data=data, **kw)
-        except EzvizApiError as err:
-            if str(err.code) not in {"401", "403", "6002", "6005"}:
-                raise
-            _LOGGER.debug("Refreshing the EZVIZ HP2 cloud session after an authentication rejection")
+        except EzvizApiError:
+            _LOGGER.debug("Refreshing the EZVIZ HP2 cloud session after an API rejection")
         await self._source.refresh()
         self._stream_tokens.clear()
         return await self._call_once(method, path, data=data, **kw)

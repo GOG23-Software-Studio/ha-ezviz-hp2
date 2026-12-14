@@ -31,7 +31,7 @@ The **EZVIZ HP2** is the only model tested. Discovery uses the video channels EZ
 
 ### Requirements
 
-- Home Assistant 2026.11 or later.
+- Home Assistant 2026.12 or later.
 - An EZVIZ cloud account with access to the HP2.
 - An optional image verification code. The cloud stream can be tried without entering one. It is only needed if the stream requires image decryption.
 - FFmpeg available in Home Assistant, as included in Home Assistant OS.
@@ -141,7 +141,7 @@ La **EZVIZ HP2** es el único modelo probado con esta integración. La detecció
 
 ### Requisitos
 
-- Home Assistant 2026.11 o posterior.
+- Home Assistant 2026.12 o posterior.
 - Una cuenta EZVIZ con acceso a la HP2.
 - El código de verificación de imagen es opcional. Primero se prueba el directo cloud sin pedirlo; solo se usará si las pruebas confirman que el vídeo recibido necesita ese descifrado.
 - FFmpeg disponible en la instalación de Home Assistant (incluido en Home Assistant OS).
