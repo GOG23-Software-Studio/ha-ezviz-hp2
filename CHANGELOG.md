@@ -2,6 +2,10 @@
 
 Cambios de este proyecto EZVIZ HP2. El código base y sus avisos de licencia se reconocen en [ATTRIBUTION.md](ATTRIBUTION.md).
 
+## [0.2.1]
+
+- Fixed diagnostics for independently authenticated EZVIZ HP2 entries.
+
 ## [0.2.0]
 
 - EZVIZ HP2 now signs in independently and stores its own session token. Existing entries prompt for reauthentication on upgrade.

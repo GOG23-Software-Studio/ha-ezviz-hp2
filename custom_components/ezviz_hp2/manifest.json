@@ -19,5 +19,5 @@
     "custom_components.ezviz_hp2"
   ],
   "requirements": ["pyezvizapi>=2.6.0"],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

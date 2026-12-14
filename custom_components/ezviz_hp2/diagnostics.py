@@ -8,7 +8,7 @@ from typing import Any
 from homeassistant.core import HomeAssistant
 
 from . import EzvizLiveConfigEntry
-from .const import CONF_EZVIZ_ENTRY_ID, CONF_VERIFICATION_CODE
+from .const import CONF_VERIFICATION_CODE
 
 
 def _mask(serial: str) -> str:
@@ -17,7 +17,6 @@ def _mask(serial: str) -> str:
 
 async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: EzvizLiveConfigEntry) -> dict[str, Any]:
     data = entry.runtime_data
-    ezviz_entry = hass.config_entries.async_get_entry(entry.data[CONF_EZVIZ_ENTRY_ID])
     channels = []
     for ch in data.channels.values():
         hub = next((h for h in data.relay._hubs.values() if h.key == ch.key), None)  # noqa: SLF001
@@ -41,6 +40,5 @@ async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: EzvizLi
         options[CONF_VERIFICATION_CODE] = "**REDACTED**"
     return {
         "options": options,
-        "ezviz_entry_state": ezviz_entry.state.value if ezviz_entry else None,
         "channels": channels,
     }
