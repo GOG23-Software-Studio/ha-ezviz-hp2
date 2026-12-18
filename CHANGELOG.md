@@ -2,6 +2,21 @@
 
 Cambios de este proyecto EZVIZ HP2. El código base y sus avisos de licencia se reconocen en [ATTRIBUTION.md](ATTRIBUTION.md).
 
+## [0.2.2]
+
+- Fixed the image decryption imports for supported versions of pyezvizapi.
+- Register cameras under EZVIZ HP2's own domain, retaining their MAC connections.
+
+## [0.2.1]
+
+- Fixed diagnostics for independently authenticated EZVIZ HP2 entries.
+
+## [0.2.0]
+
+- EZVIZ HP2 now signs in independently and stores its own session token. Existing entries prompt for reauthentication on upgrade.
+- The image verification code is read from the HP2 integration options.
+- Updated Marketplace and HACS installation instructions and raised the minimum Home Assistant version to 2026.12.
+
 ## [0.1.0b12]
 
 - Evita el desbordamiento de la cola de vídeo al iniciar un visor con fotogramas ya almacenados en el búfer.

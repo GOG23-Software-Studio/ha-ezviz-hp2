@@ -1,10 +1,16 @@
 """Device image encryption ("verification code"): decrypt the video NAL units inside the MPEG-PS.
 
-Experimental: relies on pyezvizapi's decryptor (installed with the core ezviz integration) and has not been
+Experimental: relies on pyezvizapi's decryptor and has not been
 verified against a real encrypted stream by this project yet.
 """
 
 from __future__ import annotations
+
+from pyezvizapi.streaming.cloud.protocol import (
+    decrypt_hikvision_ps_video,
+    detect_hikvision_ps_video_nalu_header_size,
+    mpeg_ps_decryptable_prefix_length,
+)
 
 BATCH = 64 * 1024  # parse the buffer in batches; per-chunk parsing would be quadratic
 MAX_BUFFER = 4 * 1024 * 1024
@@ -12,12 +18,6 @@ MAX_BUFFER = 4 * 1024 * 1024
 
 class PsVideoDecryptor:
     def __init__(self, key: str) -> None:
-        from pyezvizapi.stream import (  # noqa: PLC0415 - only needed when encryption is on
-            decrypt_hikvision_ps_video,
-            detect_hikvision_ps_video_nalu_header_size,
-            mpeg_ps_decryptable_prefix_length,
-        )
-
         self._decrypt = decrypt_hikvision_ps_video
         self._detect = detect_hikvision_ps_video_nalu_header_size
         self._prefix = mpeg_ps_decryptable_prefix_length

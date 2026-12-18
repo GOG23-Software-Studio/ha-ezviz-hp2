@@ -3,15 +3,39 @@
     "step": {
       "user": {
         "title": "EZVIZ HP2",
-        "description": "Usa a sessão da conta já configurada na integração EZVIZ. Nenhuma senha é pedida ou guardada.",
+        "description": "Entre com a conta EZVIZ que tem acesso à sua HP2.",
         "data": {
-          "ezviz_entry_id": "Conta EZVIZ"
+          "username": "Usuário EZVIZ",
+          "password": "Senha",
+          "url": "Região"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Entrar novamente",
+        "description": "Entre com a conta EZVIZ que tem acesso à sua HP2.",
+        "data": {
+          "username": "Usuário EZVIZ",
+          "password": "Senha",
+          "url": "Região"
+        }
+      },
+      "mfa": {
+        "title": "Entrar novamente",
+        "description": "Digite o código de verificação enviado pela EZVIZ.",
+        "data": {
+          "mfa_code": "Código de login"
         }
       }
     },
+    "error": {
+      "invalid_auth": "Verifique as credenciais ou o código.",
+      "cannot_connect": "Não foi possível conectar à EZVIZ.",
+      "wrong_account": "Use a mesma conta EZVIZ."
+    },
     "abort": {
-      "ezviz_missing": "Configure primeiro a integração EZVIZ com a conta na nuvem.",
-      "already_configured": "Esta conta já está ligada."
+      "already_configured": "Esta conta já está configurada.",
+      "reauth_successful": "A autenticação foi concluída.",
+      "wrong_account": "Use a mesma conta EZVIZ."
     }
   },
   "options": {
@@ -38,6 +62,13 @@
         "1": "Principal (maior resolução)",
         "2": "Secundário (mais leve)"
       }
+    },
+    "region": {
+      "options": {
+        "europe": "Europa",
+        "russia": "Rússia",
+        "americas": "Américas"
+      }
     }
   },
   "entity": {
@@ -48,11 +79,6 @@
       "live_channel": {
         "name": "Ao vivo {channel}"
       }
-    }
-  },
-  "exceptions": {
-    "ezviz_missing": {
-      "message": "A conta EZVIZ ligada a esta integração foi removida."
     }
   }
 }
