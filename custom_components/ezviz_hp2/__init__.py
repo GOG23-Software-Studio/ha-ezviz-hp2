@@ -43,7 +43,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: EzvizLiveConfigEntry) ->
     if CONF_TOKEN not in entry.data:
         raise ConfigEntryAuthFailed("Sign in to EZVIZ HP2 to upgrade the existing entry")
 
-    ffmpeg_path = shutil.which("ffmpeg")
+    ffmpeg_path = await hass.async_add_executor_job(shutil.which, "ffmpeg")
     if not ffmpeg_path:
         raise ConfigEntryNotReady("Home Assistant's FFmpeg executable was not found")
 
